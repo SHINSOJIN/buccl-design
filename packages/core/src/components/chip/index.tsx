@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef, useId } from 'react';
 
 import { WithInteraction } from '../with-interaction';
@@ -9,7 +9,7 @@ import type { ChipProps } from './types';
 import type {
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef } from 'react';
 
 const Chip = forwardRef(

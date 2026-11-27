@@ -1,4 +1,4 @@
-import { type Theme, css, getColorByToken } from '@montage-ui/engine';
+import { type Theme, css, getColorByToken } from '@buccl-ui/engine';
 
 import { toCssValue } from '../../utils/internal/css';
 

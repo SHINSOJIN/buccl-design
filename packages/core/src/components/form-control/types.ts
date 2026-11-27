@@ -1,7 +1,7 @@
 import type { FlexBoxDefaultProps } from '../flex-box/types';
 import type { LabelProps } from '../label';
 import type { TypographyProps } from '../typography/types';
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 import type { SlotProps } from '@radix-ui/react-slot';
 import type { CSSProperties, ReactNode } from 'react';
 

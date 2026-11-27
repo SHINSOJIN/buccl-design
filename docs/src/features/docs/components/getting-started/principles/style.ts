@@ -1,6 +1,6 @@
-import { css, respondTo } from '@montage-ui/core';
+import { css, respondTo } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const carouselWrapperStyle = css`
   --carousel-item-gap: 12px;

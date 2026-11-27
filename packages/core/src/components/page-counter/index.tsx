@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { FlexBox } from '../flex-box';
@@ -6,7 +6,7 @@ import { FlexBox } from '../flex-box';
 import { backgroundBlendStyle, pageCounterStyle } from './style';
 
 import type { PageCounterProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const PageCounter = forwardRef<
   HTMLDivElement,

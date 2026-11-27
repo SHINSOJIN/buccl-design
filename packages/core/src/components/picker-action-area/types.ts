@@ -1,6 +1,6 @@
 import type { ActionAreaProps } from '../action-area/types';
 import type { TextButtonProps } from '../text-button/types';
-import type { Merge } from '@montage-ui/engine';
+import type { Merge } from '@buccl-ui/engine';
 
 export type PickerActionAreaProps = ActionAreaProps;
 

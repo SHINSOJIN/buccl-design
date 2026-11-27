@@ -1,7 +1,7 @@
-import { respondTo } from '@montage-ui/core';
-import { css } from '@montage-ui/core';
+import { respondTo } from '@buccl-ui/core';
+import { css } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const itemWrapperStyle = (theme: Theme) => css`
   padding-top: 28px;

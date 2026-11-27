@@ -8,8 +8,8 @@ import {
   MenuList,
   MenuTrigger,
   TextButton,
-} from '@montage-ui/core';
-import { IconCaretDown } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconCaretDown } from '@buccl-ui/icon';
 import Link from 'next/link';
 import { useCallback } from 'react';
 
@@ -17,7 +17,7 @@ import useRouteScroll from '@/features/docs/hooks/use-route-scroll';
 
 import { footerLinkStyle, footerStyle, footerTextButtonStyle } from './style';
 
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 
 type Props = {
   sx?: SxProp;

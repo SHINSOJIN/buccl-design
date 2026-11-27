@@ -1,5 +1,5 @@
 'use client';
-import { Box } from '@montage-ui/core';
+import { Box } from '@buccl-ui/core';
 import Image from 'next/image';
 
 import { getImageUrl } from '@/helpers/image';

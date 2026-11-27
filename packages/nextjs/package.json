@@ -1,7 +1,8 @@
 {
-  "name": "@montage-ui/nextjs",
+  "name": "@buccl-ui/nextjs",
   "description": "Next.js integration for the Montage design system",
-  "version": "4.4.0",
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist"
   ],
@@ -27,16 +28,6 @@
     "build": "tsc --noEmit && tsdown"
   },
   "license": "MIT",
-  "homepage": "https://montage.wanted.co.kr",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "directory": "packages/nextjs"
-  },
   "devDependencies": {
     "@types/react": "^19.3.0",
     "next": "^16.4.3",
@@ -45,7 +36,7 @@
   },
   "dependencies": {
     "@emotion/server": "^11.11.0",
-    "@montage-ui/engine": "workspace:*"
+    "@buccl-ui/engine": "workspace:*"
   },
   "peerDependencies": {
     "@emotion/server": "^11.11.0",

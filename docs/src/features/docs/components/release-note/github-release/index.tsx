@@ -1,5 +1,5 @@
-import { ContentBadge, FlexBox, Loading, Typography } from '@montage-ui/core';
-import { IconCircleExclamationFill } from '@montage-ui/icon';
+import { ContentBadge, FlexBox, Loading, Typography } from '@buccl-ui/core';
+import { IconCircleExclamationFill } from '@buccl-ui/icon';
 import { useQueries } from '@tanstack/react-query';
 import Link from 'next/link';
 import semver from 'semver';

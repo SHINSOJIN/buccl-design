@@ -2,6 +2,12 @@ import type { Rule } from 'eslint';
 import type { ImportDeclaration, Node } from 'estree';
 import type { JSXOpeningElement } from 'estree-jsx';
 
+/**
+ * Import sources that provide the components: `buccl-ui` is what consumers
+ * install, `@buccl-ui/core` is the internal workspace package.
+ */
+const COMPONENT_SOURCES = new Set(['buccl-ui', '@buccl-ui/core']);
+
 type WdsComponentName = {
   componentName: string;
   namespaceName: string | null;
@@ -14,7 +20,7 @@ export class WdsImportParser {
   public saveImportDeclaration(
     node: ImportDeclaration & Rule.NodeParentExtension,
   ) {
-    if (node.source.value === '@montage-ui/core') {
+    if (COMPONENT_SOURCES.has(String(node.source.value))) {
       node.specifiers.forEach((specifier) => {
         if (specifier.type === 'ImportSpecifier') {
           this.wdsImport.push({

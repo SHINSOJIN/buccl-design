@@ -1,4 +1,4 @@
-import type { Merge } from '@montage-ui/engine';
+import type { Merge } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 export type AnimationOptions = Merge<

@@ -1,13 +1,13 @@
 {
-  "name": "@montage-ui/test-visual",
+  "name": "@buccl-ui/test-visual",
   "private": true,
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@montage-ui/core": "workspace:*",
-    "@montage-ui/icon": "workspace:*",
+    "@buccl-ui/core": "workspace:*",
+    "@buccl-ui/icon": "workspace:*",
     "typescript": "^6.0.3"
   }
 }

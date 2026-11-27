@@ -1,6 +1,6 @@
-import { addOpacity, css, respondMore, respondTo } from '@montage-ui/core';
+import { addOpacity, css, respondMore, respondTo } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const modalWrapperStyle = (theme: Theme) => css`
   ${respondMore(theme.breakpoint.sm)} {

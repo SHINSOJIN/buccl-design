@@ -1,13 +1,13 @@
 {
-  "name": "@montage-ui/test-e2e",
+  "name": "@buccl-ui/test-e2e",
   "private": true,
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@montage-ui/core": "workspace:*",
-    "@montage-ui/icon": "workspace:*",
+    "@buccl-ui/core": "workspace:*",
+    "@buccl-ui/icon": "workspace:*",
     "typescript": "^6.0.3"
   }
 }

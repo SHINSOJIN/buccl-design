@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import {
   createResponsiveStyle,
@@ -7,7 +7,7 @@ import {
 import { typographyStyle } from '../../utils/typography';
 
 import type { CheckboxProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const checkboxStyle =
   ({

@@ -1,5 +1,5 @@
-import { Box } from '@montage-ui/engine';
-import { IconClose } from '@montage-ui/icon';
+import { Box } from '@buccl-ui/engine';
+import { IconClose } from '@buccl-ui/icon';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
 import { forwardRef, useId, useMemo } from 'react';
@@ -48,7 +48,7 @@ import type {
   DefaultComponentPropsInternal,
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef } from 'react';
 
 const Snackbar = forwardRef(

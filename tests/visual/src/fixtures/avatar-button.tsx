@@ -1,4 +1,4 @@
-import { Avatar, AvatarButton, PushBadge } from '@montage-ui/core';
+import { Avatar, AvatarButton, PushBadge } from '@buccl-ui/core';
 
 export const DefaultAvatarButton = () => {
   return (

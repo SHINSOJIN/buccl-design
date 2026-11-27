@@ -1,11 +1,11 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { typographyStyle } from '../../utils';
 import { toCssValue } from '../../utils/internal/css';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { TextAreaProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const textAreaWrapperStyle =
   ({

@@ -1,11 +1,8 @@
 {
-  "name": "@montage-ui/brand",
+  "name": "@buccl-ui/brand",
   "description": "Brand asset components for the Montage design system",
-  "version": "4.4.0",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist"
   ],
@@ -26,11 +23,6 @@
       "default": "./dist/index.js"
     }
   },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "directory": "packages/brand"
-  },
   "scripts": {
     "build": "tsc --noEmit && tsdown",
     "watch": "tsdown --watch"
@@ -41,7 +33,7 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@montage-ui/engine": "workspace:*"
+    "@buccl-ui/engine": "workspace:*"
   },
   "peerDependencies": {
     "@types/react": "^18.0.0 || ^19.0.0",

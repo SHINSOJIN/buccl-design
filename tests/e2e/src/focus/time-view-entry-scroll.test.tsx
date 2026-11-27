@@ -1,4 +1,4 @@
-import { TimeView } from '@montage-ui/core';
+import { TimeView } from '@buccl-ui/core';
 import { cleanup } from '@testing-library/react';
 import { userEvent } from 'vitest/browser';
 

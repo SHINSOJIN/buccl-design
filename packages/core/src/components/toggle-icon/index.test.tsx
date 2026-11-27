@@ -1,5 +1,5 @@
-import { ThemeProvider, theme } from '@montage-ui/engine';
-import { IconBlank } from '@montage-ui/icon';
+import { ThemeProvider, theme } from '@buccl-ui/engine';
+import { IconBlank } from '@buccl-ui/icon';
 import { cleanup, render, screen } from '@testing-library/react';
 import { axe } from 'vitest-axe';
 

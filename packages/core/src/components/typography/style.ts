@@ -1,8 +1,8 @@
-import { css, typographyVar } from '@montage-ui/engine';
+import { css, typographyVar } from '@buccl-ui/engine';
 
 import { type TypographyVariant, type TypographyWeight } from './types';
 
-import type { SerializedStyles } from '@montage-ui/engine';
+import type { SerializedStyles } from '@buccl-ui/engine';
 
 /** `body1Reading` (theme token key) -> `body1-reading` (public variant name) */
 const toVariantName = (key: string) =>

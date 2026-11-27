@@ -1,9 +1,9 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { addOpacity } from '../../utils';
 
 import type { SectionMessageProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const sectionMessageWrapperStyle = css`
   width: 100%;

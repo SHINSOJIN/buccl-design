@@ -6,7 +6,7 @@ import type {
   ResponsiveProps,
   SxProp,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ComponentProps, ReactNode } from 'react';
 
 export type ListProps = FlexBoxProps;

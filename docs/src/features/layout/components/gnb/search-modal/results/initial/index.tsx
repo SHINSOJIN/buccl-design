@@ -1,5 +1,5 @@
-import { FlexBox, Typography } from '@montage-ui/core';
-import { IconSearch } from '@montage-ui/icon';
+import { FlexBox, Typography } from '@buccl-ui/core';
+import { IconSearch } from '@buccl-ui/icon';
 
 const SearchResultInitial = () => {
   return (

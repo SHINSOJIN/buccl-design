@@ -1,4 +1,4 @@
-import { Box, FlexBox, Typography, WithInteraction } from '@montage-ui/core';
+import { Box, FlexBox, Typography, WithInteraction } from '@buccl-ui/core';
 import Link from 'next/link';
 import {
   type HTMLAttributes,

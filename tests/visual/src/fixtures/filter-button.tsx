@@ -1,4 +1,4 @@
-import { FilterButton } from '@montage-ui/core';
+import { FilterButton } from '@buccl-ui/core';
 
 export const SolidFilterButton = () => {
   return (

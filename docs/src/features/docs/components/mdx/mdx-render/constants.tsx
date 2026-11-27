@@ -7,7 +7,7 @@ import {
   TableHeadCell,
   TableRow,
   Typography,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 
 import VariantGrid from '../../foundations/typography/variant-grid';
 import Anchor from '../anchor';

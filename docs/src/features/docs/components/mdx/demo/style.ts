@@ -1,6 +1,6 @@
-import { addOpacity, css, gradient } from '@montage-ui/core';
+import { addOpacity, css, gradient } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const demoWrapperStyle = (theme: Theme) => css`
   background-color: ${theme.semantic.background.neutral.primary};

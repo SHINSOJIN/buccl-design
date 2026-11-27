@@ -1,6 +1,6 @@
 import type { MenuContent } from '../menu';
 import type { MenuGroupProps, MenuItemProps } from '../menu/types';
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 import type { CSSProperties, ComponentProps, ReactNode } from 'react';
 
 export type SelectDefaultProps = WithSxProps<{

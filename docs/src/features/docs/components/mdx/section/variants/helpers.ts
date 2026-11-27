@@ -110,8 +110,8 @@ export const makeSectionVariantDemoCode = (
       .join(' ')} />
   `;
 
-  return `import { ${components.join(', ')} } from '@montage-ui/core';
-  import { ${icons.join(', ')} } from '@montage-ui/icon';
+  return `import { ${components.join(', ')} } from 'buccl-ui';
+  import { ${icons.join(', ')} } from 'buccl-ui/icon';
   import { ${internals.join(', ')} } from 'internal';
   import * as React from 'react';
 

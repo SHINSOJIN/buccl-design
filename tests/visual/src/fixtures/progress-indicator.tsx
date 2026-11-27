@@ -1,4 +1,4 @@
-import { ProgressIndicator } from '@montage-ui/core';
+import { ProgressIndicator } from '@buccl-ui/core';
 
 export const ProgressIndicatorDefault = () => {
   return (

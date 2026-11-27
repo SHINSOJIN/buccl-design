@@ -5,7 +5,7 @@ import {
   PopoverTrigger,
   Thumbnail,
   Typography,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import { pathCase, sentenceCase } from 'change-case';
 
 import Carousel from '@/components/carousel';

@@ -2,7 +2,7 @@ export const makeSectionHierarchyCode = (
   components: Array<string>,
   render: string,
 ) => {
-  return `import { ${components.join(', ')} } from '@montage-ui/core';
+  return `import { ${components.join(', ')} } from 'buccl-ui';
 
   const Demo = () => {
     return (

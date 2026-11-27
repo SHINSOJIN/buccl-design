@@ -1,11 +1,11 @@
-import { css, getColorByToken, keyframes } from '@montage-ui/engine';
+import { css, getColorByToken, keyframes } from '@buccl-ui/engine';
 import objectPath from 'object-path';
 
 import { toCssValue } from '../../utils/internal/css';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { SkeletonProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 const pulse = keyframes`
   0% {

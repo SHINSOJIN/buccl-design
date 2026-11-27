@@ -1,6 +1,6 @@
-import { css, respondTo } from '@montage-ui/core';
+import { css, respondTo } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const sectionHierarchyItemStyle = (theme: Theme) => css`
   padding: 20px 0px;

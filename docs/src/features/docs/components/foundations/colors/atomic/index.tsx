@@ -1,5 +1,5 @@
 'use client';
-import { FlexBox, Typography, addOpacity, useTheme } from '@montage-ui/core';
+import { FlexBox, Typography, addOpacity, useTheme } from '@buccl-ui/core';
 import { capitalCase } from 'change-case';
 
 import { Heading2 } from '@/features/docs/components/mdx/section/layout';

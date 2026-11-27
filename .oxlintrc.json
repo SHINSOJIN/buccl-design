@@ -16,15 +16,13 @@
   "ignorePatterns": [
     ".nx",
     ".claude",
-    ".claude-plugin",
     "**/node_modules",
     "**/dist",
     "packages/**/bin",
     "docs/src/data.json",
     "docs/next-env.d.ts",
     "docs/.next",
-    "docs/out",
-    "figma/icons/icons.figma.batch.json"
+    "docs/out"
   ],
   "rules": {
     "constructor-super": "error",
@@ -233,12 +231,6 @@
         "typescript/no-var-requires": "warn",
         "typescript/no-non-null-asserted-optional-chain": "warn",
         "typescript/no-inferrable-types": "warn"
-      }
-    },
-    {
-      "files": ["figma/**/*.ts"],
-      "rules": {
-        "typescript/no-unnecessary-condition": "off"
       }
     },
     {

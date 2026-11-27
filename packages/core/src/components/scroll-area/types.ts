@@ -1,4 +1,4 @@
-import type { Merge, WithSxProps } from '@montage-ui/engine';
+import type { Merge, WithSxProps } from '@buccl-ui/engine';
 import type * as ScrollAreaPrimitive from '@radix-ui/react-scroll-area';
 import type { ComponentRef, ReactNode, Ref } from 'react';
 

@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { typographyStyle } from '../../utils';
 import { toCssValue } from '../../utils/internal/css';
@@ -6,7 +6,7 @@ import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { FallbackViewContextType } from './contexts';
 import type { FallbackViewProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const fallbackViewStyle =
   ({ platform, padding, width, xs, sm, md, lg, xl }: FallbackViewProps) =>

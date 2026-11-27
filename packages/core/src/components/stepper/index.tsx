@@ -1,4 +1,4 @@
-import { IconCheckThick, IconChevronRightTightSmall } from '@montage-ui/icon';
+import { IconCheckThick, IconChevronRightTightSmall } from '@buccl-ui/icon';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
 import { forwardRef, useCallback, useMemo } from 'react';
 
@@ -19,7 +19,7 @@ import type { StepperItemProps, StepperProps } from './types';
 import type {
   DefaultComponentPropsInternal,
   ThemeColorsToken,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 
 const Stepper = forwardRef<
   HTMLOListElement,

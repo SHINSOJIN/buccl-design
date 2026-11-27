@@ -1,4 +1,4 @@
-import { CheckMark } from '@montage-ui/core';
+import { CheckMark } from '@buccl-ui/core';
 
 export const MediumCheckMark = () => {
   return (

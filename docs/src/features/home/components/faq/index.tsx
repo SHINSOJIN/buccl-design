@@ -6,8 +6,8 @@ import {
   AccordionSummary,
   AccordionSummaryContent,
   FlexBox,
-} from '@montage-ui/core';
-import { IconMinusThick, IconPlusThick } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconMinusThick, IconPlusThick } from '@buccl-ui/icon';
 
 import FadeInOut from '@/components/fade-in-out';
 import { breakWordStyle } from '@/styles/text';

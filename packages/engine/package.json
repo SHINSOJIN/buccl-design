@@ -1,7 +1,8 @@
 {
-  "name": "@montage-ui/engine",
+  "name": "@buccl-ui/engine",
   "description": "Styling engine for the Montage design system powered by Emotion",
-  "version": "4.4.0",
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist"
   ],
@@ -27,16 +28,6 @@
     "watch": "tsdown --watch"
   },
   "license": "MIT",
-  "homepage": "https://montage.wanted.co.kr",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "directory": "packages/engine"
-  },
   "devDependencies": {
     "@emotion/serialize": "^1.3.3",
     "@emotion/utils": "^1.4.2",
@@ -47,7 +38,7 @@
   "dependencies": {
     "@emotion/cache": "^11.14.0",
     "@emotion/react": "^11.14.0",
-    "@montage-ui/theme": "workspace:*",
+    "@buccl-ui/theme": "workspace:*",
     "csstype": "^3.2.3"
   },
   "peerDependencies": {

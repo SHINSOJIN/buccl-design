@@ -11,8 +11,8 @@ import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from '@montage-ui/core';
-import { IconCircleInfo } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconCircleInfo } from '@buccl-ui/icon';
 
 import CellContent from '../cell-content';
 import CodeBlock from '../code-block';

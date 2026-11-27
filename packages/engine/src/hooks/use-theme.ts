@@ -2,7 +2,7 @@ import { useContext } from 'react';
 
 import ThemeContext from '../context';
 
-import type { Theme } from '@montage-ui/theme';
+import type { Theme } from '@buccl-ui/theme';
 
 const useTheme = (): Theme => useContext(ThemeContext);
 

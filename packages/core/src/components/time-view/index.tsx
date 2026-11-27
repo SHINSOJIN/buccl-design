@@ -58,7 +58,7 @@ import type {
   TimeListProps,
   TimeViewProps,
 } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import type * as ScrollAreaPrimitive from '@radix-ui/react-scroll-area';
 import type { ComponentRef, KeyboardEvent } from 'react';
 

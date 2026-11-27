@@ -1,3 +1,4 @@
+import { Box, useTheme } from '@buccl-ui/engine';
 import {
   autoUpdate,
   flip,
@@ -9,7 +10,6 @@ import {
   size,
   useFloating,
 } from '@floating-ui/react';
-import { Box, useTheme } from '@montage-ui/engine';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { Slot } from '@radix-ui/react-slot';
 import { useSize } from '@radix-ui/react-use-size';
@@ -47,7 +47,7 @@ import type {
   PopperContentProps,
   PopperProps,
 } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const OPPOSITE_SIDE = {
   top: 'bottom',

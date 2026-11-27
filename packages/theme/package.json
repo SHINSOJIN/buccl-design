@@ -1,7 +1,8 @@
 {
-  "name": "@montage-ui/theme",
+  "name": "@buccl-ui/theme",
   "description": "Design tokens and theme definitions for the Montage design system",
-  "version": "4.4.0",
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist"
   ],
@@ -27,16 +28,6 @@
     "watch": "tsdown --watch"
   },
   "license": "MIT",
-  "homepage": "https://montage.wanted.co.kr",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "directory": "packages/theme"
-  },
   "devDependencies": {
     "@types/object-path": "^0.11.4",
     "typescript": "^6.0.3"

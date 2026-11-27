@@ -4,8 +4,8 @@ import {
   IconButton,
   Popover,
   PopoverTrigger,
-} from '@montage-ui/core';
-import { IconCopy } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconCopy } from '@buccl-ui/icon';
 import { capitalCase } from 'change-case';
 
 import TokenPopover from '@/features/docs/components/custom-render/token-popover';
@@ -20,7 +20,7 @@ import {
   tokenItemStyle,
 } from './style';
 
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 import type { CSSProperties, PropsWithChildren } from 'react';
 
 type PaletteProps = PropsWithChildren<{

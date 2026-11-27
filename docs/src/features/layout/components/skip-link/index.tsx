@@ -1,5 +1,5 @@
 'use client';
-import { Box, FlexBox, TextButton, Typography } from '@montage-ui/core';
+import { Box, FlexBox, TextButton, Typography } from '@buccl-ui/core';
 import { useId } from 'react';
 
 import { SKIP_LINKS } from './constants';

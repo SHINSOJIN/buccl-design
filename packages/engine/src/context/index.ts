@@ -1,4 +1,4 @@
-import { type Theme, theme } from '@montage-ui/theme';
+import { type Theme, theme } from '@buccl-ui/theme';
 import { createContext } from 'react';
 
 const ThemeContext = createContext<Theme>(theme.light);

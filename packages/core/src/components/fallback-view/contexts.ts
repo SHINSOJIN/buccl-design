@@ -3,7 +3,7 @@ import { createContext } from '@radix-ui/react-context';
 import { FALLBACK_VIEW_NAME } from './constants';
 
 import type { FallbackViewProps } from './types';
-import type { BreakPoint } from '@montage-ui/engine';
+import type { BreakPoint } from '@buccl-ui/engine';
 
 export type FallbackViewContextType = {
   platform?: Exclude<FallbackViewProps['platform'], undefined>;

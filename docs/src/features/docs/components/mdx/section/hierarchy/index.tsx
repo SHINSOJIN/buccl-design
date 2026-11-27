@@ -1,5 +1,5 @@
-import * as Montage from '@montage-ui/core';
-import { FlexBox } from '@montage-ui/core';
+import * as Montage from '@buccl-ui/core';
+import { FlexBox } from '@buccl-ui/core';
 import * as React from 'react';
 import { useMemo } from 'react';
 
@@ -47,7 +47,7 @@ const SectionHierarchyItem = ({
     return {
       import: {
         react: React,
-        '@montage-ui/core': Montage,
+        'buccl-ui': Montage,
       },
     };
   }, []);

@@ -1,5 +1,5 @@
 'use client';
-import { Box } from '@montage-ui/core';
+import { Box } from '@buccl-ui/core';
 import Image from 'next/image';
 import { useParams } from 'next/navigation';
 import { useMemo } from 'react';
@@ -12,7 +12,7 @@ import { getFrontmatterImage } from '../../helpers/mdx.client';
 import { thumbnailStyle } from './style';
 
 import type { SlugParams } from '../lnb/types';
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 
 type Props = {
   src?: string;

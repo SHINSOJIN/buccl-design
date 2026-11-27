@@ -1,4 +1,4 @@
-import { Box, css, getColorByToken } from '@montage-ui/engine';
+import { Box, css, getColorByToken } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import {
@@ -14,7 +14,7 @@ import type { TypographyProps } from './types';
 import type {
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef } from 'react';
 
 const Typography = forwardRef(

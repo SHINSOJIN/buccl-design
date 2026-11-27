@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { getGradientMaskImage } from '../../utils';
 

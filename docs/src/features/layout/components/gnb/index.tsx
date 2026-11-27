@@ -6,8 +6,8 @@ import {
   Typography,
   WithInteraction,
   useThemeControl,
-} from '@montage-ui/core';
-import { IconMenu, IconMoon, IconSearch, IconSun } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconMenu, IconMoon, IconSearch, IconSun } from '@buccl-ui/icon';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useCallback } from 'react';

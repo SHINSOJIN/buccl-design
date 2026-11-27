@@ -1,10 +1,10 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 import { hoverInteractionStyle } from '../with-interaction/style';
 
 import type { SwitchProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const switchStyle =
   ({ size, checked, disabled, xs, sm, md, lg, xl }: SwitchProps) =>

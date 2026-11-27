@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { forwardRef, useMemo } from 'react';
 
@@ -52,8 +52,8 @@ import type {
 import type {
   DefaultComponentPropsInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
-import type { PolymorphicComponentInternal } from '@montage-ui/engine';
+} from '@buccl-ui/engine';
+import type { PolymorphicComponentInternal } from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef } from 'react';
 
 const Card = forwardRef(

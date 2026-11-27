@@ -1,13 +1,4 @@
 import {
-  SearchQuery,
-  findNext,
-  findPrevious,
-  getSearchQuery,
-  replaceAll,
-  replaceNext,
-  setSearchQuery,
-} from '@codemirror/search';
-import {
   Box,
   FlexBox,
   IconButton,
@@ -15,7 +6,7 @@ import {
   TooltipContent,
   TooltipGroup,
   TooltipTrigger,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import {
   IconChevronDown,
   IconChevronUp,
@@ -25,7 +16,16 @@ import {
   IconReplaceAll,
   IconTextFormat,
   IconWholeWord,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
+import {
+  SearchQuery,
+  findNext,
+  findPrevious,
+  getSearchQuery,
+  replaceAll,
+  replaceNext,
+  setSearchQuery,
+} from '@codemirror/search';
 import { forwardRef, useEffect, useState } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 

@@ -1,6 +1,6 @@
 'use client';
-import { Box, Typography } from '@montage-ui/core';
-import { FlexBox } from '@montage-ui/core';
+import { Box, Typography } from '@buccl-ui/core';
+import { FlexBox } from '@buccl-ui/core';
 import Link from 'next/link';
 
 import FadeInOut from '@/components/fade-in-out';

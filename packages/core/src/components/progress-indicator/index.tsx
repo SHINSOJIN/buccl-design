@@ -1,10 +1,10 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { progressIndicatorStyle } from './style';
 
 import type { ProgressIndicatorProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import type { CSSProperties } from 'react';
 
 const ProgressIndicator = forwardRef<

@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
@@ -11,7 +11,7 @@ import { WithInteraction } from '../with-interaction';
 import { switchStyle } from './style';
 
 import type { SwitchProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const Switch = forwardRef<
   HTMLButtonElement,

@@ -12,7 +12,7 @@ import type {
 import type { SearchFieldProps } from '../../components/search-field/types';
 import type { SegmentedControlProps } from '../../components/segmented-control/types';
 import type { TextButtonProps } from '../../components/text-button/types';
-import type { ResponsiveProps } from '@montage-ui/engine';
+import type { ResponsiveProps } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 export type InheritedSize<S> = {

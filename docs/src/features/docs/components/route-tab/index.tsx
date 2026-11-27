@@ -1,5 +1,5 @@
 'use client';
-import { Box, Tab, TabList, TabListItem } from '@montage-ui/core';
+import { Box, Tab, TabList, TabListItem } from '@buccl-ui/core';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
@@ -11,7 +11,7 @@ import useRouteScroll from '../../hooks/use-route-scroll';
 
 import { tabScrollStyle, tabStyle } from './style';
 
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 
 type Props = {
   tabs: Array<{

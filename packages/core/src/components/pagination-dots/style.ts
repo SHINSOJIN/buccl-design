@@ -1,10 +1,10 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { addOpacity } from '../../utils';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { PaginationDotsProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const paginationDotsWrapperStyle =
   ({

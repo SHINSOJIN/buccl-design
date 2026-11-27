@@ -1,9 +1,9 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import { gradient, typographyStyle } from '../../utils';
 
 import type { ActionAreaButtonProps, ActionAreaProps } from './types';
-import type { Merge, Theme } from '@montage-ui/engine';
+import type { Merge, Theme } from '@buccl-ui/engine';
 
 export const actionAreaStyle =
   ({ divider, background, extra, backgroundColor }: ActionAreaProps) =>

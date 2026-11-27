@@ -1,2 +1,2 @@
-import '@montage-ui/core/theme.css';
-import '@montage-ui/core/reset.css';
+import '@buccl-ui/core/theme.css';
+import '@buccl-ui/core/reset.css';

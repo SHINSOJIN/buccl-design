@@ -1,4 +1,4 @@
-import { Switch } from '@montage-ui/core';
+import { Switch } from '@buccl-ui/core';
 
 export const MediumSwitch = () => {
   return (

@@ -1,13 +1,13 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
-import lottie from 'lottie-web/build/player/lottie_light.min';
+import lottie from 'lottie-web/build/player/lottie_light.min.js';
 import { forwardRef, memo, useCallback, useEffect, useRef } from 'react';
 
 import type { AnimationConfig, AnimationItem } from 'lottie-web';
 import type { ComponentPropsWithoutRef } from 'react';
 
 /**
- * @deprecated use `@montage-ui/core` Loading instead
+ * @deprecated use `buccl-ui` Loading instead
  */
 const Loading = memo(
   forwardRef<

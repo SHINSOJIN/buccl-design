@@ -1,5 +1,5 @@
 {
-  "name": "@montage-ui/test-tree-shaking",
+  "name": "@buccl-ui/test-tree-shaking",
   "private": true,
   "type": "module",
   "scripts": {
@@ -7,9 +7,8 @@
     "test": "pnpm run build && size-limit"
   },
   "devDependencies": {
-    "@montage-ui/core": "workspace:*",
-    "@montage-ui/icon": "workspace:*",
     "@vitejs/plugin-react-swc": "^4.3.3",
+    "buccl-ui": "workspace:*",
     "rolldown-vite": "^7.3.1"
   },
   "dependencies": {

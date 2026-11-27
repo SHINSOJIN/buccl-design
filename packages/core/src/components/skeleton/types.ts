@@ -4,7 +4,7 @@ import type {
   ThemeColorsToken,
   ThemeOpacityToken,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { CSSProperties } from 'react';
 
 type SkeletonDefaultProps = WithSxProps<{

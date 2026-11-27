@@ -1,5 +1,5 @@
 'use client';
-import { FlexBox } from '@montage-ui/core';
+import { FlexBox } from '@buccl-ui/core';
 
 import FadeInOut from '@/components/fade-in-out';
 

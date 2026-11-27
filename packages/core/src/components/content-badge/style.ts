@@ -1,11 +1,11 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import { addOpacity } from '../../utils/color';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 import { typographyStyle } from '../../utils/typography';
 
 import type { ContentBadgeProps } from './types';
-import type { Theme, ThemeColorsToken } from '@montage-ui/engine';
+import type { Theme, ThemeColorsToken } from '@buccl-ui/engine';
 
 export const contentBadgeStyle =
   ({ xs, sm, md, lg, xl, ...props }: ContentBadgeProps) =>

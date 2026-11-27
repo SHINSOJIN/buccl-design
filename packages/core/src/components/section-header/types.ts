@@ -4,7 +4,7 @@ import type {
   ResponsiveProps,
   ThemeColorsToken,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 export type SectionHeaderDefaultProps = WithSxProps<{

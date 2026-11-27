@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { forwardRef, useId } from 'react';
 
@@ -12,7 +12,7 @@ import type { ButtonProps } from './types';
 import type {
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef, SyntheticEvent } from 'react';
 
 const Button = forwardRef(

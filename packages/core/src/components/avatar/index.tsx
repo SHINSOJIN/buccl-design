@@ -1,9 +1,9 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import {
   IconCompanyFill,
   IconGraduationFill,
   IconPersonFill,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
 import { forwardRef, useEffect, useId, useMemo, useRef, useState } from 'react';
 
 import { useInheritedSize } from '../../hooks/internal/use-slot-defaults';
@@ -17,7 +17,7 @@ import {
 } from './style';
 
 import type { AvatarProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 /**
  * Fallback icon occupies 2/3 of the avatar, centered.

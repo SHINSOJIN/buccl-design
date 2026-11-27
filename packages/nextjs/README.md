@@ -1,15 +1,13 @@
-# `@montage-ui/nextjs`
+# `@buccl-ui/nextjs`
 
 [English](./README.md) | [한국어](./README.ko.md)
 
 Next.js integration for Montage. Provides `AppRouterCacheProvider`, `AppCacheProvider`, `DocumentHeadTags`, and SSR utilities for Emotion. Supports both App Router and Page Router.
 
-## Installation
+Internal workspace package — it is not published on its own. Its build ships inside [`buccl-ui`](../buccl-ui/README.md) as the `buccl-ui/nextjs` entry point:
 
-```sh
-pnpm i @montage-ui/nextjs
+```tsx
+import { … } from 'buccl-ui/nextjs';
 ```
 
-> **Note:** `@montage-ui/nextjs` must be installed with the **same version** as other `@montage-ui/*` packages (e.g., `@montage-ui/core`). Mismatched versions can cause duplicate theme contexts and unexpected styling issues.
-
-For setup instructions, see [`@montage-ui/core`](https://github.com/wanteddev/montage-web/blob/main/packages/core/README.md).
+For installation and setup, see the [`buccl-ui` README](../buccl-ui/README.md).

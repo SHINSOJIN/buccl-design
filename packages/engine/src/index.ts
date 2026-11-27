@@ -5,7 +5,7 @@ export {
   typographyVar,
   getColorByToken,
   addHexOpacity,
-} from '@montage-ui/theme';
+} from '@buccl-ui/theme';
 
 export * from './components';
 export * from './context';

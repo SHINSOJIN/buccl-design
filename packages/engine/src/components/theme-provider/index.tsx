@@ -1,4 +1,4 @@
-import { theme } from '@montage-ui/theme';
+import { theme } from '@buccl-ui/theme';
 import { Fragment, useMemo } from 'react';
 
 import ThemeContext from '../../context';

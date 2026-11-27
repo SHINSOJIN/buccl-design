@@ -1,9 +1,9 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { hoverInteractionStyle } from '../with-interaction/style';
 
 import type { MenuActionAreaContentProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const menuPopoverContentStyle = (theme: Theme) => css`
   padding: 0;

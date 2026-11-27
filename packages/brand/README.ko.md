@@ -1,13 +1,13 @@
-# `@montage-ui/brand`
+# `@buccl-ui/brand`
 
 [English](./README.md) | [한국어](./README.ko.md)
 
 Montage의 브랜드 에셋 패키지입니다. 로고 등 브랜드 관련 리소스를 제공합니다.
 
-## 설치
+저장소 안에서만 쓰는 내부 패키지이며 따로 배포하지 않습니다. 빌드 결과는 [`buccl-ui`](../buccl-ui/README.ko.md)의 `buccl-ui/brand` 진입점으로 함께 배포됩니다.
 
-```sh
-pnpm i @montage-ui/brand
+```tsx
+import { … } from 'buccl-ui/brand';
 ```
 
-> **주의:** `@montage-ui/brand`는 다른 `@montage-ui/*` 패키지(예: `@montage-ui/core`)와 **동일한 버전**으로 설치해야 합니다. 버전이 일치하지 않으면 theme context가 중복 생성되어 예기치 않은 스타일 문제가 발생할 수 있습니다.
+설치와 설정은 [`buccl-ui` README](../buccl-ui/README.ko.md)를 참고해주세요.

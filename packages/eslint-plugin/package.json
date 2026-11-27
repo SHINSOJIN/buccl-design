@@ -1,7 +1,8 @@
 {
-  "name": "@montage-ui/eslint-plugin",
+  "name": "@buccl-ui/eslint-plugin",
   "description": "ESLint plugin for Montage best practices",
-  "version": "4.4.0",
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist"
   ],
@@ -27,16 +28,6 @@
     "watch": "tsdown --watch"
   },
   "license": "MIT",
-  "homepage": "https://montage.wanted.co.kr",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "directory": "packages/eslint-plugin"
-  },
   "devDependencies": {
     "@types/estree": "^1.0.9",
     "@types/estree-jsx": "^1.0.5",

@@ -15,39 +15,30 @@ run({
   valid: [
     {
       code: `
-        import { Avatar } from '@montage-ui/core';
+        import { Avatar } from 'buccl-ui';
 
         <Avatar alt="User avatar" />
       `,
     },
     {
       code: `
-        import { Box } from '@montage-ui/core';
+        import { Box } from 'buccl-ui';
 
         <Box as="img" alt="thumbnail" />
+      `,
+    },
+    {
+      code: `
+        import { Avatar } from 'other-ui';
+
+        <Avatar />
       `,
     },
   ],
   invalid: [
     {
       code: `
-        import * as montage from '@montage-ui/core';
-
-        <montage.Avatar />
-      `,
-      errors: 1,
-    },
-    {
-      code: `
-        import { Avatar as Avatar2 } from '@montage-ui/core';
-
-        <Avatar2 />
-      `,
-      errors: 1,
-    },
-    {
-      code: `
-        import { Avatar } from '@montage-ui/core';
+        import { Avatar } from '@buccl-ui/core';
 
         <Avatar />
       `,
@@ -55,7 +46,31 @@ run({
     },
     {
       code: `
-        import { Box } from '@montage-ui/core';
+        import * as montage from 'buccl-ui';
+
+        <montage.Avatar />
+      `,
+      errors: 1,
+    },
+    {
+      code: `
+        import { Avatar as Avatar2 } from 'buccl-ui';
+
+        <Avatar2 />
+      `,
+      errors: 1,
+    },
+    {
+      code: `
+        import { Avatar } from 'buccl-ui';
+
+        <Avatar />
+      `,
+      errors: 1,
+    },
+    {
+      code: `
+        import { Box } from 'buccl-ui';
 
         <Box as="img" />
       `,
@@ -63,7 +78,7 @@ run({
     },
     {
       code: `
-        import { Thumbnail } from '@montage-ui/core';
+        import { Thumbnail } from 'buccl-ui';
 
         <Thumbnail />
       `,
@@ -71,7 +86,7 @@ run({
     },
     {
       code: `
-        import { CardThumbnail } from '@montage-ui/core';
+        import { CardThumbnail } from 'buccl-ui';
 
         <CardThumbnail />
       `,

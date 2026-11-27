@@ -1,5 +1,5 @@
 import type { DateType, ViewType } from '../date-calendar/types';
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 
 export type DateRangeType = [DateType, DateType];
 

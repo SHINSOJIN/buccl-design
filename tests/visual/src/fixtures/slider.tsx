@@ -1,4 +1,4 @@
-import { Slider } from '@montage-ui/core';
+import { Slider } from '@buccl-ui/core';
 
 export const SingleSlider = () => {
   return (

@@ -1,7 +1,8 @@
 {
-  "name": "@montage-ui/icon",
+  "name": "@buccl-ui/icon",
   "description": "Icon components for the Montage design system",
-  "version": "4.4.0",
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist"
   ],
@@ -23,16 +24,6 @@
     }
   },
   "license": "MIT",
-  "homepage": "https://montage.wanted.co.kr",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "directory": "packages/icon"
-  },
   "scripts": {
     "build": "tsc --noEmit && tsdown",
     "watch": "tsdown --watch"
@@ -43,7 +34,7 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@montage-ui/engine": "workspace:*"
+    "@buccl-ui/engine": "workspace:*"
   },
   "peerDependencies": {
     "@types/react": "^18.0.0 || ^19.0.0",

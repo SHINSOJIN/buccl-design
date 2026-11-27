@@ -11,7 +11,7 @@ import {
   PopoverContent,
   PopoverTrigger,
   Select,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import { cleanup } from '@testing-library/react';
 
 import {

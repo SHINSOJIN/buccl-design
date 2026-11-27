@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { composeRefs } from '@radix-ui/react-compose-refs';
 import { Slot } from '@radix-ui/react-slot';
 import { Children, cloneElement, forwardRef, isValidElement } from 'react';
@@ -6,7 +6,7 @@ import { Children, cloneElement, forwardRef, isValidElement } from 'react';
 import { getWrapperStyle, interactionStyle } from './style';
 
 import type { WithInteractionProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const WithInteraction = forwardRef<
   HTMLDivElement,

@@ -1,5 +1,5 @@
 'use client';
-import { Typography } from '@montage-ui/core';
+import { Typography } from '@buccl-ui/core';
 import { useParams } from 'next/navigation';
 import { Fragment, useMemo } from 'react';
 

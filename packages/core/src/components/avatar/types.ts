@@ -1,5 +1,5 @@
 import type { ImageBaseProps } from '../image-base';
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 type AvatarDefaultProps = WithSxProps<{

@@ -1,6 +1,6 @@
-import { addOpacity, css, typographyStyle } from '@montage-ui/core';
+import { addOpacity, css, typographyStyle } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const mdxRootStyle = (theme: Theme) => css`
   color: ${theme.semantic.foreground.neutral.secondary};

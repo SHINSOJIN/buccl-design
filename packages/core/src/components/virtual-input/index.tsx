@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { usePrevious } from '@radix-ui/react-use-previous';
 import { forwardRef, useEffect, useRef } from 'react';
@@ -7,7 +7,7 @@ import type {
   VirtualCheckboxInputProps,
   VirtualValueInputProps,
 } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const VirtualCheckboxInput = forwardRef<
   HTMLInputElement,

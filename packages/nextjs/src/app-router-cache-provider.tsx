@@ -4,11 +4,11 @@
  *
  * https://github.com/mui/material-ui/blob/master/packages/mui-material-nextjs/src/v13-appRouter/appRouterV13.tsx
  */
-import { CacheProvider, createCache } from '@montage-ui/engine';
+import { CacheProvider, createCache } from '@buccl-ui/engine';
 import { useServerInsertedHTML } from 'next/navigation.js';
 import { type PropsWithChildren, useState } from 'react';
 
-import type { CacheOptions } from '@montage-ui/engine';
+import type { CacheOptions } from '@buccl-ui/engine';
 
 type AppRouterCacheProviderProps = PropsWithChildren<{
   options?: Partial<CacheOptions>;

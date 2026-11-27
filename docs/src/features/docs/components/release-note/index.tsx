@@ -1,6 +1,6 @@
 'use client';
 
-import { Box, Divider } from '@montage-ui/core';
+import { Box, Divider } from '@buccl-ui/core';
 
 import { Heading2 } from '../mdx/section/layout';
 

@@ -7,7 +7,7 @@ import {
   TableHead,
   TableHeadCell,
   TableRow,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import { Fragment } from 'react';
 
 import { Heading2 } from '../layout';

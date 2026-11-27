@@ -1,5 +1,5 @@
 {
-  "name": "@wanteddev/docs",
+  "name": "@buccl-ui/docs",
   "version": "0.0.0",
   "private": true,
   "scripts": {
@@ -18,10 +18,10 @@
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.43.15",
     "@lezer/highlight": "^1.2.5",
-    "@montage-ui/core": "workspace:*",
-    "@montage-ui/icon": "workspace:*",
-    "@montage-ui/lottie": "workspace:*",
-    "@montage-ui/nextjs": "workspace:*",
+    "@buccl-ui/core": "workspace:*",
+    "@buccl-ui/icon": "workspace:*",
+    "@buccl-ui/lottie": "workspace:*",
+    "@buccl-ui/nextjs": "workspace:*",
     "@next/third-parties": "^16.4.3",
     "@octokit/core": "^7.0.8",
     "@react-spring/web": "^10.1.2",

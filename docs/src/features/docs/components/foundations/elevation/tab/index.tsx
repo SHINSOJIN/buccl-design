@@ -1,5 +1,5 @@
 'use client';
-import { Divider } from '@montage-ui/core';
+import { Divider } from '@buccl-ui/core';
 import { sentenceCase } from 'change-case';
 import { useMemo } from 'react';
 

@@ -12,7 +12,7 @@ import Providers from './providers';
 
 import type { Metadata, Viewport } from 'next';
 
-import '@montage-ui/core/global.css';
+import '@buccl-ui/core/global.css';
 
 export const metadata: Metadata = createMetadata({
   title: 'Wanted Design System',

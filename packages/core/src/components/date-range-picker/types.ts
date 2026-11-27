@@ -15,7 +15,7 @@ import type {
   Merge,
   ResponsiveProps,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type {
   ComponentProps,
   ComponentPropsWithoutRef,

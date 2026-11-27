@@ -1,5 +1,5 @@
-import { Box, type DefaultComponentPropsInternal } from '@montage-ui/engine';
-import { IconImage } from '@montage-ui/icon';
+import { Box, type DefaultComponentPropsInternal } from '@buccl-ui/engine';
+import { IconImage } from '@buccl-ui/icon';
 import { forwardRef, useEffect, useRef, useState } from 'react';
 
 import { FlexBox } from '../flex-box';

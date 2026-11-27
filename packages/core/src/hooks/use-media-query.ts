@@ -1,11 +1,11 @@
-import { useTheme } from '@montage-ui/engine';
+import { useTheme } from '@buccl-ui/engine';
 
 import {
   respondMore as originRespondMore,
   respondTo as originRespondTo,
 } from '../utils';
 
-import type { BreakPoint } from '@montage-ui/engine';
+import type { BreakPoint } from '@buccl-ui/engine';
 
 const useMediaQuery = () => {
   const theme = useTheme();

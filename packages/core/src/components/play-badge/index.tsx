@@ -1,4 +1,4 @@
-import { IconPlay } from '@montage-ui/icon';
+import { IconPlay } from '@buccl-ui/icon';
 import { forwardRef } from 'react';
 
 import { FlexBox } from '../flex-box';
@@ -6,7 +6,7 @@ import { FlexBox } from '../flex-box';
 import { playBadgeStyle } from './style';
 
 import type { PlayBadgeProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const PlayBadge = forwardRef<
   HTMLDivElement,

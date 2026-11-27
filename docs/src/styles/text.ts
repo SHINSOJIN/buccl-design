@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/core';
+import { css } from '@buccl-ui/core';
 
 export const breakWordStyle = css`
   overflow-wrap: anywhere;

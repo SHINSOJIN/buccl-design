@@ -12,7 +12,7 @@ createdAt: 2026-11-27
 
 Bubble의 루트는 가로 전체를 차지하는 행이고, 정렬은 컴포넌트가 맡습니다. 감싸는 요소에서 따로 정렬하지 않아도 됩니다.
 
-<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+<Demo code={`import { Bubble, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -30,7 +30,7 @@ export default Demo;`}
 
 꼬리는 보낸 사람 쪽 아래 모서리에 붙습니다. 같은 사람이 연속으로 보낸 메시지는 마지막 말풍선에만 꼬리를 두고, 나머지는 `withTail={false}`로 네 모서리를 모두 둥글게 합니다.
 
-<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+<Demo code={`import { Bubble, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -52,7 +52,7 @@ export default Demo;`}
 
 시각은 `<time>` 요소로 렌더됩니다. 표시 형식은 사용하는 쪽에서 정하고, 기계가 읽을 수 있는 값은 `dateTime`으로 함께 넘겨 주세요.
 
-<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+<Demo code={`import { Bubble, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -78,7 +78,7 @@ export default Demo;`}
 
 `maxWidth`로 최대 너비를 바꿀 수 있습니다. 퍼센트는 행 너비 기준이고, 숫자는 px로 처리합니다.
 
-<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+<Demo code={`import { Bubble, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (

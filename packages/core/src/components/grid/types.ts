@@ -3,7 +3,7 @@ import type {
   ResponsiveProps,
   Theme,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { CSSProperties, ReactNode } from 'react';
 
 export type GridSpacing = keyof Theme['spacing'];

@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Montage (formerly WDS) is Wanted Lab's design system for web. It's a Lerna + Nx monorepo. Public packages are published under `@montage-ui/*` to the npm registry, while internal packages (e.g., `@wanteddev/montage-mcp`) are published to the GitHub Package Private Registry.
+Montage is the BUCCL design system for web, based on Wanted Lab's Montage (MIT). It's a Lerna + Nx monorepo. The only publishable package is `buccl-ui` (`packages/buccl-ui`), assembled at build time from the private `@buccl-ui/*` workspace packages (`buccl-ui` = core, `buccl-ui/theme`, `buccl-ui/engine`, `buccl-ui/icon`, `buccl-ui/lottie`, `buccl-ui/nextjs`, `buccl-ui/brand`). Nothing is published yet, and no npm registry or GitHub remote is configured.
 
 ## Package Dependency Graph
 
@@ -14,9 +14,14 @@ engine (Box, ThemeProvider, polymorphic types — depends on theme + Emotion)
 core, icon, lottie (UI components — depend on engine)
     ↓
 nextjs (Next.js integration — depends on engine)
+    ↓
+buccl-ui (published package — copies the dist of core, theme, engine, icon, lottie, nextjs, brand
+          and rewrites their cross-package imports to relative paths, so one engine instance ships)
 ```
 
-Tooling packages (`codemod`, `mcp`, `eslint-plugin`) are standalone.
+The tooling package `eslint-plugin` is standalone and not part of `buccl-ui`.
+
+`packages/buccl-ui` has no source of its own: `scripts/build.mjs` assembles `dist/<subpath>/` from the internal packages' build output and fails if an internal specifier remains, a `'use client'` file count changes, an import is missing from `dependencies`/`peerDependencies`, or its `LICENSE.md` differs from the root one. When you add a third-party runtime dependency to an internal package, add it to `packages/buccl-ui/package.json` too.
 
 ## Where to make changes (and where not to)
 
@@ -25,7 +30,7 @@ Day-to-day work — adding components, updating styles, reflecting design change
 | Package  | Modify?                                        | Why                                                                                                                                                                                                     |
 | -------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `core`   | **Yes** — primary work surface                 | Component implementations, styles, types live here.                                                                                                                                                     |
-| `icon`   | Via `sync-icons` skill, not by hand            | Icon set is generated from Figma. Manual edits get overwritten on the next sync.                                                                                                                        |
+| `icon`   | Rarely, by hand                                | The icon set was generated from the upstream Montage Figma file. The Figma sync tooling was removed, so icon changes are now made directly in `packages/icon/src`.                                      |
 | `lottie` | Yes (rare)                                     | Only when adding/updating Lottie assets.                                                                                                                                                                |
 | `theme`  | **Almost never** — token additions only        | Adding a new semantic token is OK when one is genuinely missing. Renaming/removing tokens, or changing the token shape, is a breaking change for every consumer of `core`. Coordinate before touching.  |
 | `engine` | **Almost never** — `Box`/types/`sx` are stable | Box, ThemeProvider, polymorphic types, the `sx` prop runtime, `useSxProps`. These are the primitives every component depends on; bugs here ripple through the entire library. Defer to the maintainers. |

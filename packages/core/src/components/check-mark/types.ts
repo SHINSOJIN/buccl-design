@@ -1,5 +1,5 @@
 import type { CheckboxProps } from '../checkbox/types';
-import type { DefaultComponentProps } from '@montage-ui/engine';
+import type { DefaultComponentProps } from '@buccl-ui/engine';
 
 export type CheckMarkProps = Omit<
   DefaultComponentProps<CheckboxProps, 'button'>,

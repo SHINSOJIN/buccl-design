@@ -1,11 +1,11 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { BUBBLE_DEFAULT_MAX_WIDTH } from './constants';
 import { bubbleContentStyle, bubbleStyle, bubbleTimeStyle } from './style';
 
 import type { BubbleProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 /**
  * A chat message bubble. The root is the full-width row that aligns the

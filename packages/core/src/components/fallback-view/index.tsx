@@ -2,7 +2,7 @@ import {
   type DefaultComponentPropsInternal,
   type PolymorphicComponentInternal,
   type PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import { forwardRef, useMemo } from 'react';
 
 import { Button } from '../button';

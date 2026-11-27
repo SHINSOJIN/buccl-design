@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
 import { forwardRef } from 'react';
@@ -11,7 +11,7 @@ import type { ToggleIconProps } from './types';
 import type {
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef } from 'react';
 
 const ToggleIcon = forwardRef(

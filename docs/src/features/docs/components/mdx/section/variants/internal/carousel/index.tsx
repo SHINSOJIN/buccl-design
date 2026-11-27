@@ -1,4 +1,4 @@
-import { FlexBox, PaginationDots, Thumbnail } from '@montage-ui/core';
+import { FlexBox, PaginationDots, Thumbnail } from '@buccl-ui/core';
 import AutoPlayPlugin from 'embla-carousel-autoplay';
 import useEmblaCarousel from 'embla-carousel-react';
 import { WheelGesturesPlugin } from 'embla-carousel-wheel-gestures';
@@ -8,7 +8,7 @@ import { getImageUrl } from '@/helpers/image';
 
 import { carouselContentStyle, carouselStyle } from './style';
 
-import type { PaginationDotsProps } from '@montage-ui/core';
+import type { PaginationDotsProps } from '@buccl-ui/core';
 
 type Props = {
   paginationDots?: PaginationDotsProps;

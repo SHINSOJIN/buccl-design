@@ -1,6 +1,6 @@
-import { css, gradient, keyframes, respondTo } from '@montage-ui/core';
+import { css, gradient, keyframes, respondTo } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 const mountKeyframe = keyframes`
   0% {

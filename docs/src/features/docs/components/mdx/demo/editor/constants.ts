@@ -1,10 +1,10 @@
+import { addOpacity } from '@buccl-ui/core';
 import { HighlightStyle, syntaxHighlighting } from '@codemirror/language';
 import { EditorView } from '@codemirror/view';
 import { tags as t } from '@lezer/highlight';
-import { addOpacity } from '@montage-ui/core';
 
+import type { Theme } from '@buccl-ui/core';
 import type { Extension } from '@codemirror/state';
-import type { Theme } from '@montage-ui/core';
 
 const tagStyleHighlighter = (theme: Theme) =>
   HighlightStyle.define([

@@ -12,7 +12,7 @@ createdAt: 2025-05-12
 - 기본적으로 TextField 컴포넌트를 사용합니다.
 - 항상 유효한 Date 값을 가지고 있지는 않아요. Invalid date 상태를 가질 수 있습니다.
 
-<Demo code={`import { DatePicker } from '@montage-ui/core';
+<Demo code={`import { DatePicker } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -35,7 +35,7 @@ export default Demo;`}
 - s, ss
 - A, a
 
-<Demo code={`import { DatePicker, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DatePicker, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -61,7 +61,7 @@ export default Demo;`}
   - 기본적으로 timezone은 사용자의 환경에 따라 결정돼요.
   - [dayjs](https://day.js.org/docs/en/timezone/timezone) 에서 지원하는 timezone과 `UTC` 를 모두 import 없이 사용할 수 있습니다.
 
-<Demo code={`import { DatePicker, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DatePicker, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -81,7 +81,7 @@ export default Demo;`}
 
 `'year' | 'month' | 'day'` 를 지원합니다.
 
-<Demo code={`import { DatePicker, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DatePicker, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
 
@@ -122,7 +122,7 @@ export default Demo;`}
 
 `Checkbox` 컴포넌트와 함께 사용할 때에는 `disableLastUnitClickClose` prop 을 사용하여 더욱 자연스러운 동작을 구현할 수 있습니다.
 
-<Demo code={`import { DatePicker, FlexBox, PickerActionArea, PickerActionAreaButton, FormControl, FormControlField, FormControlLabel, Checkbox } from '@montage-ui/core';
+<Demo code={`import { DatePicker, FlexBox, PickerActionArea, PickerActionAreaButton, FormControl, FormControlField, FormControlLabel, Checkbox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -182,7 +182,7 @@ export default Demo;`}
 - 키보드 조작을 통해서는 범위를 벗어나는 값을 입력할 수 있습니다.
 - Invalid date 상태를 가질 수 있습니다.
 
-<Demo code={`import { DatePicker, FlexBox, FormControlNegativeMessage, FormControl, FormControlLabel, FormControlField } from '@montage-ui/core';
+<Demo code={`import { DatePicker, FlexBox, FormControlNegativeMessage, FormControl, FormControlLabel, FormControlField } from 'buccl-ui';
 import { Controller, useForm } from 'react-hook-form';
 
 const minDate = new Date('2000-01-01');
@@ -259,7 +259,7 @@ Form과 관련된 컴포넌트와 함께 사용할 수 있습니다.
 - `FormControlMessageAccessory`
 
 
-<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, DatePicker } from '@montage-ui/core';
+<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, DatePicker } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -284,7 +284,7 @@ export default Demo;`}
 
 `FormControl` 과 함께 사용한다면 FormControl에 size를 주어 전파할 수 있습니다.
 
-<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, DatePicker, DatePickerField } from '@montage-ui/core';
+<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, DatePicker, DatePickerField } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -323,7 +323,7 @@ export default Demo;`}
 
 > react 18.3 미만의 버전을 사용 중이라면, `forwardRef` 를 필수로 작성해주세요.
 
-<Demo code={`import { DatePicker, DatePickerFieldProps, Chip, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DatePicker, DatePickerFieldProps, Chip, FlexBox } from 'buccl-ui';
 import { forwardRef, useState } from 'react';
 
 const CustomChipField = forwardRef<HTMLDivElement, DatePickerFieldProps>(
@@ -381,7 +381,7 @@ export default Demo;`}
 
 > 제어 컴포넌트와 비제어 컴포넌트는 [React 공식 문서](https://react.dev/learn/sharing-state-between-components#controlled-and-uncontrolled-components) 를 참조해주세요.
 
-<Demo code={`import { DatePicker, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DatePicker, FlexBox } from 'buccl-ui';
 import { useState } from 'react';
 
 const Demo = () => {
@@ -402,7 +402,7 @@ export default Demo;`}
 
 `DateRangePicker` 컴포넌트를 사용하여 두 개의 날짜 범위를 선택할 수 있습니다.
 
-<Demo code={`import { DateRangePicker, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DateRangePicker, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -421,7 +421,7 @@ Range picker에서는 `calendars` prop 을 사용하여 달력의 개수를 조�
 
 - Responsive props 를 지원하여 Breakpoint 별로 달력의 개수를 조정할 수 있습니다.
 
-<Demo code={`import { DateRangePicker, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DateRangePicker, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -442,7 +442,7 @@ Range picker에서는 `view` prop 을 사용하여 선택 UI를 조정할 수 �
 
 - `'year' | 'month' | 'day'` 를 지원합니다.
 
-<Demo code={`import { DateRangePicker, FlexBox } from '@montage-ui/core';
+<Demo code={`import { DateRangePicker, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -461,7 +461,7 @@ export default Demo;`}
 
 일반 Picker와 같이 `min`, `max` prop 을 사용하여 최소값과 최대값을 설정할 수 있습니다.
 
-<Demo code={`import { DateRangePicker, FlexBox, FormControlNegativeMessage, FormControl, FormControlLabel, FormControlField } from '@montage-ui/core';
+<Demo code={`import { DateRangePicker, FlexBox, FormControlNegativeMessage, FormControl, FormControlLabel, FormControlField } from 'buccl-ui';
 import { Controller, useForm } from 'react-hook-form';
 
 const minDate = new Date('2000-01-01');
@@ -537,7 +537,7 @@ Range picker에서도 `PickerActionArea` 를 사용하여 하단 영역의 버�
 
 `Checkbox` 컴포넌트와 함께 사용할 때에는 `disableLastDateClickClose` prop 을 사용하여 더욱 자연스러운 동작을 구현할 수 있습니다.
 
-<Demo code={`import { DateRangePicker, FlexBox, PickerActionArea, PickerActionAreaButton } from '@montage-ui/core';
+<Demo code={`import { DateRangePicker, FlexBox, PickerActionArea, PickerActionAreaButton } from 'buccl-ui';
 
 const Demo = () => {
   return (

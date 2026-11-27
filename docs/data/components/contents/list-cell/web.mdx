@@ -9,7 +9,7 @@ updatedAt: 2025-06-17
 
 인터랙션이 가능한 리스트 셀입니다.
 
-<Demo code={`import { List, ListCell } from '@montage-ui/core';
+<Demo code={`import { List, ListCell } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -61,7 +61,7 @@ export default Demo;`}
 
 좌/우측 padding이 없으며, 인터렉션 레이어만 바깥으로 넘어가서 노출됩니다.
 
-<Demo code={`import { List, ListCell } from '@montage-ui/core';
+<Demo code={`import { List, ListCell } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -85,7 +85,7 @@ export default Demo;`}
 좌/우측 padding이 생기며, 인터렉션 레이어와 너비가 일치하도록 합니다.
 또한 Border radius를 제거합니다.
 
-<Demo code={`import { List, ListCell } from '@montage-ui/core';
+<Demo code={`import { List, ListCell } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -115,7 +115,7 @@ export default Demo;`}
 selected 상태일 때는 우측에 체크 아이콘이 기본으로 표시됩니다.
 `trailingContent`를 직접 지정하면 교체되며, `null`을 전달하면 제거할 수 있습니다.
 
-<Demo code={`import { List, ListCell } from '@montage-ui/core';
+<Demo code={`import { List, ListCell } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -143,7 +143,7 @@ export default Demo;`}
 
 인터렉션 효과가 발생할 때는 자동 숨김처리 됩니다.
 
-<Demo code={`import { List, ListCell } from '@montage-ui/core';
+<Demo code={`import { List, ListCell } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -172,7 +172,7 @@ export default Demo;`}
 
 `verticalPadding="none"` 일 때에는 인터렉션 영역이 비활성화됩니다.
 
-<Demo code={`import { List, ListCell } from '@montage-ui/core';
+<Demo code={`import { List, ListCell } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -218,8 +218,8 @@ Cell을 클릭했을 때 자동으로 leadingContent, trailingContent 내부의 
 - thumbnail
 - custom
 
-<Demo code={`import { Checkbox, Thumbnail, Avatar, List, ListCell, ListCellContent, Radio } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { Checkbox, Thumbnail, Avatar, List, ListCell, ListCellContent, Radio } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -325,8 +325,8 @@ export default Demo;`}
 <br/>
 `chevron` 을 활성화 하여 우측에 화살표 아이콘을 추가할 수 있습니다.
 
-<Demo code={`import { List, ListCell, ListCellContent, CheckMark, TextButton, Button, ContentBadge, ToggleIcon, IconButton, Switch } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { List, ListCell, ListCellContent, CheckMark, TextButton, Button, ContentBadge, ToggleIcon, IconButton, Switch } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -472,7 +472,7 @@ export default Demo;`}
 - content-badge
 - custom
 
-<Demo code={`import { List, ListCell, ListCellLabelTrailing, ContentBadge } from '@montage-ui/core';
+<Demo code={`import { List, ListCell, ListCellLabelTrailing, ContentBadge } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -512,7 +512,7 @@ export default Demo;`}
 - content-badge
 - custom
 
-<Demo code={`import { List, ListCell, ListCellExtraContent, ContentBadge } from '@montage-ui/core';
+<Demo code={`import { List, ListCell, ListCellExtraContent, ContentBadge } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -564,7 +564,7 @@ export default Demo;`}
 
 기본 수직 정렬은 `flex-start`입니다. `alignItems`로 수직 정렬을 조정할 수 있습니다.
 
-<Demo code={`import { List, ListCell, ListCellContent, ContentBadge, ListCellExtraContent, Checkbox, Thumbnail } from '@montage-ui/core'; 
+<Demo code={`import { List, ListCell, ListCellContent, ContentBadge, ListCellExtraContent, Checkbox, Thumbnail } from 'buccl-ui'; 
 
 const Demo = () => {
   return (
@@ -653,8 +653,8 @@ export default Demo;`}
 
 `ellipsis` 속성을 사용하여 Content가 넘치는 경우 말줄임표로 표시할 수 있습니다.
 
-<Demo code={`import { List, ListCell, ListCellContent } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { List, ListCell, ListCellContent } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const TITLE = '동해물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한사람 대한으로 길이 보전하세.';
 const DESCRIPTION = '남산위에 저 소나무 철갑을 두른 듯 바람서리 불변함은 우리 기상일세 무궁화 삼천리 화려 강산 대한사람 대한으로 길이 보전하세.';

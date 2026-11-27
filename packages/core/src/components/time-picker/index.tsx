@@ -1,5 +1,5 @@
-import { type DefaultComponentPropsInternal } from '@montage-ui/engine';
-import { IconClock } from '@montage-ui/icon';
+import { type DefaultComponentPropsInternal } from '@buccl-ui/engine';
+import { IconClock } from '@buccl-ui/icon';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { useCallbackRef } from '@radix-ui/react-use-callback-ref';

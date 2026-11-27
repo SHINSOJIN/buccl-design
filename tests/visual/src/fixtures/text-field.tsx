@@ -1,5 +1,5 @@
-import { TextField, TextFieldContent } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+import { TextField, TextFieldContent } from '@buccl-ui/core';
+import { IconBlank } from '@buccl-ui/icon';
 
 export const DefaultTextField = () => {
   return (

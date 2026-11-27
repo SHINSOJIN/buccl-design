@@ -1,10 +1,10 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { dividerStyle } from './style';
 
 import type { DividerProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const Divider = forwardRef<
   HTMLHRElement,

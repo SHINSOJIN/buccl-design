@@ -1,5 +1,5 @@
-import { Box } from '@montage-ui/engine';
-import { IconCheckThick } from '@montage-ui/icon';
+import { Box } from '@buccl-ui/engine';
+import { IconCheckThick } from '@buccl-ui/icon';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
 import { forwardRef, useCallback, useMemo } from 'react';
 
@@ -25,7 +25,7 @@ import type {
   ProgressTrackerLabelContentProps,
   ProgressTrackerProps,
 } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const ProgressTracker = forwardRef<
   HTMLOListElement,

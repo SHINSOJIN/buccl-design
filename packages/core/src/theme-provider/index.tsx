@@ -1,4 +1,4 @@
-import { Global, ThemeProvider as WdsThemeProvider } from '@montage-ui/engine';
+import { Global, ThemeProvider as WdsThemeProvider } from '@buccl-ui/engine';
 
 import useThemeControl from '../hooks/use-theme-control';
 

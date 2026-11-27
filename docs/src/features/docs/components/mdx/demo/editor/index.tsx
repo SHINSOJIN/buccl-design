@@ -1,4 +1,11 @@
 import {
+  Box,
+  ScrollArea,
+  Typography,
+  useCallbackRef,
+  useTheme,
+} from '@buccl-ui/core';
+import {
   autocompletion,
   closeBrackets,
   closeBracketsKeymap,
@@ -40,13 +47,6 @@ import {
   keymap,
   lineNumbers,
 } from '@codemirror/view';
-import {
-  Box,
-  ScrollArea,
-  Typography,
-  useCallbackRef,
-  useTheme,
-} from '@montage-ui/core';
 import {
   startTransition,
   useCallback,

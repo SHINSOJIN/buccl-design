@@ -2,8 +2,8 @@ import {
   Box,
   type DefaultComponentPropsInternal,
   useTheme,
-} from '@montage-ui/engine';
-import { IconChevronLeftSmall, IconChevronRightSmall } from '@montage-ui/icon';
+} from '@buccl-ui/engine';
+import { IconChevronLeftSmall, IconChevronRightSmall } from '@buccl-ui/icon';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import dayjs from 'dayjs';
 import {
@@ -70,7 +70,7 @@ import type {
   DateRangeType,
   RangeDateItemProps,
 } from './types';
-import type { BreakPoint } from '@montage-ui/engine';
+import type { BreakPoint } from '@buccl-ui/engine';
 import type { Dayjs } from 'dayjs';
 import type { KeyboardEvent } from 'react';
 

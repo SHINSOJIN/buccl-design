@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 import objectPath from 'object-path';
 
 import { respondMore } from '../media';
@@ -10,7 +10,7 @@ import type {
   ResponsiveProps,
   SerializedStyles,
   Theme,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 
 /**
  * The actual shape of a single breakpoint value inside `ResponsiveProps<T>` —

@@ -7,13 +7,13 @@ import {
   TooltipGroup,
   TooltipTrigger,
   Typography,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import {
   IconCircleExclamationFill,
   IconCopy,
   IconImage,
   IconRefresh,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
 
 import { errorStyle, toolbarStyle } from './style';
 

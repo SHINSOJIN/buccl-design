@@ -1,5 +1,5 @@
-import { ToggleIcon } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+import { ToggleIcon } from '@buccl-ui/core';
+import { IconBlank } from '@buccl-ui/icon';
 
 export const DefaultToggleIcon = () => {
   return (

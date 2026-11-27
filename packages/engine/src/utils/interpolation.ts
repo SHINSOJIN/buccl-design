@@ -1,5 +1,5 @@
+import type { Theme } from '@buccl-ui/theme';
 import type { Interpolation } from '@emotion/react';
-import type { Theme } from '@montage-ui/theme';
 
 export const interpolationTheme = (
   expressions: Interpolation<Theme>,

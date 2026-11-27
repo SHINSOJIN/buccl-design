@@ -1,4 +1,4 @@
-import { Typography } from '@montage-ui/core';
+import { Typography } from '@buccl-ui/core';
 import { Fragment } from 'react';
 
 import { ulStyle } from './style';

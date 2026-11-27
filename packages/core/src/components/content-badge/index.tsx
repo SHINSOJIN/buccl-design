@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { useInheritedSize } from '../../hooks/internal/use-slot-defaults';
@@ -6,7 +6,7 @@ import { useInheritedSize } from '../../hooks/internal/use-slot-defaults';
 import { contentBadgeStyle } from './style';
 
 import type { ContentBadgeProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const ContentBadge = forwardRef<
   HTMLSpanElement,

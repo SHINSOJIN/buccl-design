@@ -1,5 +1,5 @@
-import { Button } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+import { Button } from '@buccl-ui/core';
+import { IconBlank } from '@buccl-ui/icon';
 
 export const SolidButton = () => {
   return (

@@ -1,6 +1,6 @@
 'use client';
-import { respondTo } from '@montage-ui/core';
-import { FlexBox } from '@montage-ui/core';
+import { respondTo } from '@buccl-ui/core';
+import { FlexBox } from '@buccl-ui/core';
 
 import type { PropsWithChildren } from 'react';
 

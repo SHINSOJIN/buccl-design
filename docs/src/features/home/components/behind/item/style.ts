@@ -1,6 +1,6 @@
-import { addOpacity, css, respondTo } from '@montage-ui/core';
+import { addOpacity, css, respondTo } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const carouselItemStyle = (theme: Theme) => css`
   --carousel-item-width: calc((100% - var(--carousel-item-gap) * 2) / 3);

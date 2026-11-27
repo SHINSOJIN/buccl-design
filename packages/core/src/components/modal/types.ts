@@ -9,7 +9,7 @@ import type {
   Merge,
   ResponsiveProps,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { SlotProps } from '@radix-ui/react-slot';
 import type { CSSProperties, PropsWithChildren, ReactNode } from 'react';
 

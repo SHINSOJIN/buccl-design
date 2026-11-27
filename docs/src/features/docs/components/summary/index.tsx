@@ -1,4 +1,4 @@
-import { Divider, FlexBox } from '@montage-ui/core';
+import { Divider, FlexBox } from '@buccl-ui/core';
 import { sentenceCase } from 'change-case';
 import { useParams } from 'next/navigation';
 import { useMemo } from 'react';

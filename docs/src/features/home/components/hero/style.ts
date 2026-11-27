@@ -1,6 +1,6 @@
-import { css, keyframes, respondTo } from '@montage-ui/core';
+import { css, keyframes, respondTo } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const wrapperStyle = (theme: Theme) => css`
   width: 100%;

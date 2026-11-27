@@ -2,7 +2,7 @@ import { MIN_INTERACTION_SIZE_PX } from './constants';
 
 import type { CompactSize } from './constants';
 import type { IconButtonProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const resolveCompactSize = (
   size: IconButtonProps['size'],

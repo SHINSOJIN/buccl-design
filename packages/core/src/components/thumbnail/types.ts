@@ -1,6 +1,6 @@
 import type { ImageBaseProps } from '../image-base';
 import type { SkeletonProps } from '../skeleton/types';
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 import type { CSSProperties, ReactNode } from 'react';
 
 type ThumbnailDefaultProps = WithSxProps<{

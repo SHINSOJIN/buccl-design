@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/core';
+import { css } from '@buccl-ui/core';
 
 export const carouselWrapperStyle = css`
   width: calc(100% + var(--layout-padding-inline) * 2);

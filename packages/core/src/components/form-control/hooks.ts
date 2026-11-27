@@ -17,7 +17,7 @@ import type {
   SlotDefaultsMap,
 } from '../../hooks/internal/use-slot-defaults';
 import type { FormControlProps } from './types';
-import type { ResponsiveProps } from '@montage-ui/engine';
+import type { ResponsiveProps } from '@buccl-ui/engine';
 
 type FormFieldSize = NonNullable<FormControlProps['size']>;
 

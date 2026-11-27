@@ -1,4 +1,4 @@
-import { Button, DatePicker, TimePicker } from '@montage-ui/core';
+import { Button, DatePicker, TimePicker } from '@buccl-ui/core';
 import { cleanup } from '@testing-library/react';
 
 import {

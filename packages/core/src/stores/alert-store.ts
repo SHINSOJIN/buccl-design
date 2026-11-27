@@ -4,7 +4,7 @@ import { createStore as create } from 'zustand/vanilla';
 
 import { generateId } from './helpers';
 
-import type { SxProp } from '@montage-ui/engine';
+import type { SxProp } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 import type { StoreApi } from 'zustand';
 

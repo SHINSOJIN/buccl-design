@@ -1,5 +1,5 @@
 {
-  "name": "@montage-ui/api-generator",
+  "name": "@buccl-ui/api-generator",
   "private": true,
   "scripts": {
     "build": "tsx src/index.ts"

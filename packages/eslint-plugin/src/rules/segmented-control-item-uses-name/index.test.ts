@@ -16,7 +16,7 @@ run({
   valid: [
     {
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly defaultValue="0">
           <SegmentedControlItem value="0" aria-label="Board view" />
@@ -26,7 +26,7 @@ run({
     },
     {
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly defaultValue="0">
           <SegmentedControlItem value="0" aria-labelledby="board-label" />
@@ -36,7 +36,7 @@ run({
     {
       // not iconOnly — the item text provides the accessible name
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl defaultValue="0">
           <SegmentedControlItem value="0">Board</SegmentedControlItem>
@@ -45,7 +45,7 @@ run({
     },
     {
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly={false} defaultValue="0">
           <SegmentedControlItem value="0">Board</SegmentedControlItem>
@@ -55,7 +55,7 @@ run({
     {
       // dynamic iconOnly value — not statically knowable, skip
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly={props.iconOnly} defaultValue="0">
           <SegmentedControlItem value="0">Board</SegmentedControlItem>
@@ -65,7 +65,7 @@ run({
     {
       // item outside any SegmentedControl (composed elsewhere) — out of scope
       code: `
-        import { SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControlItem value="0" />
       `,
@@ -83,7 +83,7 @@ run({
     {
       // map-rendered items with aria-label
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly defaultValue="0">
           {items.map((item) => (
@@ -96,7 +96,17 @@ run({
   invalid: [
     {
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from '@buccl-ui/core';
+
+        <SegmentedControl iconOnly defaultValue="0">
+          <SegmentedControlItem value="0" />
+        </SegmentedControl>
+      `,
+      errors: 1,
+    },
+    {
+      code: `
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly defaultValue="0">
           <SegmentedControlItem value="0" />
@@ -107,7 +117,7 @@ run({
     },
     {
       code: `
-        import * as montage from '@montage-ui/core';
+        import * as montage from 'buccl-ui';
 
         <montage.SegmentedControl iconOnly defaultValue="0">
           <montage.SegmentedControlItem value="0" />
@@ -118,7 +128,7 @@ run({
     {
       // aliased import
       code: `
-        import { SegmentedControl as Control, SegmentedControlItem as Item } from '@montage-ui/core';
+        import { SegmentedControl as Control, SegmentedControlItem as Item } from 'buccl-ui';
 
         <Control iconOnly defaultValue="0">
           <Item value="0" />
@@ -129,7 +139,7 @@ run({
     {
       // map-rendered items without aria-label are still inside the iconOnly root
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly defaultValue="0">
           {items.map((item) => (
@@ -141,7 +151,7 @@ run({
     },
     {
       code: `
-        import { SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
+        import { SegmentedControl, SegmentedControlItem } from 'buccl-ui';
 
         <SegmentedControl iconOnly={true} defaultValue="0">
           <SegmentedControlItem value="0" />

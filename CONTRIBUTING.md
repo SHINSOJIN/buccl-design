@@ -46,17 +46,19 @@ pnpm -F docs dev
 
 This is a monorepo managed with [Lerna](https://lerna.js.org/) and [Nx](https://nx.dev/).
 
-| Package                                                 | Description                                    |
-| ------------------------------------------------------- | ---------------------------------------------- |
-| [`@montage-ui/core`](./packages/core)                   | Core UI component library                      |
-| [`@montage-ui/engine`](./packages/engine)               | Styling engine                                 |
-| [`@montage-ui/theme`](./packages/theme)                 | Design tokens and theme definitions            |
-| [`@montage-ui/icon`](./packages/icon)                   | Icon components                                |
-| [`@montage-ui/lottie`](./packages/lottie)               | Lottie animation components                    |
-| [`@montage-ui/nextjs`](./packages/nextjs)               | Next.js integration (App Router & Page Router) |
-| [`@montage-ui/codemod`](./packages/codemod)             | Codemod scripts for migrations                 |
-| [`@montage-ui/eslint-plugin`](./packages/eslint-plugin) | ESLint plugin for Montage best practices       |
-| [`@wanteddev/montage-mcp`](./internal/montage-mcp)      | MCP server for AI-assisted development         |
+Only [`buccl-ui`](./packages/buccl-ui) is published. It is assembled at build time from the private workspace packages below (`pnpm build` builds them in dependency order and then `buccl-ui`).
+
+| Package                                               | Description                                    |
+| ----------------------------------------------------- | ---------------------------------------------- |
+| [`buccl-ui`](./packages/buccl-ui)                     | Published package (bundles the packages below) |
+| [`@buccl-ui/core`](./packages/core)                   | Core UI component library                      |
+| [`@buccl-ui/engine`](./packages/engine)               | Styling engine                                 |
+| [`@buccl-ui/theme`](./packages/theme)                 | Design tokens and theme definitions            |
+| [`@buccl-ui/icon`](./packages/icon)                   | Icon components                                |
+| [`@buccl-ui/lottie`](./packages/lottie)               | Lottie animation components                    |
+| [`@buccl-ui/nextjs`](./packages/nextjs)               | Next.js integration (App Router & Page Router) |
+| [`@buccl-ui/brand`](./packages/brand)                 | Brand asset components                         |
+| [`@buccl-ui/eslint-plugin`](./packages/eslint-plugin) | ESLint plugin for Montage best practices       |
 
 ## Commit Convention
 
@@ -103,8 +105,7 @@ git checkout -b feature/your-feature
 
 ## Reporting Issues
 
-- **Bug Reports** - Use the [Bug Report](https://github.com/wanteddev/montage-web/issues/new?template=bug.yml) template
-- **Questions, Feature Requests** - Use [GitHub Discussions](https://github.com/wanteddev/montage-web/discussions)
+- **Bug Reports, Questions, Feature Requests** - Contact the BUCCL design system maintainers. (A public issue tracker is not set up yet.)
 
 ## License
 

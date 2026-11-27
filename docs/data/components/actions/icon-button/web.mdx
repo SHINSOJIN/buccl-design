@@ -10,8 +10,8 @@ updatedAt: 2026-09-10
 
 접근성을 위해 `aria-label` 속성을 필수로 작성하길 권장합니다.
 
-<Demo code={`import { FlexBox, IconButton } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -34,8 +34,8 @@ export default Demo;`}
 - outlined
 - solid
 
-<Demo code={`import { FlexBox, IconButton } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -65,8 +65,8 @@ export default Demo;`}
 
 `alternative` prop 을 사용하면 blur 효과가 적용되지 않는 환경에서도 자연스러운 스타일을 적용할 수 있습니다.
 
-<Demo code={`import { FlexBox, IconButton } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -93,8 +93,8 @@ export default Demo;`}
 
 `dim` 은 `normal` variant 에서만 동작합니다. 다른 variant 에서는 `highlight` 와 동일하게 동작합니다.
 
-<Demo code={`import { FlexBox, IconButton, Typography } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton, Typography } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -134,8 +134,8 @@ export default Demo;`}
 - `dim`: hover / press 시 아이콘 색상으로 사용됩니다.
 - `none`: 무시됩니다.
 
-<Demo code={`import { FlexBox, IconButton, Typography } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton, Typography } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -172,8 +172,8 @@ export default Demo;`}
 
 [PushBadge](/docs/components/feedback/push-badge/web) 와 함께 사용할 수 있습니다.
 
-<Demo code={`import { FlexBox, IconButton, PushBadge } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton, PushBadge } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -226,8 +226,8 @@ variant 별로 지원하는 size 가 다릅니다.
 아이콘 크기, `normal` variant 의 border-radius 는 가장 가까운 theme 토큰으로 자동 매핑됩니다.
 WCAG 2.2 SC 2.5.8 Target Size 에 따라 박스 크기는 24x24 px 미만으로 줄지 않습니다.
 
-<Demo code={`import { TextButton, FlexBox, IconButton, Typography, Slider } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { TextButton, FlexBox, IconButton, Typography, Slider } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 import { useState } from 'react';
 
 const Demo = () => {
@@ -344,8 +344,8 @@ export default Demo;`}
 
 아래 데모에서 점선은 버튼이 실제로 차지하는 레이아웃 영역입니다. 각 행의 왼쪽은 `interactionOverflow` 를 켠 버튼, 오른쪽은 같은 `size` 의 기본 버튼입니다. hover 하면 레이아웃 바깥으로 그려지는 인터랙션 레이어를 확인할 수 있습니다.
 
-<Demo code={`import { FlexBox, IconButton, Slider, Typography } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton, Slider, Typography } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 import { useState } from 'react';
 
 const Frame = ({ children }) => {
@@ -437,8 +437,8 @@ export default Demo;`}
 
 [PushBadge](/docs/components/feedback/push-badge/web) 와 함께 사용할 때도 동작은 같습니다. 배지는 두 모드 모두 **아이콘 모서리** 에 정렬되므로, `interactionOverflow` 를 켜도 `offsetX` / `offsetY` 를 다시 맞출 필요가 없습니다. 인터랙션 레이어는 배지 뒤로 레이아웃 바깥에 겹쳐 그려집니다.
 
-<Demo code={`import { FlexBox, IconButton, PushBadge, Typography } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, IconButton, PushBadge, Typography } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (

@@ -1,6 +1,6 @@
 import type { FocusScopeProps } from '../focus-scope/types';
 import type { PopperContentProps } from '../popper/types';
-import type { WithSxProps } from '@montage-ui/engine';
+import type { WithSxProps } from '@buccl-ui/engine';
 import type { DismissableLayerProps } from '@radix-ui/react-dismissable-layer';
 import type { SlotProps } from '@radix-ui/react-slot';
 import type { ReactNode } from 'react';

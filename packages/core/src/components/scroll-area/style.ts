@@ -1,7 +1,7 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import type { ScrollBarProps } from './types';
-import type { SerializedStyles, Theme } from '@montage-ui/engine';
+import type { SerializedStyles, Theme } from '@buccl-ui/engine';
 
 export const scrollAreaStyle = css`
   position: relative;

@@ -1,4 +1,4 @@
-import { Typography } from '@montage-ui/core';
+import { Typography } from '@buccl-ui/core';
 
 import ListGroup from './list-group';
 

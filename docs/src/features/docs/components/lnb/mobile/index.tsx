@@ -9,8 +9,8 @@ import {
   ModalNavigation,
   ModalNavigationButton,
   Typography,
-} from '@montage-ui/core';
-import { IconArrowLeft, IconClose } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconArrowLeft, IconClose } from '@buccl-ui/icon';
 import { sentenceCase } from 'change-case';
 import { usePathname } from 'next/navigation';
 import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react';

@@ -1,4 +1,4 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import {
   ellipsisTypographyStyle,
@@ -18,7 +18,7 @@ import type {
   CardTitleProps,
   CardTitleSkeletonProps,
 } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 const cardPlatformStyle = ({ platform }: Pick<CardProps, 'platform'>) => {
   switch (platform) {

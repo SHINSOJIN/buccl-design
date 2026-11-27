@@ -1,10 +1,10 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef, useId } from 'react';
 
 import { LOGO_SYMBOL_GRADIENT } from '../../constants/gradient';
 
 import type { LogoWantedProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 /**
  * @description Wanted brand logo rendered as the "[x] wanted" wordmark

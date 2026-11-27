@@ -1,4 +1,4 @@
-import { FlexBox } from '@montage-ui/core';
+import { FlexBox } from '@buccl-ui/core';
 
 import { SKIP_TARGET_ID } from '@/features/layout/constants';
 

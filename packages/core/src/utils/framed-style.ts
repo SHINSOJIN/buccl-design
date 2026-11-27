@@ -1,7 +1,7 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 import objectPath from 'object-path';
 
-import type { Theme, ThemeShadowToken } from '@montage-ui/engine';
+import type { Theme, ThemeShadowToken } from '@buccl-ui/engine';
 
 export type FramedStyleParams = {
   status?: 'normal' | 'negative';

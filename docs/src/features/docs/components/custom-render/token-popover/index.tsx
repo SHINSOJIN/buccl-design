@@ -3,8 +3,8 @@ import {
   PopoverContent,
   Typography,
   useThemeControl,
-} from '@montage-ui/core';
-import { IconMoon, IconSun } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconMoon, IconSun } from '@buccl-ui/icon';
 
 import { breakWordStyle } from '@/styles/text';
 

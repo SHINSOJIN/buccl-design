@@ -1,10 +1,10 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { typographyStyle } from '../../utils';
 import { activeInteractionStyle } from '../with-interaction/style';
 
 import type { PaginationProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const paginationStyle = ({
   variant,

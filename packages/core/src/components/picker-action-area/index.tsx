@@ -17,7 +17,7 @@ import type {
   DefaultComponentPropsInternal,
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef } from 'react';
 
 const PickerActionArea = forwardRef<

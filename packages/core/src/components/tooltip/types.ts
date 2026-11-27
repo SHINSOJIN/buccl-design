@@ -1,5 +1,5 @@
 import type { PopperContentProps } from '../popper/types';
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 import type { DismissableLayerProps } from '@radix-ui/react-dismissable-layer';
 import type { SlotProps } from '@radix-ui/react-slot';
 import type { PropsWithChildren, ReactNode } from 'react';

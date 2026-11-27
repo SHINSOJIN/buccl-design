@@ -1,7 +1,7 @@
 import {
   IconChevronLeftTightSmall,
   IconChevronRightTightSmall,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
 import { forwardRef, useId, useMemo } from 'react';
@@ -36,7 +36,7 @@ import type {
   PaginationProps,
   PaginationSelectProps,
 } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const Pagination = forwardRef<
   HTMLDivElement,

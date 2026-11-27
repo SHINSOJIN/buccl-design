@@ -4,7 +4,7 @@
 
 [English](./README.md) | [한국어](./README.ko.md)
 
-commonjs test와 tree-shaking test는 추가로 작성할 필요가 없습니다.
+commonjs test와 tree-shaking test는 추가로 작성할 필요가 없습니다. 두 테스트는 배포 패키지 `buccl-ui`를 검사합니다(`pnpm build` 뒤 `pnpm test:commonjs`, `pnpm test:treeshaking`).
 기본적으로 unit test와 visual test를 작성하고, 실제 브라우저에 의존하는
 상호작용(pointer-events 히트테스트, z-index 스태킹, 포털, 포커스 트랩)은
 E2E (interaction) test를 추가합니다 (아래 E2E 섹션 참고).
@@ -53,7 +53,7 @@ describe('...', () => {
 
 ```tsx
 // example
-import { Button } from '@montage-ui/core';
+import { Button } from '@buccl-ui/core';
 
 export const BasicButton = () => {
   return <Button />;
@@ -87,7 +87,7 @@ pnpm exec playwright install chromium
 스낵바, 토스트가 동작합니다).
 
 ```tsx
-import { Button, Modal, ModalContainer, ModalTrigger } from '@montage-ui/core';
+import { Button, Modal, ModalContainer, ModalTrigger } from '@buccl-ui/core';
 import { cleanup } from '@testing-library/react';
 
 import {
@@ -130,4 +130,4 @@ helper는 `tests/e2e/src/helpers.tsx` 에 있습니다:
   실제 사용자 클릭과 동일합니다 — `force` 가 필수입니다. dimmer에 대한 일반
   `userEvent.click` 은 actionability 검사에서 실패합니다.
 
-`pnpm run test:e2e` (또는 `pnpm -F @montage-ui/test-e2e test:watch`) 로 실행합니다.
+`pnpm run test:e2e` (또는 `pnpm -F @buccl-ui/test-e2e test:watch`) 로 실행합니다.

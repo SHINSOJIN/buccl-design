@@ -1,9 +1,9 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { RoundCheckboxProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const roundCheckboxStyle =
   ({ size, xs, sm, md, lg, xl }: RoundCheckboxProps) =>

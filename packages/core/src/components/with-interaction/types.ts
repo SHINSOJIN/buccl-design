@@ -1,4 +1,4 @@
-import type { ThemeColorsToken, WithSxProps } from '@montage-ui/engine';
+import type { ThemeColorsToken, WithSxProps } from '@buccl-ui/engine';
 import type { CSSProperties, ReactNode } from 'react';
 
 export type WithInteractionProps = WithSxProps<{

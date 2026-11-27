@@ -3,7 +3,7 @@ import { createContext } from '@radix-ui/react-context';
 import { CATEGORY_LIST_NAME, CATEGORY_NAME } from './constants';
 
 import type { CategoryListProps } from './types';
-import type { BreakPoint } from '@montage-ui/engine';
+import type { BreakPoint } from '@buccl-ui/engine';
 import type { Dispatch, SetStateAction } from 'react';
 
 export type CategoryContextType = {

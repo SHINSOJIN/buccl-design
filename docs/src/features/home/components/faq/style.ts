@@ -1,6 +1,6 @@
-import { css, respondMore, respondTo } from '@montage-ui/core';
+import { css, respondMore, respondTo } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const accordionSummaryStyle = (theme: Theme) => css`
   && {

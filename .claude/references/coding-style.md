@@ -40,7 +40,7 @@ The component is then re-exported from `packages/core/src/components/index.ts` w
 ### Non-responsive component
 
 ```ts
-import type { WithSxProps } from '@montage-ui/engine';
+import type { WithSxProps } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 export type ContentBadgeDefaultProps = WithSxProps<{
@@ -99,13 +99,13 @@ See [architecture.md](./architecture.md#component-type-system) for `DefaultCompo
 ### Default (fixed-element) pattern
 
 ```tsx
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { contentBadgeStyle } from './style';
 
 import type { ContentBadgeProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const ContentBadge = forwardRef<
   HTMLSpanElement,
@@ -186,14 +186,14 @@ Note the trailing `as PolymorphicComponentInternal<...>` cast — it's required 
 - **Compose event handlers, don't replace them.** When you need to add behavior to `onClick` / `onKeyDown`, use `composeEventHandlers(internalHandler, props.onClick)` from `@radix-ui/primitive` so the consumer's handler still runs.
 - **Provide controllable state via `useControllableState`** (`@radix-ui/react-use-controllable-state`) — it gives you the `value`/`defaultValue`/`onChange` triple for free, matching native form-element semantics.
 - **Set `displayName` from a `constants.ts` constant** when the component is part of a compound — the same string is reused as the context name, so a single source of truth keeps debug output consistent.
-- **Re-export the Props type** at the bottom: `export type { ButtonProps };`. Tooling (docs site, codemods) relies on this.
+- **Re-export the Props type** at the bottom: `export type { ButtonProps };`. Tooling (docs site, API generator) relies on this.
 
 ### Import ordering inside `index.tsx`
 
 Value imports first (external → parent → sibling, blank line between each group), then all type-only imports as one last group. Each group is sorted alphabetically by module path:
 
 ```tsx
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { forwardRef, useId } from 'react';
 
@@ -206,7 +206,7 @@ import type { ButtonProps } from './types';
 import type {
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef, SyntheticEvent } from 'react';
 ```
 
@@ -219,10 +219,10 @@ oxfmt's `sortImports` (`.oxfmtrc.json`) enforces this ordering, including the ty
 When the style needs theme tokens, use the curried form:
 
 ```ts
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import type { ButtonProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const buttonStyle =
   ({ loading, xs, sm, md, lg, xl, ...props }: ButtonProps) =>

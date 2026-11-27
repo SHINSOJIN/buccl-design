@@ -7,7 +7,7 @@ import {
   FlexBox,
   Grid,
   GridItem,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import { capitalCase } from 'change-case';
 import Link from 'next/link';
 import { useCallback, useMemo } from 'react';

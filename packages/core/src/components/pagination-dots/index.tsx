@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import {
   RovingFocusGroup,
   RovingFocusGroupItem,
@@ -11,7 +11,7 @@ import { getPaginationDotScale, getPaginationDotsVisibleArea } from './helpers';
 import { paginationDotsStyle, paginationDotsWrapperStyle } from './style';
 
 import type { PaginationDotsProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const ARROW_KEYS = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'];
 

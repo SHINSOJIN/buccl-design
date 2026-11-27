@@ -1,4 +1,4 @@
-import type { ThemeProvider as WdsThemeProvider } from '@montage-ui/engine';
+import type { ThemeProvider as WdsThemeProvider } from '@buccl-ui/engine';
 import type {
   ComponentPropsWithoutRef,
   Dispatch,

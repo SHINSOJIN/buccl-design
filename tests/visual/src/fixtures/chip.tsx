@@ -1,4 +1,4 @@
-import { Chip } from '@montage-ui/core';
+import { Chip } from '@buccl-ui/core';
 
 export const SolidChip = () => {
   return (

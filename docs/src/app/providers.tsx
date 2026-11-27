@@ -1,6 +1,6 @@
 'use client';
-import { Global, ThemeProvider, respondMore } from '@montage-ui/core';
-import { AppRouterCacheProvider } from '@montage-ui/nextjs';
+import { Global, ThemeProvider, respondMore } from '@buccl-ui/core';
+import { AppRouterCacheProvider } from '@buccl-ui/nextjs';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { type PropsWithChildren, useState } from 'react';
 

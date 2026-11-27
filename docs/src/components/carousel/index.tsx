@@ -1,4 +1,4 @@
-import { Box, FlexBox, Slot } from '@montage-ui/core';
+import { Box, FlexBox, Slot } from '@buccl-ui/core';
 import useEmblaCarousel from 'embla-carousel-react';
 import { WheelGesturesPlugin } from 'embla-carousel-wheel-gestures';
 
@@ -8,7 +8,7 @@ import {
   carouselWrapperStyle,
 } from './style';
 
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 import type {
   HTMLAttributes,
   PropsWithChildren,

@@ -1,5 +1,5 @@
-import { Box } from '@montage-ui/engine';
-import { IconCheckThick, IconLineHorizontalThick } from '@montage-ui/icon';
+import { Box } from '@buccl-ui/engine';
+import { IconCheckThick, IconLineHorizontalThick } from '@buccl-ui/icon';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
@@ -12,7 +12,7 @@ import { useCheckboxContext } from './contexts';
 import { checkboxStyle } from './style';
 
 import type { CheckboxProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const Checkbox = forwardRef<
   HTMLButtonElement,

@@ -1,8 +1,8 @@
-import { FlexBox } from '@montage-ui/core';
+import { FlexBox } from '@buccl-ui/core';
 
 import { wrapperStyle } from './style';
 
-import type { FlexBoxProps } from '@montage-ui/core';
+import type { FlexBoxProps } from '@buccl-ui/core';
 
 type Props = FlexBoxProps;
 

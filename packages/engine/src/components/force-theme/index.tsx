@@ -1,8 +1,4 @@
-import {
-  type Theme,
-  darkOriginTheme,
-  lightOriginTheme,
-} from '@montage-ui/theme';
+import { type Theme, darkOriginTheme, lightOriginTheme } from '@buccl-ui/theme';
 import { useMemo } from 'react';
 
 import ThemeContext from '../../context';

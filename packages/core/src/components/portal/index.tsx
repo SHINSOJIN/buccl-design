@@ -2,7 +2,7 @@ import { Portal as RadixPortal } from '@radix-ui/react-portal';
 import { forwardRef } from 'react';
 
 import type { PortalProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const Portal = forwardRef<
   HTMLDivElement,

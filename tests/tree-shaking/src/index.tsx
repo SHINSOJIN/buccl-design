@@ -1,5 +1,5 @@
-import { Button, ThemeProvider } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+import { Button, ThemeProvider } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 

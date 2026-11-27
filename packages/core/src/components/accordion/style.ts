@@ -1,6 +1,6 @@
-import { css, keyframes } from '@montage-ui/engine';
+import { css, keyframes } from '@buccl-ui/engine';
 
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const accordionStyle = ({
   disabled,

@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { toCssValue } from '../../utils/internal/css';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
@@ -9,7 +9,7 @@ import {
 
 import type { CardProps } from '../card/types';
 import type { ListCardSkeletonProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 const listCardPlatformStyle = ({ platform }: Pick<CardProps, 'platform'>) => {
   switch (platform) {

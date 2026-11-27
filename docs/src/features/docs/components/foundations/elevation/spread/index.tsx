@@ -1,5 +1,5 @@
 'use client';
-import { Box, Typography } from '@montage-ui/core';
+import { Box, Typography } from '@buccl-ui/core';
 
 import { Heading2 } from '@/features/docs/components/mdx/section/layout';
 

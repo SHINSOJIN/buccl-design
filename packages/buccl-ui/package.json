@@ -1,0 +1,179 @@
+{
+  "name": "buccl-ui",
+  "description": "BUCCL design system for the web — components, theme, icons and integrations in one package (based on Montage by Wanted Lab)",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "LICENSE.md"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "types": "./dist/core/index.d.ts",
+  "main": "./dist/core/index.js",
+  "module": "./dist/core/index.mjs",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/core/index.d.mts",
+        "default": "./dist/core/index.mjs"
+      },
+      "types": "./dist/core/index.d.ts",
+      "module": "./dist/core/index.mjs",
+      "require": "./dist/core/index.js",
+      "default": "./dist/core/index.js"
+    },
+    "./theme": {
+      "import": {
+        "types": "./dist/theme/index.d.mts",
+        "default": "./dist/theme/index.mjs"
+      },
+      "types": "./dist/theme/index.d.ts",
+      "module": "./dist/theme/index.mjs",
+      "require": "./dist/theme/index.js",
+      "default": "./dist/theme/index.js"
+    },
+    "./engine": {
+      "import": {
+        "types": "./dist/engine/index.d.mts",
+        "default": "./dist/engine/index.mjs"
+      },
+      "types": "./dist/engine/index.d.ts",
+      "module": "./dist/engine/index.mjs",
+      "require": "./dist/engine/index.js",
+      "default": "./dist/engine/index.js"
+    },
+    "./icon": {
+      "import": {
+        "types": "./dist/icon/index.d.mts",
+        "default": "./dist/icon/index.mjs"
+      },
+      "types": "./dist/icon/index.d.ts",
+      "module": "./dist/icon/index.mjs",
+      "require": "./dist/icon/index.js",
+      "default": "./dist/icon/index.js"
+    },
+    "./lottie": {
+      "import": {
+        "types": "./dist/lottie/index.d.mts",
+        "default": "./dist/lottie/index.mjs"
+      },
+      "types": "./dist/lottie/index.d.ts",
+      "module": "./dist/lottie/index.mjs",
+      "require": "./dist/lottie/index.js",
+      "default": "./dist/lottie/index.js"
+    },
+    "./nextjs": {
+      "import": {
+        "types": "./dist/nextjs/index.d.mts",
+        "default": "./dist/nextjs/index.mjs"
+      },
+      "types": "./dist/nextjs/index.d.ts",
+      "module": "./dist/nextjs/index.mjs",
+      "require": "./dist/nextjs/index.js",
+      "default": "./dist/nextjs/index.js"
+    },
+    "./brand": {
+      "import": {
+        "types": "./dist/brand/index.d.mts",
+        "default": "./dist/brand/index.mjs"
+      },
+      "types": "./dist/brand/index.d.ts",
+      "module": "./dist/brand/index.mjs",
+      "require": "./dist/brand/index.js",
+      "default": "./dist/brand/index.js"
+    },
+    "./global.css": {
+      "types": "./dist/core/global.css.d.ts",
+      "default": "./dist/core/global.css"
+    },
+    "./theme.css": {
+      "types": "./dist/core/theme.css.d.ts",
+      "default": "./dist/core/theme.css"
+    },
+    "./reset.css": {
+      "types": "./dist/core/reset.css.d.ts",
+      "default": "./dist/core/reset.css"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@emotion/cache": "^11.14.0",
+    "@emotion/react": "^11.14.0",
+    "@floating-ui/react": "^0.27.20",
+    "@radix-ui/primitive": "^1.2.0",
+    "@radix-ui/react-collection": "^1.2.0",
+    "@radix-ui/react-compose-refs": "^1.1.5",
+    "@radix-ui/react-context": "~1.1.3",
+    "@radix-ui/react-dismissable-layer": "1.1.12",
+    "@radix-ui/react-portal": "^1.2.0",
+    "@radix-ui/react-roving-focus": "^1.2.1",
+    "@radix-ui/react-scroll-area": "1.2.0",
+    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-use-callback-ref": "^1.1.5",
+    "@radix-ui/react-use-controllable-state": "^1.3.0",
+    "@radix-ui/react-use-previous": "^1.1.4",
+    "@radix-ui/react-use-size": "^1.1.5",
+    "aria-hidden": "^1.2.6",
+    "csstype": "^3.2.3",
+    "dayjs": "^1.11.23",
+    "object-path": "^0.11.8",
+    "react-remove-scroll": "^2.7.2",
+    "zustand": "^5.0.16"
+  },
+  "peerDependencies": {
+    "@emotion/cache": "^11.11.0",
+    "@emotion/react": "^11.11.0",
+    "@emotion/serialize": "^1.1.0",
+    "@emotion/server": "^11.11.0",
+    "@emotion/utils": "^1.2.0",
+    "@types/react": "^18.0.0 || ^19.0.0",
+    "@types/react-dom": "^18.0.0 || ^19.0.0",
+    "lottie-web": "^5.0.0",
+    "next": "^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@emotion/cache": {
+      "optional": true
+    },
+    "@emotion/react": {
+      "optional": true
+    },
+    "@emotion/serialize": {
+      "optional": true
+    },
+    "@emotion/server": {
+      "optional": true
+    },
+    "@emotion/utils": {
+      "optional": true
+    },
+    "@types/react": {
+      "optional": true
+    },
+    "@types/react-dom": {
+      "optional": true
+    },
+    "lottie-web": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@buccl-ui/brand": "workspace:*",
+    "@buccl-ui/core": "workspace:*",
+    "@buccl-ui/engine": "workspace:*",
+    "@buccl-ui/icon": "workspace:*",
+    "@buccl-ui/lottie": "workspace:*",
+    "@buccl-ui/nextjs": "workspace:*",
+    "@buccl-ui/theme": "workspace:*"
+  }
+}

@@ -1,4 +1,4 @@
-import { useTheme } from '@montage-ui/engine';
+import { useTheme } from '@buccl-ui/engine';
 import { useCallback, useEffect, useMemo, useRef } from 'react';
 import { flushSync } from 'react-dom';
 
@@ -31,7 +31,7 @@ import {
 
 import type { SpringHandle } from './helpers';
 import type { ModalBottomSheetSnap, ModalContainerProps } from './types';
-import type { BreakPoint } from '@montage-ui/engine';
+import type { BreakPoint } from '@buccl-ui/engine';
 import type { RefObject } from 'react';
 
 type ResponsiveSlice = Pick<

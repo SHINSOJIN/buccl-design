@@ -1,18 +1,18 @@
-# `@montage-ui/eslint-plugin`
+# `@buccl-ui/eslint-plugin`
 
 [English](./README.md) | [한국어](./README.ko.md)
 
 ## Install
 
-```sh
-pnpm install -D @montage-ui/eslint-plugin
-```
+Internal workspace package — it is not published. Use it inside this repository with `"@buccl-ui/eslint-plugin": "workspace:*"`.
+
+The rules check components imported from `buccl-ui` (and from the internal `@buccl-ui/core`).
 
 Legacy config
 
 ```json
   "extends": [
-    "plugin:@montage-ui/recommended"
+    "plugin:@buccl-ui/recommended"
   ]
 ```
 
@@ -20,14 +20,14 @@ or
 
 ```json
   "extends": [
-    "plugin:@montage-ui/strict"
+    "plugin:@buccl-ui/strict"
   ]
 ```
 
 Flat config
 
 ```ts
-import montagePlugin from '@montage-ui/eslint-plugin';
+import montagePlugin from '@buccl-ui/eslint-plugin';
 
 export default [montagePlugin.flatConfig.recommended];
 ```
@@ -35,7 +35,7 @@ export default [montagePlugin.flatConfig.recommended];
 or
 
 ```ts
-import montagePlugin from '@montage-ui/eslint-plugin';
+import montagePlugin from '@buccl-ui/eslint-plugin';
 
 export default [montagePlugin.flatConfig.strict];
 ```

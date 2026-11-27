@@ -7,7 +7,7 @@ import type {
   DefaultComponentPropsInternal,
   Merge,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type {
   ComponentProps,
   ComponentPropsWithoutRef,

@@ -1,4 +1,4 @@
-import { FlexBox, List, Typography } from '@montage-ui/core';
+import { FlexBox, List, Typography } from '@buccl-ui/core';
 import { usePathname } from 'next/navigation';
 
 import {

@@ -6,7 +6,7 @@ export const defineConfiguration = (opts: Partial<UserConfig>) =>
   defineConfig({
     format: ['cjs', 'esm'],
     // Lowest versions that support both CSS `:has()` and `dvh` units, which the
-    // styles use without `@supports` fallbacks (see MIGRATION.md "지원 브라우저").
+    // styles use without `@supports` fallbacks.
     target: [
       'chrome108',
       'edge108',

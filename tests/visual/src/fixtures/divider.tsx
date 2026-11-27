@@ -1,4 +1,4 @@
-import { Divider } from '@montage-ui/core';
+import { Divider } from '@buccl-ui/core';
 
 export const HorizontalDivider = () => {
   return (

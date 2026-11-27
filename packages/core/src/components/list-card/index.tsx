@@ -1,7 +1,7 @@
 import {
   type PolymorphicComponentInternal,
   type PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { forwardRef } from 'react';
 
@@ -55,7 +55,7 @@ import type {
   ListCardTitleProps,
   ListCardTitleSkeletonProps,
 } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import type { ForwardedRef } from 'react';
 import type { ElementType } from 'react';
 

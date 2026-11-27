@@ -8,7 +8,7 @@ createdAt: 2025-05-12
 
 `TextArea` 는 입력한 텍스트에 따라 자동으로 높이가 늘어나는 컴포넌트입니다.
 
-<Demo code={`import { TextArea } from '@montage-ui/core';
+<Demo code={`import { TextArea } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -23,7 +23,7 @@ export default Demo;`}
 
 `minRows`, `maxRows` prop 으로 최대 / 최소로 늘어나는 line 수를 정할 수 있습니다.
 
-<Demo code={`import { TextArea } from '@montage-ui/core';
+<Demo code={`import { TextArea } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -46,7 +46,7 @@ validation 을 통해 여러 상태를 표현할 수 있습니다.
 - readOnly
 - disabled
 
-<Demo code={`import { FlexBox, TextArea } from '@montage-ui/core';
+<Demo code={`import { FlexBox, TextArea } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -75,7 +75,7 @@ Form과 관련된 컴포넌트와 함께 사용할 수 있습니다.
 - `FormControlPositiveMessage`
 - `FormControlMessageAccessory`
 
-<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, TextArea } from '@montage-ui/core';
+<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, TextArea } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -108,7 +108,7 @@ export default Demo;`}
 - large (default)
 - medium
 
-<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, TextArea } from '@montage-ui/core';
+<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, TextArea } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -147,8 +147,8 @@ export default Demo;`}
 
 ### Medium
 
-<Demo code={`import { FlexBox, TextArea, TextAreaContent, ContentBadge, Button, IconButton, SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
-import { IconBlank, IconCopy, IconSendFill } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, TextArea, TextAreaContent, ContentBadge, Button, IconButton, SegmentedControl, SegmentedControlItem } from 'buccl-ui';
+import { IconBlank, IconCopy, IconSendFill } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -290,8 +290,8 @@ export default Demo;`}
 
 ### Large
 
-<Demo code={`import { FlexBox, TextArea, TextAreaContent, ContentBadge, Button, IconButton, SegmentedControl, SegmentedControlItem } from '@montage-ui/core';
-import { IconBlank, IconCopy, IconSendFill } from '@montage-ui/icon';
+<Demo code={`import { FlexBox, TextArea, TextAreaContent, ContentBadge, Button, IconButton, SegmentedControl, SegmentedControlItem } from 'buccl-ui';
+import { IconBlank, IconCopy, IconSendFill } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -434,7 +434,7 @@ export default Demo;`}
 
 > 제어 컴포넌트와 비제어 컴포넌트는 [React 공식 문서](https://react.dev/learn/sharing-state-between-components#controlled-and-uncontrolled-components) 를 참조해주세요.
 
-<Demo code={`import { FlexBox, TextArea } from '@montage-ui/core';
+<Demo code={`import { FlexBox, TextArea } from 'buccl-ui';
 import { useState } from 'react';
 
 const Demo = () => {
@@ -464,7 +464,7 @@ export default Demo;`}
 
 `react-hook-form` 과 유연하게 조합해서 사용할 수 있습니다.
 
-<Demo code={`import { Button, FlexBox, TextArea, FormControl, FormControlField, FormControlLabel, FormControlNegativeMessage, FormControlMessage, FormControlMessageAccessory } from '@montage-ui/core';
+<Demo code={`import { Button, FlexBox, TextArea, FormControl, FormControlField, FormControlLabel, FormControlNegativeMessage, FormControlMessage, FormControlMessageAccessory } from 'buccl-ui';
 import { useForm, Controller } from 'react-hook-form';
 
 const Demo = () => {

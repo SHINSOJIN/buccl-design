@@ -1,4 +1,4 @@
-import { RadioGroup, RadioGroupItem } from '@montage-ui/core';
+import { RadioGroup, RadioGroupItem } from '@buccl-ui/core';
 
 export const HorizontalRadioGroup = () => {
   return (

@@ -1,5 +1,5 @@
 'use client';
-import { FlexBox, ScrollArea } from '@montage-ui/core';
+import { FlexBox, ScrollArea } from '@buccl-ui/core';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef } from 'react';
 

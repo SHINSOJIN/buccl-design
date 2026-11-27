@@ -1,6 +1,6 @@
-import { css, gradient } from '@montage-ui/core';
+import { css, gradient } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const focusGuardStyle = (theme: Theme) => css`
   border: 1px solid ${theme.semantic.line.neutral.primary};

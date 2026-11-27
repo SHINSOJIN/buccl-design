@@ -1,9 +1,9 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { addOpacity } from '../../utils';
 
 import type { PopoverContentProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const popoverStyle =
   (variant: PopoverContentProps['variant']) => (theme: Theme) =>

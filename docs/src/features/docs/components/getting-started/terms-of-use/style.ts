@@ -1,6 +1,6 @@
-import { css, respondTo, typographyStyle } from '@montage-ui/core';
+import { css, respondTo, typographyStyle } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const linkStyle = css`
   text-decoration-line: underline;

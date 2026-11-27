@@ -1,4 +1,4 @@
-import { Box, type DefaultComponentPropsInternal } from '@montage-ui/engine';
+import { Box, type DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { FlexBox } from '../flex-box';

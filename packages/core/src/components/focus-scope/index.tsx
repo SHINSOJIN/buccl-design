@@ -21,7 +21,7 @@ import {
 } from './helpers';
 
 import type { FocusScopeProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import type { ComponentRef, KeyboardEvent } from 'react';
 
 const AUTOFOCUS_ON_MOUNT = 'focusScope.autoFocusOnMount';

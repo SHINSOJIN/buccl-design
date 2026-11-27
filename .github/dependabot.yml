@@ -14,7 +14,3 @@ updates:
         patterns: ['*']
     commit-message:
       prefix: ci
-    # Dependabot PRs cannot read Actions secrets, so skip jobs that need them
-    labels:
-      - 'ci: skip slack noti'
-      - 'ci: skip document deploy'

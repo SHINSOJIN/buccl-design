@@ -1,6 +1,6 @@
+import type { BreakPoint, Theme } from '@buccl-ui/theme';
 import type { Interpolation } from '@emotion/react';
 import type { CSSInterpolation } from '@emotion/serialize';
-import type { BreakPoint, Theme } from '@montage-ui/theme';
 import type {
   ComponentPropsWithoutRef,
   ComponentRef,
@@ -26,7 +26,7 @@ export {
   type TypographyVariant,
   type TypographyVariantKey,
   type TypographyWeight,
-} from '@montage-ui/theme';
+} from '@buccl-ui/theme';
 export type {
   EmotionCache,
   SerializedStyles,

@@ -1,6 +1,6 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const pickerActionAreaStyle = (theme: Theme) => css`
   --action-area-margin-x: 12px;

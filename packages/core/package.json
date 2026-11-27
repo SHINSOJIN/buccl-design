@@ -1,7 +1,8 @@
 {
-  "name": "@montage-ui/core",
+  "name": "@buccl-ui/core",
   "description": "Core UI component library for the Montage design system",
-  "version": "4.4.0",
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist",
     "types.d.ts"
@@ -40,16 +41,6 @@
     "watch": "tsdown --watch && node scripts/build.mjs"
   },
   "license": "MIT",
-  "homepage": "https://montage.wanted.co.kr",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "directory": "packages/core"
-  },
   "devDependencies": {
     "@types/object-path": "^0.11.4",
     "@types/react": "^19.3.0",
@@ -61,8 +52,8 @@
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.20",
-    "@montage-ui/engine": "workspace:*",
-    "@montage-ui/icon": "workspace:*",
+    "@buccl-ui/engine": "workspace:*",
+    "@buccl-ui/icon": "workspace:*",
     "@radix-ui/primitive": "^1.2.0",
     "@radix-ui/react-collection": "^1.2.0",
     "@radix-ui/react-compose-refs": "^1.1.5",

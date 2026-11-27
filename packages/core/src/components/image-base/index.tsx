@@ -4,7 +4,7 @@ import { forwardRef, useEffect, useRef } from 'react';
 import { loadImage } from './helpers';
 
 import type { ImageBaseProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const ImageBase = forwardRef<
   HTMLImageElement,

@@ -1,5 +1,5 @@
-import { Box, IconButton, useToast } from '@montage-ui/core';
-import { IconCopy } from '@montage-ui/icon';
+import { Box, IconButton, useToast } from '@buccl-ui/core';
+import { IconCopy } from '@buccl-ui/icon';
 import copy from 'copy-to-clipboard';
 import { toHtml } from 'hast-util-to-html';
 import bash from 'refractor/bash';
@@ -15,7 +15,7 @@ import ts from 'refractor/typescript';
 
 import { codeBlockStyle, copyButtonStyle, inlineCodeStyle } from './style';
 
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 import type { ComponentPropsWithoutRef } from 'react';
 
 refractor.register(js);

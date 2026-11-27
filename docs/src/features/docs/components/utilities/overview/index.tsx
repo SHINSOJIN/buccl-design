@@ -1,6 +1,6 @@
 'use client';
-import { FlexBox, Typography } from '@montage-ui/core';
-import { IconArrowRightThick } from '@montage-ui/icon';
+import { FlexBox, Typography } from '@buccl-ui/core';
+import { IconArrowRightThick } from '@buccl-ui/icon';
 import { sentenceCase } from 'change-case';
 import Link from 'next/link';
 import { Fragment, useCallback } from 'react';

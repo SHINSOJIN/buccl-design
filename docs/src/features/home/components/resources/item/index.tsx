@@ -1,5 +1,5 @@
-import { Box, Divider, FlexBox, Typography } from '@montage-ui/core';
-import { IconArrowUpRight } from '@montage-ui/icon';
+import { Box, Divider, FlexBox, Typography } from '@buccl-ui/core';
+import { IconArrowUpRight } from '@buccl-ui/icon';
 import Link from 'next/link';
 import { useCallback, useEffect, useRef } from 'react';
 

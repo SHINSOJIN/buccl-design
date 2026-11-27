@@ -1,4 +1,4 @@
-import { Checkbox } from '@montage-ui/core';
+import { Checkbox } from '@buccl-ui/core';
 
 export const MediumCheckbox = () => {
   return (

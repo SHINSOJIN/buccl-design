@@ -1,6 +1,6 @@
-import { useToast } from '@montage-ui/core';
-import * as Montage from '@montage-ui/core';
-import * as MontageIcon from '@montage-ui/icon';
+import { useToast } from '@buccl-ui/core';
+import * as Montage from '@buccl-ui/core';
+import * as MontageIcon from '@buccl-ui/icon';
 import * as reactSpring from '@react-spring/web';
 import * as reactVirtual from '@tanstack/react-virtual';
 // @ts-expect-error
@@ -16,7 +16,7 @@ import * as HookForm from 'react-hook-form';
 import { useRunner } from './react-runner';
 
 const MontageLottieLoading = dynamic(
-  () => import('@montage-ui/lottie').then(({ Loading }) => Loading),
+  () => import('@buccl-ui/lottie').then(({ Loading }) => Loading),
   { ssr: false },
 );
 
@@ -31,9 +31,9 @@ export const useReactDemoRunner = ({ code }: UseReactDemoRunnerParams) => {
     return {
       import: {
         react: React,
-        '@montage-ui/core': Montage,
-        '@montage-ui/icon': MontageIcon,
-        '@montage-ui/lottie': { Loading: MontageLottieLoading },
+        'buccl-ui': Montage,
+        'buccl-ui/icon': MontageIcon,
+        'buccl-ui/lottie': { Loading: MontageLottieLoading },
         '@tanstack/react-virtual': reactVirtual,
         'react-hook-form': HookForm,
         'copy-to-clipboard': copy,

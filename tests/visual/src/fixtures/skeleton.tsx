@@ -1,4 +1,4 @@
-import { Skeleton } from '@montage-ui/core';
+import { Skeleton } from '@buccl-ui/core';
 
 export const TextSkeleton = () => {
   return (

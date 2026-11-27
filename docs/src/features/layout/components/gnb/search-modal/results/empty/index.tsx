@@ -1,5 +1,5 @@
-import { FlexBox, Typography } from '@montage-ui/core';
-import { IconInbox } from '@montage-ui/icon';
+import { FlexBox, Typography } from '@buccl-ui/core';
+import { IconInbox } from '@buccl-ui/icon';
 
 type Props = {
   query: string;

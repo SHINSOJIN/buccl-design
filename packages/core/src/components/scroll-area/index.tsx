@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import * as ScrollAreaPrimitive from '@radix-ui/react-scroll-area';
 import { forwardRef } from 'react';
 
@@ -14,7 +14,7 @@ import {
 } from './style';
 
 import type { ScrollAreaProps, ScrollBarProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import type { ComponentRef, ReactNode } from 'react';
 
 const ScrollArea = forwardRef<

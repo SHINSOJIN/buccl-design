@@ -1,18 +1,18 @@
-# `@montage-ui/eslint-plugin`
+# `@buccl-ui/eslint-plugin`
 
 [English](./README.md) | [한국어](./README.ko.md)
 
 ## 설치
 
-```sh
-pnpm install -D @montage-ui/eslint-plugin
-```
+저장소 안에서만 쓰는 내부 패키지이며 따로 배포하지 않습니다. 이 저장소 안에서 `"@buccl-ui/eslint-plugin": "workspace:*"`로 사용합니다.
+
+규칙은 `buccl-ui`(와 내부 패키지 `@buccl-ui/core`)에서 가져온 컴포넌트를 검사합니다.
 
 Legacy config
 
 ```json
   "extends": [
-    "plugin:@montage-ui/recommended"
+    "plugin:@buccl-ui/recommended"
   ]
 ```
 
@@ -20,14 +20,14 @@ Legacy config
 
 ```json
   "extends": [
-    "plugin:@montage-ui/strict"
+    "plugin:@buccl-ui/strict"
   ]
 ```
 
 Flat config
 
 ```ts
-import montagePlugin from '@montage-ui/eslint-plugin';
+import montagePlugin from '@buccl-ui/eslint-plugin';
 
 export default [montagePlugin.flatConfig.recommended];
 ```
@@ -35,7 +35,7 @@ export default [montagePlugin.flatConfig.recommended];
 또는
 
 ```ts
-import montagePlugin from '@montage-ui/eslint-plugin';
+import montagePlugin from '@buccl-ui/eslint-plugin';
 
 export default [montagePlugin.flatConfig.strict];
 ```

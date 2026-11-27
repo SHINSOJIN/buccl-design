@@ -1,5 +1,5 @@
-import { FlexBox, Typography, WithInteraction } from '@montage-ui/core';
-import { IconArrowUpRight } from '@montage-ui/icon';
+import { FlexBox, Typography, WithInteraction } from '@buccl-ui/core';
+import { IconArrowUpRight } from '@buccl-ui/icon';
 import Link from 'next/link';
 
 import { resourceItemStyle } from './style';

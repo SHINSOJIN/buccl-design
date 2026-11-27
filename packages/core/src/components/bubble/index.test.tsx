@@ -3,7 +3,7 @@ import {
   darkOriginTheme,
   lightOriginTheme,
   theme,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import { cleanup, render, screen } from '@testing-library/react';
 import { createRef } from 'react';
 import { axe } from 'vitest-axe';

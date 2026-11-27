@@ -1,4 +1,4 @@
-import { Box, FlexBox, Typography } from '@montage-ui/core';
+import { Box, FlexBox, Typography } from '@buccl-ui/core';
 import { Fragment } from 'react';
 
 import { inlineCodeStyle } from '../../code-block/style';

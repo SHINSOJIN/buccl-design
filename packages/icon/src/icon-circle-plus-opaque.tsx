@@ -1,7 +1,7 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
-import type { SxProp } from '@montage-ui/engine';
+import type { SxProp } from '@buccl-ui/engine';
 import type { ComponentPropsWithoutRef } from 'react';
 
 type Props = ComponentPropsWithoutRef<'svg'> & {

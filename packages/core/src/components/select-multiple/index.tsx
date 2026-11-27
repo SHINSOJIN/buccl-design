@@ -1,7 +1,7 @@
 import {
   IconChevronDownThickSmall,
   IconChevronUpThickSmall,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { useCallbackRef } from '@radix-ui/react-use-callback-ref';
@@ -31,7 +31,7 @@ import { VirtualValueInput } from '../virtual-input';
 import { customSelectMultipleRenderWrapperStyle } from './style';
 
 import type { SelectMultipleProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import type { UIEventHandler } from 'react';
 
 const SelectMultiple = forwardRef<

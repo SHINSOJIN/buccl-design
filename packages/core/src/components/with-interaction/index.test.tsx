@@ -1,4 +1,4 @@
-import { Box, theme } from '@montage-ui/engine';
+import { Box, theme } from '@buccl-ui/engine';
 import { cleanup, render, screen } from '@testing-library/react';
 import { axe } from 'vitest-axe';
 

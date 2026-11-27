@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { darkOriginTheme, lightOriginTheme } from '@montage-ui/engine';
+import { darkOriginTheme, lightOriginTheme } from '@buccl-ui/engine';
 
 import reset from './reset.mjs';
 

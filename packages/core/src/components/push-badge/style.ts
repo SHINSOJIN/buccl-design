@@ -1,10 +1,10 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import { typographyStyle } from '../../utils';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { PushBadgeProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 type PushBadgeWrapperStyleProps = PushBadgeProps & {
   shouldFixedWidth: boolean;

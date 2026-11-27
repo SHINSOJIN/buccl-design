@@ -1,11 +1,11 @@
-import { Box, FlexBox, IconButton, Typography } from '@montage-ui/core';
+import { Box, FlexBox, IconButton, Typography } from '@buccl-ui/core';
 import {
   IconArrowRight,
   IconClose,
   IconComponentFill,
   IconHistory,
   IconUtilityFill,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
 import { useMemo } from 'react';
 
 import IconTextShape from '@/assets/icon-text-shape';
@@ -15,7 +15,7 @@ import { isPageLevel, parseStringFromHit } from '../../helpers';
 import SearchOptionHit from './hit';
 
 import type { DocSearchHit, InternalDocSearchHit } from '../../types';
-import type { ListCell } from '@montage-ui/core';
+import type { ListCell } from '@buccl-ui/core';
 import type { ComponentPropsWithoutRef } from 'react';
 
 type Props = {

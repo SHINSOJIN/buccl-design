@@ -33,7 +33,7 @@ export {
   addHexOpacity,
   Box,
   ForceTheme,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 export type {
   Theme,
   OriginTheme,
@@ -55,4 +55,4 @@ export type {
   PolymorphicProps,
   DefaultComponentProps,
   ResponsiveProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';

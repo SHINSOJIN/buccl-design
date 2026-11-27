@@ -1,5 +1,5 @@
-import { FlexBox, Typography } from '@montage-ui/core';
-import { IconCircleCheckFill, IconCircleCloseFill } from '@montage-ui/icon';
+import { FlexBox, Typography } from '@buccl-ui/core';
+import { IconCircleCheckFill, IconCircleCloseFill } from '@buccl-ui/icon';
 
 import { SectionDescription, SectionThumbnail } from '../layout';
 

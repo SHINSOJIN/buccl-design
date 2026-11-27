@@ -3,7 +3,7 @@ import {
   IconCircleCloseFill,
   IconCircleInfoFill,
   IconTriangleExclamationFill,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
 
 import type { SectionMessageProps } from './types';
 import type { ReactNode } from 'react';

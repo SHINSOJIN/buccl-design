@@ -1,5 +1,5 @@
 'use client';
-import { Box, FlexBox, Loading, ScrollArea } from '@montage-ui/core';
+import { Box, FlexBox, Loading, ScrollArea } from '@buccl-ui/core';
 
 import DelayMount from '@/components/delay-mount';
 

@@ -5,8 +5,8 @@ import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from '@montage-ui/core';
-import { IconArrowRightThick, IconArrowUpRightThick } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { IconArrowRightThick, IconArrowUpRightThick } from '@buccl-ui/icon';
 import Link from 'next/link';
 import { useCallback, useMemo, useRef, useState } from 'react';
 
@@ -14,7 +14,7 @@ import useRouteScroll from '@/features/docs/hooks/use-route-scroll';
 
 import { lnbItemStyle } from './style';
 
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 import type { PropsWithChildren, ReactNode } from 'react';
 
 type Props = PropsWithChildren<{

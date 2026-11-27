@@ -4,7 +4,7 @@ import {
   FormControlLabel,
   RadioGroup,
   RadioGroupItem,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import {
   FlexBox,
   IconButton,
@@ -14,10 +14,10 @@ import {
   ScrollArea,
   Typography,
   useTheme,
-} from '@montage-ui/core';
-import * as Montage from '@montage-ui/core';
-import * as MontageIcon from '@montage-ui/icon';
-import { IconTune } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import * as Montage from '@buccl-ui/core';
+import * as MontageIcon from '@buccl-ui/icon';
+import { IconTune } from '@buccl-ui/icon';
 import * as React from 'react';
 import { memo, useEffect, useMemo, useState } from 'react';
 
@@ -264,8 +264,8 @@ const SectionVariantsItemDemo = memo(
       return {
         import: {
           react: React,
-          '@montage-ui/core': Montage,
-          '@montage-ui/icon': MontageIcon,
+          'buccl-ui': Montage,
+          'buccl-ui/icon': MontageIcon,
           internal: { Carousel },
         },
       };

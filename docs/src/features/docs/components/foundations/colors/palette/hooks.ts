@@ -1,4 +1,4 @@
-import { useToast } from '@montage-ui/core';
+import { useToast } from '@buccl-ui/core';
 import copy from 'copy-to-clipboard';
 import { useEffect, useRef, useState } from 'react';
 

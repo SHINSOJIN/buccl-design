@@ -1,5 +1,5 @@
-import { ContentBadge, FlexBox } from '@montage-ui/core';
-import { IconGlobe } from '@montage-ui/icon';
+import { ContentBadge, FlexBox } from '@buccl-ui/core';
+import { IconGlobe } from '@buccl-ui/icon';
 
 import { Heading2, SectionDescription, SectionThumbnail } from '../layout';
 import { sectionLayoutStyle } from '../style';

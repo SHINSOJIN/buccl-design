@@ -1,4 +1,4 @@
-import { FlexBox } from '@montage-ui/core';
+import { FlexBox } from '@buccl-ui/core';
 
 import Behind from '@/features/home/components/behind';
 import Faq from '@/features/home/components/faq';

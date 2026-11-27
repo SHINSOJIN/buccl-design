@@ -1,10 +1,10 @@
-import { css, keyframes } from '@montage-ui/engine';
+import { css, keyframes } from '@buccl-ui/engine';
 
 import { addOpacity, typographyStyle } from '../../utils';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { TooltipContentProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 const mountKeyframes = keyframes`
   from {

@@ -3,8 +3,8 @@ import {
   type DefaultComponentPropsInternal,
   type PolymorphicComponentInternal,
   type PolymorphicPropsInternal,
-} from '@montage-ui/engine';
-import { IconChevronLeft } from '@montage-ui/icon';
+} from '@buccl-ui/engine';
+import { IconChevronLeft } from '@buccl-ui/icon';
 import { forwardRef } from 'react';
 
 import { SlotDefaultsProvider } from '../../hooks/internal/use-slot-defaults';

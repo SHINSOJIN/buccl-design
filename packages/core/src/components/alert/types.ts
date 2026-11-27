@@ -7,7 +7,7 @@ import type {
   DefaultComponentProps,
   Merge,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { SlotProps } from '@radix-ui/react-slot';
 import type { ReactNode } from 'react';
 

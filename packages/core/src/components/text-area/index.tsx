@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { forwardRef, useCallback, useEffect, useRef, useState } from 'react';
@@ -26,7 +26,7 @@ import {
 } from './style';
 
 import type { TextAreaContentProps, TextAreaProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const TextArea = forwardRef<
   HTMLTextAreaElement,

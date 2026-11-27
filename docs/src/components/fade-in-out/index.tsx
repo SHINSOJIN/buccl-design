@@ -1,4 +1,4 @@
-import { Box, Slot } from '@montage-ui/core';
+import { Box, Slot } from '@buccl-ui/core';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import type { PropsWithChildren } from 'react';

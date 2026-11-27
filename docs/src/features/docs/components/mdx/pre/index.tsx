@@ -1,4 +1,4 @@
-import { Box, ScrollArea } from '@montage-ui/core';
+import { Box, ScrollArea } from '@buccl-ui/core';
 
 import { preStyle, preWrapperStyle } from './style';
 

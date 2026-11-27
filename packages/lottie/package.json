@@ -1,7 +1,8 @@
 {
-  "name": "@montage-ui/lottie",
+  "name": "@buccl-ui/lottie",
   "description": "Lottie animation components for the Montage design system",
-  "version": "4.4.0",
+  "version": "0.1.0",
+  "private": true,
   "files": [
     "dist"
   ],
@@ -27,23 +28,13 @@
     "build": "tsc --noEmit && tsdown"
   },
   "license": "MIT",
-  "homepage": "https://montage.wanted.co.kr",
-  "publishConfig": {
-    "access": "public",
-    "timeout": 60000
-  },
-  "repository": {
-    "url": "https://github.com/wanteddev/montage-web",
-    "type": "git",
-    "packages": "packages/lottie"
-  },
   "devDependencies": {
     "@types/react": "^19.3.0",
     "react": "^19.3.1",
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@montage-ui/engine": "workspace:*",
+    "@buccl-ui/engine": "workspace:*",
     "@radix-ui/react-compose-refs": "^1.1.5",
     "lottie-web": "^5.13.0"
   },

@@ -1,4 +1,4 @@
-import type { Theme } from '@montage-ui/theme';
+import type { Theme } from '@buccl-ui/theme';
 import type { JSX, ReactNode } from 'react';
 
 export type ThemeProviderProps = {

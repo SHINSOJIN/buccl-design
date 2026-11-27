@@ -1,5 +1,5 @@
-import { TextButton } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+import { TextButton } from '@buccl-ui/core';
+import { IconBlank } from '@buccl-ui/icon';
 
 export const PrimaryTextButton = () => {
   return (

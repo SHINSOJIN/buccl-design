@@ -1,4 +1,4 @@
-import { Typography } from '@montage-ui/core';
+import { Typography } from '@buccl-ui/core';
 import Link from 'next/link';
 import { useCallback } from 'react';
 

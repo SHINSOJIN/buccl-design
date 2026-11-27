@@ -1,9 +1,9 @@
-import { css, respondMore } from '@montage-ui/core';
+import { css, respondMore } from '@buccl-ui/core';
 
 import { SKIP_TARGET_ID } from '../../constants';
 
 import type { SKIP_LINKS } from './constants';
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const skipLinkWrapperStyle = (theme: Theme) => css`
   position: fixed;

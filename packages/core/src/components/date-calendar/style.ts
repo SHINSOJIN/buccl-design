@@ -1,8 +1,8 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { addOpacity, typographyStyle } from '../../utils';
 
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const dateCalendarStyle = (theme: Theme) => css`
   width: 276px;

@@ -1,5 +1,5 @@
 'use client';
-import { FlexBox, ScrollArea, Typography } from '@montage-ui/core';
+import { FlexBox, ScrollArea, Typography } from '@buccl-ui/core';
 import { usePathname } from 'next/navigation';
 import {
   startTransition,

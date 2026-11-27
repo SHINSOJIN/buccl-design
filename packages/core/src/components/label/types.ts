@@ -1,5 +1,5 @@
 import type { TypographyProps } from '../typography/types';
-import type { Merge } from '@montage-ui/engine';
+import type { Merge } from '@buccl-ui/engine';
 
 export type LabelProps = Merge<
   {

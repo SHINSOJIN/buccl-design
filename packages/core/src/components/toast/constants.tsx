@@ -2,7 +2,7 @@ import {
   IconCircleCheckFill,
   IconCircleCloseFill,
   IconTriangleExclamationFill,
-} from '@montage-ui/icon';
+} from '@buccl-ui/icon';
 
 import { FlexBox } from '../flex-box';
 

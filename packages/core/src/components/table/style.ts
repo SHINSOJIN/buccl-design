@@ -1,6 +1,6 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const tableStyle = (theme: Theme) => css`
   --table-head-cell-padding-x: 20px;

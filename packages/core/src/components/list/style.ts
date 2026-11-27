@@ -1,4 +1,4 @@
-import { css } from '@montage-ui/engine';
+import { css } from '@buccl-ui/engine';
 
 import { ellipsisTypographyStyle, typographyStyle } from '../../utils';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
@@ -8,7 +8,7 @@ import type {
   ListCellExtraContentProps,
   ListCellProps,
 } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const listStyle = css`
   list-style: none;

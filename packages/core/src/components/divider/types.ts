@@ -3,7 +3,7 @@ import type {
   ResponsiveProps,
   ThemeColorsToken,
   WithSxProps,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { CSSProperties } from 'react';
 
 export type DividerDefaultProps = WithSxProps<{

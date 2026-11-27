@@ -1,5 +1,5 @@
-import { Box } from '@montage-ui/engine';
-import { IconClose } from '@montage-ui/icon';
+import { Box } from '@buccl-ui/engine';
+import { IconClose } from '@buccl-ui/icon';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
 import { forwardRef, useCallback, useId } from 'react';
 
@@ -18,7 +18,7 @@ import {
 } from './style';
 
 import type { SectionMessageProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const SectionMessage = forwardRef<
   HTMLDivElement,

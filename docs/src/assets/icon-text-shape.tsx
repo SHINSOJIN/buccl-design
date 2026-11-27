@@ -1,6 +1,6 @@
-import { Box } from '@montage-ui/core';
+import { Box } from '@buccl-ui/core';
 
-import type { SxProp } from '@montage-ui/core';
+import type { SxProp } from '@buccl-ui/core';
 
 type Props = {
   sx?: SxProp;

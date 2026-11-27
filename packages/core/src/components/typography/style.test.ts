@@ -1,4 +1,4 @@
-import { lightOriginTheme } from '@montage-ui/engine';
+import { lightOriginTheme } from '@buccl-ui/engine';
 import { describe, expect, it } from 'vitest';
 
 import { getWeightMap, variantMap } from './style';

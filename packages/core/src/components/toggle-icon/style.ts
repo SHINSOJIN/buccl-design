@@ -1,10 +1,10 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import { toCssValue } from '../../utils/internal/css';
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 
 import type { ToggleIconProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const toggleIconStyle =
   ({ xs, sm, md, lg, xl, activeColor, active, size }: ToggleIconProps) =>

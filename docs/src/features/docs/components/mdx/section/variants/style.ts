@@ -1,6 +1,6 @@
-import { css, respondMore, respondTo, typographyStyle } from '@montage-ui/core';
+import { css, respondMore, respondTo, typographyStyle } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const sectionVariantsDemoStyle = (theme: Theme) => css`
   aspect-ratio: 1/1;

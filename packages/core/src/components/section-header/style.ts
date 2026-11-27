@@ -1,4 +1,4 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import { typographyStyle } from '../../utils';
 import {
@@ -7,7 +7,7 @@ import {
 } from '../../utils/internal/responsive-props';
 
 import type { SectionHeaderProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const sectionHeaderStyle =
   ({ size, platform, color, xs, sm, md, lg, xl }: SectionHeaderProps) =>

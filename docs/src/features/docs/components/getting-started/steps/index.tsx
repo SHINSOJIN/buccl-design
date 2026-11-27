@@ -1,4 +1,4 @@
-import { FlexBox, Typography } from '@montage-ui/core';
+import { FlexBox, Typography } from '@buccl-ui/core';
 
 const Steps = () => {
   return (

@@ -1,4 +1,4 @@
-import { Avatar } from '@montage-ui/core';
+import { Avatar } from '@buccl-ui/core';
 
 export const PersonAvatar = () => {
   return (

@@ -16,7 +16,7 @@ import { AVATAR_GROUP_CONTENT_SLOT_DEFAULTS } from './constants';
 import { avatarGroupStyle } from './style';
 
 import type { AvatarGroupContentProps, AvatarGroupProps } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 const MAX_AVATAR_COUNT = 5;

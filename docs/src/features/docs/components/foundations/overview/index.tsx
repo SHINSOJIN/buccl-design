@@ -1,6 +1,6 @@
 'use client';
-import { FlexBox, Thumbnail, Typography } from '@montage-ui/core';
-import { IconArrowRightThick } from '@montage-ui/icon';
+import { FlexBox, Thumbnail, Typography } from '@buccl-ui/core';
+import { IconArrowRightThick } from '@buccl-ui/icon';
 import Link from 'next/link';
 import { useCallback } from 'react';
 

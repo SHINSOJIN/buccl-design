@@ -1,5 +1,5 @@
 import type { ChipProps } from '../chip/types';
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 export type CategoryProps = {

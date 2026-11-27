@@ -1,4 +1,4 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import { toCssValue } from '../../utils/internal/css';
 import {
@@ -7,7 +7,7 @@ import {
 } from '../../utils/internal/responsive-props';
 
 import type { DividerProps } from './types';
-import type { Theme } from '@montage-ui/engine';
+import type { Theme } from '@buccl-ui/engine';
 
 export const dividerStyle =
   ({ vertical, color, size, thickness, xs, sm, md, lg, xl }: DividerProps) =>

@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/core';
+import { Box } from '@buccl-ui/core';
 
 import { cellContentStyle } from './style';
 

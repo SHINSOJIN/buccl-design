@@ -1,9 +1,7 @@
 packages:
-  - .github/actions/*
   - docs
   - tests/*
   - packages/*
-  - internal/*
   - scripts/*
 
 enablePrePostScripts: true

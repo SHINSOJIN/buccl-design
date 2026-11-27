@@ -1,4 +1,4 @@
-import { Box } from '@montage-ui/engine';
+import { Box } from '@buccl-ui/engine';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { forwardRef, useCallback, useEffect, useRef, useState } from 'react';
 
@@ -30,7 +30,7 @@ import type {
   TableProps,
   TableRowProps,
 } from './types';
-import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { DefaultComponentPropsInternal } from '@buccl-ui/engine';
 
 const Table = forwardRef<
   HTMLTableElement,

@@ -16,80 +16,79 @@ run({
   valid: [
     {
       code: `
-        import { IconButton } from '@montage-ui/core';
+        import { IconButton } from 'buccl-ui';
 
         <IconButton aria-label="close" />
       `,
     },
     {
       code: `
-        import { Button } from '@montage-ui/core';
+        import { Button } from 'buccl-ui';
 
         <Button iconOnly aria-label="close" />
       `,
     },
     {
       code: `
-        import { Button } from '@montage-ui/core';
+        import { Button } from 'buccl-ui';
 
         <Button iconOnly={false} />
       `,
     },
     {
       code: `
-        import { IconButton } from '@montage-ui/core';
+        import { IconButton } from 'buccl-ui';
 
         <IconButton aria-label="close" />
       `,
     },
     {
       code: `
-        import { TopNavigationButton } from '@montage-ui/core';
+        import { TopNavigationButton } from 'buccl-ui';
 
         <TopNavigationButton aria-label="close" />
       `,
     },
     {
       code: `
-        import { TopNavigationButton } from '@montage-ui/core';
+        import { TopNavigationButton } from 'buccl-ui';
 
         <TopNavigationButton variant="text-button">완료</TopNavigationButton>
       `,
     },
     {
       code: `
-        import { TopNavigationButton } from '@montage-ui/core';
+        import { TopNavigationButton } from 'buccl-ui';
 
         <TopNavigationButton variant="back-button" />
       `,
     },
     {
       code: `
-        import { ModalNavigationButton } from '@montage-ui/core';
+        import { ModalNavigationButton } from 'buccl-ui';
 
         <ModalNavigationButton variant="close-button" />
       `,
     },
     {
       code: `
-        import { ModalNavigationButton } from '@montage-ui/core';
+        import { ModalNavigationButton } from 'buccl-ui';
 
         <ModalNavigationButton variant={variant} />
+      `,
+    },
+    {
+      code: `
+        import { IconButton } from 'other-ui';
+
+        <IconButton />
       `,
     },
   ],
   invalid: [
     {
       code: `
-        import * as montage from '@montage-ui/core';
-
-        <montage.IconButton />
-      `,
-      errors: 1,
-    },
-    {
-      code: `
-        import { IconButton } from '@montage-ui/core';
+        import { IconButton } from '@buccl-ui/core';
 
         <IconButton />
       `,
@@ -97,7 +96,23 @@ run({
     },
     {
       code: `
-        import { Button } from '@montage-ui/core';
+        import * as montage from 'buccl-ui';
+
+        <montage.IconButton />
+      `,
+      errors: 1,
+    },
+    {
+      code: `
+        import { IconButton } from 'buccl-ui';
+
+        <IconButton />
+      `,
+      errors: 1,
+    },
+    {
+      code: `
+        import { Button } from 'buccl-ui';
 
         <Button iconOnly />
       `,
@@ -105,7 +120,7 @@ run({
     },
     {
       code: `
-        import { ActionAreaButton } from '@montage-ui/core';
+        import { ActionAreaButton } from 'buccl-ui';
 
         <ActionAreaButton iconOnly />
       `,
@@ -113,7 +128,7 @@ run({
     },
     {
       code: `
-        import { FallbackViewActionAreaButton } from '@montage-ui/core';
+        import { FallbackViewActionAreaButton } from 'buccl-ui';
 
         <FallbackViewActionAreaButton iconOnly />
       `,
@@ -121,7 +136,7 @@ run({
     },
     {
       code: `
-        import { ModalNavigationButton } from '@montage-ui/core';
+        import { ModalNavigationButton } from 'buccl-ui';
 
         <ModalNavigationButton />
       `,
@@ -129,7 +144,7 @@ run({
     },
     {
       code: `
-        import { TopNavigationButton } from '@montage-ui/core';
+        import { TopNavigationButton } from 'buccl-ui';
 
         <TopNavigationButton />
       `,
@@ -137,7 +152,7 @@ run({
     },
     {
       code: `
-        import { ModalNavigationButton } from '@montage-ui/core';
+        import { ModalNavigationButton } from 'buccl-ui';
 
         <ModalNavigationButton variant="icon-button" />
       `,

@@ -9,7 +9,7 @@ updatedAt: 2026-07-27
 
 `Select`는 여러 옵션 중 하나의 값을 선택할 수 있습니다.
 
-<Demo code={`import { Select, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { Select, Option, OptionGroup } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -51,7 +51,7 @@ export default Demo;`}
 
 `SelectMultiple` 을 사용하여 여러 옵션 중 하나 이상의 값을 선택할 수 있습니다.
 
-<Demo code={`import { SelectMultiple, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { SelectMultiple, Option, OptionGroup } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -80,7 +80,7 @@ export default Demo;`}
 
 onClick이 들어가는 경우 `e.stopPropagation()` 을 통해 메뉴가 열리고 닫히는 동작을 막을 수 있습니다.
 
-<Demo code={`import { SelectRenderChip, SelectMultiple, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { SelectRenderChip, SelectMultiple, Option, OptionGroup } from 'buccl-ui';
 import { useState, useRef } from 'react';
 
 const Demo = () => {
@@ -140,7 +140,7 @@ export default Demo;`}
 
 #### Text
 
-<Demo code={`import { FlexBox, SelectMultiple, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { FlexBox, SelectMultiple, Option, OptionGroup } from 'buccl-ui';
 
 const OPTIONS = ['프론트엔드 개발', '백엔드 개발', '데이터 엔지니어링', '프로덕트 디자인', '서비스 기획'];
 
@@ -171,7 +171,7 @@ export default Demo;`}
 
 #### Chip
 
-<Demo code={`import { SelectRenderChip, FlexBox, SelectMultiple, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { SelectRenderChip, FlexBox, SelectMultiple, Option, OptionGroup } from 'buccl-ui';
 import { useState, useRef } from 'react';
 
 const OPTIONS = ['프론트엔드 개발', '백엔드 개발', '데이터 엔지니어링', '프로덕트 디자인', '서비스 기획'];
@@ -240,7 +240,7 @@ export default Demo;`}
 
 `allSelectedLabel` prop을 사용하여 모든 옵션이 선택되었을 때 표시할 label을 커스텀할 수 있습니다.
 
-<Demo code={`import { SelectMultiple, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { SelectMultiple, Option, OptionGroup } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -270,7 +270,7 @@ export default Demo;`}
 - radio (single only)
 - checkbox (multiple only)
 
-<Demo code={`import { SelectMultiple, Select, Option, OptionGroup, FlexBox } from '@montage-ui/core';
+<Demo code={`import { SelectMultiple, Select, Option, OptionGroup, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -330,7 +330,7 @@ validation 을 통해 여러 상태를 표현할 수 있습니다.
 - negative (`status="negative"`)
 - disabled
 
-<Demo code={`import { Select, Option, OptionGroup, FlexBox } from '@montage-ui/core';
+<Demo code={`import { Select, Option, OptionGroup, FlexBox } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -403,7 +403,7 @@ export default Demo;`}
 - large (default)
 - medium
 
-<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, Select, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, Select, Option, OptionGroup } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -442,7 +442,7 @@ export default Demo;`}
 
 `SelectMultiple` 도 동일한 사이즈 체계를 사용합니다.
 
-<Demo code={`import { FlexBox, SelectRenderChip, SelectMultiple, Option, OptionGroup, FormControl, FormControlField, FormControlLabel, FormControlMessage } from '@montage-ui/core';
+<Demo code={`import { FlexBox, SelectRenderChip, SelectMultiple, Option, OptionGroup, FormControl, FormControlField, FormControlLabel, FormControlMessage } from 'buccl-ui';
 import { useState, useRef } from 'react';
 
 const OPTIONS = ['프론트엔드 개발', '백엔드 개발', '데이터 엔지니어링', '프로덕트 디자인', '서비스 기획'];
@@ -558,8 +558,8 @@ export default Demo;`}
 
 #### Large
 
-<Demo code={`import { SelectRenderChip, Select, SelectMultiple, Option, OptionGroup, SelectContent, FlexBox, IconButton } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { SelectRenderChip, Select, SelectMultiple, Option, OptionGroup, SelectContent, FlexBox, IconButton } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 import { useState, useRef } from 'react';
 
 const OPTIONS = ['프론트엔드 개발', '백엔드 개발', '데이터 엔지니어링', '프로덕트 디자인', '서비스 기획'];
@@ -705,8 +705,8 @@ export default Demo;`}
 
 #### Medium
 
-<Demo code={`import { SelectRenderChip, Select, SelectMultiple, Option, OptionGroup, SelectContent, FlexBox, IconButton } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { SelectRenderChip, Select, SelectMultiple, Option, OptionGroup, SelectContent, FlexBox, IconButton } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 import { useState, useRef } from 'react';
 
 const OPTIONS = ['프론트엔드 개발', '백엔드 개발', '데이터 엔지니어링', '프로덕트 디자인', '서비스 기획'];
@@ -856,8 +856,8 @@ export default Demo;`}
 
 `OptionContent` 로 감싸서 사용합니다.
 
-<Demo code={`import { Select, Option, OptionContent, FlexBox, IconButton, Avatar, ContentBadge } from '@montage-ui/core';
-import { IconBlank } from '@montage-ui/icon';
+<Demo code={`import { Select, Option, OptionContent, FlexBox, IconButton, Avatar, ContentBadge } from 'buccl-ui';
+import { IconBlank } from 'buccl-ui/icon';
 
 const Demo = () => {
   return (
@@ -911,7 +911,7 @@ export default Demo;`}
 
 `OptionLabelTrailing` 으로 감싸서 사용합니다.
 
-<Demo code={`import { Select, Option, OptionLabelTrailing, FlexBox, ContentBadge } from '@montage-ui/core';
+<Demo code={`import { Select, Option, OptionLabelTrailing, FlexBox, ContentBadge } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -949,7 +949,7 @@ export default Demo;`}
 
 `OptionExtraContent` 로 감싸서 사용합니다.
 
-<Demo code={`import { Select, Option, OptionExtraContent, FlexBox, ContentBadge } from '@montage-ui/core';
+<Demo code={`import { Select, Option, OptionExtraContent, FlexBox, ContentBadge } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -993,8 +993,8 @@ Action Area 영역을 사용한다면 `enableMenuActionArea` prop 을 주어 `va
 - value: 실제 값
 - menuValue: 메뉴에서 선택된 값
 
-<Demo code={`import { Select, Option, OptionGroup, MenuActionArea, MenuActionAreaContent, Button } from '@montage-ui/core';
-import { IconRefresh } from '@montage-ui/icon';
+<Demo code={`import { Select, Option, OptionGroup, MenuActionArea, MenuActionAreaContent, Button } from 'buccl-ui';
+import { IconRefresh } from 'buccl-ui/icon';
 import { useState } from 'react';
 
 const Demo = () => {
@@ -1069,7 +1069,7 @@ Form과 관련된 컴포넌트와 함께 사용할 수 있습니다.
 - `FormControlPositiveMessage`
 - `FormControlMessageAccessory`
 
-<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, Select, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { FlexBox, FormControl, FormControlField, FormControlLabel, FormControlMessage, FormControlNegativeMessage, Select, Option, OptionGroup } from 'buccl-ui';
 
 const Demo = () => {
   return (
@@ -1114,7 +1114,7 @@ export default Demo;`}
 
 > 제어 컴포넌트와 비제어 컴포넌트는 [React 공식 문서](https://react.dev/learn/sharing-state-between-components#controlled-and-uncontrolled-components)를 참조해주세요.
 
-<Demo code={`import { FlexBox, Select, Option, OptionGroup } from '@montage-ui/core';
+<Demo code={`import { FlexBox, Select, Option, OptionGroup } from 'buccl-ui';
 import { useState } from 'react';
 
 const Demo = () => {
@@ -1154,7 +1154,7 @@ export default Demo;`}
 
 `react-hook-form`과 유연하게 조합해서 사용할 수 있습니다.
 
-<Demo code={`import { Button, FlexBox, Select, Option, OptionGroup, FormControl, FormControlField, FormControlLabel, FormControlNegativeMessage, FormControlMessage } from '@montage-ui/core';
+<Demo code={`import { Button, FlexBox, Select, Option, OptionGroup, FormControl, FormControlField, FormControlLabel, FormControlNegativeMessage, FormControlMessage } from 'buccl-ui';
 import { useForm, Controller } from 'react-hook-form';
 
 const Demo = () => {

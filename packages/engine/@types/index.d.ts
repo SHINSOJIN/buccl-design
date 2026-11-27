@@ -1,6 +1,6 @@
 /// <reference types="@emotion/react/types/css-prop" />
 
-import type { lightTheme } from '@montage-ui/theme';
+import type { lightTheme } from '@buccl-ui/theme';
 
 import '@emotion/react';
 

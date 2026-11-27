@@ -4,7 +4,7 @@ You can find instructions on how to write tests in this document.
 
 [English](./README.md) | [한국어](./README.ko.md)
 
-There is no need to write commonjs tests or tree-shaking tests separately.
+There is no need to write commonjs tests or tree-shaking tests separately — they check the published `buccl-ui` package (`pnpm test:commonjs`, `pnpm test:treeshaking`, after `pnpm build`).
 By default, write unit tests and visual tests. Add an E2E (interaction) test
 when the behavior depends on a real browser — pointer-events hit-testing,
 z-index stacking, portals, focus traps (see the E2E section below).
@@ -53,7 +53,7 @@ Then, write `export const ${TestCase}` as shown in the code below.
 
 ```tsx
 // example
-import { Button } from '@montage-ui/core';
+import { Button } from '@buccl-ui/core';
 
 export const BasicButton = () => {
   return <Button />;
@@ -88,7 +88,7 @@ is no need to import `describe` / `it` / `expect`. Render through the shared
 `RegionArea` so `useAlert`, snackbars and toasts work).
 
 ```tsx
-import { Button, Modal, ModalContainer, ModalTrigger } from '@montage-ui/core';
+import { Button, Modal, ModalContainer, ModalTrigger } from '@buccl-ui/core';
 import { cleanup } from '@testing-library/react';
 
 import {
@@ -132,4 +132,4 @@ Helpers live in `tests/e2e/src/helpers.tsx`:
   real user. Plain `userEvent.click` on the dimmer would fail the actionability
   check.
 
-Run with `pnpm run test:e2e` (or `pnpm -F @montage-ui/test-e2e test:watch`).
+Run with `pnpm run test:e2e` (or `pnpm -F @buccl-ui/test-e2e test:watch`).

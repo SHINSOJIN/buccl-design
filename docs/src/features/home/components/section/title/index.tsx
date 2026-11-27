@@ -1,4 +1,4 @@
-import { Box, type SxProp } from '@montage-ui/core';
+import { Box, type SxProp } from '@buccl-ui/core';
 
 import { titleStyle } from './style';
 

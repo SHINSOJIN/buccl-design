@@ -8,9 +8,9 @@ import {
   ModalNavigationButton,
   SearchField,
   Typography,
-} from '@montage-ui/core';
-import { FlexBox } from '@montage-ui/core';
-import { IconArrowTurnDownLeft, IconChevronLeft } from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import { FlexBox } from '@buccl-ui/core';
+import { IconArrowTurnDownLeft, IconChevronLeft } from '@buccl-ui/icon';
 import { useEffect } from 'react';
 
 import AlgoliaLogo from '@/assets/algolia-logo';

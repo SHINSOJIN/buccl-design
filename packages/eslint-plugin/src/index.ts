@@ -5,24 +5,24 @@ import rules from './rules';
 import type { ESLint, Linter } from 'eslint';
 
 const recommendedRules = {
-  '@montage-ui/icon-button-uses-name': 'warn',
-  '@montage-ui/image-uses-alt': 'warn',
-  '@montage-ui/segmented-control-item-uses-name': 'warn',
-} satisfies Record<`@montage-ui/${keyof typeof rules}`, Linter.RuleEntry>;
+  '@buccl-ui/icon-button-uses-name': 'warn',
+  '@buccl-ui/image-uses-alt': 'warn',
+  '@buccl-ui/segmented-control-item-uses-name': 'warn',
+} satisfies Record<`@buccl-ui/${keyof typeof rules}`, Linter.RuleEntry>;
 
 const strictRules = {
-  '@montage-ui/icon-button-uses-name': 'error',
-  '@montage-ui/image-uses-alt': 'error',
-  '@montage-ui/segmented-control-item-uses-name': 'error',
-} satisfies Record<`@montage-ui/${keyof typeof rules}`, Linter.RuleEntry>;
+  '@buccl-ui/icon-button-uses-name': 'error',
+  '@buccl-ui/image-uses-alt': 'error',
+  '@buccl-ui/segmented-control-item-uses-name': 'error',
+} satisfies Record<`@buccl-ui/${keyof typeof rules}`, Linter.RuleEntry>;
 
 const configs = {
   recommended: {
-    plugins: ['@montage-ui'],
+    plugins: ['@buccl-ui'],
     rules: recommendedRules,
   },
   strict: {
-    plugins: ['@montage-ui'],
+    plugins: ['@buccl-ui'],
     rules: strictRules,
   },
 } satisfies ESLint.Plugin['configs'];
@@ -38,16 +38,16 @@ const plugin = {
 
 const flatConfig: Record<keyof typeof configs, Linter.FlatConfig> = {
   recommended: {
-    name: '@montage-ui/recommended',
+    name: '@buccl-ui/recommended',
     plugins: {
-      '@montage-ui': plugin,
+      '@buccl-ui': plugin,
     },
     rules: recommendedRules,
   } as Linter.FlatConfig,
   strict: {
-    name: '@montage-ui/strict',
+    name: '@buccl-ui/strict',
     plugins: {
-      '@montage-ui': plugin,
+      '@buccl-ui': plugin,
     },
     rules: strictRules,
   } as Linter.FlatConfig,

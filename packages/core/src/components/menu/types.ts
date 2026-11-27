@@ -5,7 +5,7 @@ import type {
   PopoverProps,
   PopoverTriggerProps,
 } from '../popover/types';
-import type { Merge, WithSxProps } from '@montage-ui/engine';
+import type { Merge, WithSxProps } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 export type MenuDefaultProps = {

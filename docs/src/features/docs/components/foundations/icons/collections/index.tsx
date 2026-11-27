@@ -8,8 +8,8 @@ import {
   PopoverTrigger,
   Typography,
   WithInteraction,
-} from '@montage-ui/core';
-import * as Icons from '@montage-ui/icon';
+} from '@buccl-ui/core';
+import * as Icons from '@buccl-ui/icon';
 import { camelCase } from 'change-case';
 import { useCallback } from 'react';
 

@@ -1,6 +1,6 @@
-import { css, ellipsisTypographyStyle, respondMore } from '@montage-ui/core';
+import { css, ellipsisTypographyStyle, respondMore } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const lnbItemStyle = (theme: Theme) => css`
   && {

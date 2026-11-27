@@ -1,4 +1,4 @@
-import { ContentBadge } from '@montage-ui/core';
+import { ContentBadge } from '@buccl-ui/core';
 
 export const SolidContentBadge = () => {
   return (

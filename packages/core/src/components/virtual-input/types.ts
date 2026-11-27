@@ -1,4 +1,4 @@
-import type { WithSxProps } from '@montage-ui/engine';
+import type { WithSxProps } from '@buccl-ui/engine';
 
 export type VirtualCheckboxInputProps = WithSxProps<{
   checked?: boolean;

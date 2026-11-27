@@ -1,5 +1,5 @@
-import { Box } from '@montage-ui/engine';
-import { IconChevronDownSmall } from '@montage-ui/icon';
+import { Box } from '@buccl-ui/engine';
+import { IconChevronDownSmall } from '@buccl-ui/icon';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
@@ -56,7 +56,7 @@ import type {
   DefaultComponentPropsInternal,
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type {
   CSSProperties,
   ComponentRef,

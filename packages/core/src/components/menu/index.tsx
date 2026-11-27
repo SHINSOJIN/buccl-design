@@ -1,4 +1,4 @@
-import { IconChevronRightTightSmall } from '@montage-ui/icon';
+import { IconChevronRightTightSmall } from '@buccl-ui/icon';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useComposedRefs } from '@radix-ui/react-compose-refs';
 import {
@@ -102,7 +102,7 @@ import type {
   DefaultComponentPropsInternal,
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef, ReactNode } from 'react';
 
 const useMenuScope = createScope('Popover');

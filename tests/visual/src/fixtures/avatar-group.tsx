@@ -1,4 +1,4 @@
-import { Avatar, AvatarGroup } from '@montage-ui/core';
+import { Avatar, AvatarGroup } from '@buccl-ui/core';
 
 export const SmallAvatarGroup = () => {
   return (

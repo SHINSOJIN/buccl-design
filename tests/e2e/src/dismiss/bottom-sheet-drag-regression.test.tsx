@@ -5,7 +5,7 @@ import {
   ModalContentItem,
   ModalDescription,
   ModalHeading,
-} from '@montage-ui/core';
+} from '@buccl-ui/core';
 import { cleanup } from '@testing-library/react';
 import { useState } from 'react';
 import { page } from 'vitest/browser';

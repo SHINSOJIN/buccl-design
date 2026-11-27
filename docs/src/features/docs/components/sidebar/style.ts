@@ -1,6 +1,6 @@
-import { css, respondMore } from '@montage-ui/core';
+import { css, respondMore } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const sidebarStyle = (theme: Theme) => css`
   width: 160px;

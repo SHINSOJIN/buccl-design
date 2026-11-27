@@ -1,4 +1,4 @@
-import type { Merge, ResponsiveProps, WithSxProps } from '@montage-ui/engine';
+import type { Merge, ResponsiveProps, WithSxProps } from '@buccl-ui/engine';
 import type { CSSProperties, Ref } from 'react';
 
 export type SearchFieldDefaultProps = WithSxProps<{

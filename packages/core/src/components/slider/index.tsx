@@ -1,4 +1,4 @@
-import { Box, type DefaultComponentPropsInternal } from '@montage-ui/engine';
+import { Box, type DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import { composeEventHandlers } from '@radix-ui/primitive';
 import { useControllableState } from '@radix-ui/react-use-controllable-state';
 import {

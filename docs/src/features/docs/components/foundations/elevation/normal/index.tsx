@@ -1,5 +1,5 @@
 'use client';
-import { Box, Thumbnail, Typography } from '@montage-ui/core';
+import { Box, Thumbnail, Typography } from '@buccl-ui/core';
 
 import { getImageUrl } from '@/helpers/image';
 

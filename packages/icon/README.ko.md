@@ -1,31 +1,13 @@
-# `@montage-ui/icon`
+# `@buccl-ui/icon`
 
 [English](./README.md) | [한국어](./README.ko.md)
 
 Montage 디자인 시스템의 아이콘 컴포넌트 패키지입니다.
 
-## 설치
-
-```sh
-pnpm i @montage-ui/icon
-```
-
-> **주의:** `@montage-ui/icon`은 다른 `@montage-ui/*` 패키지(예: `@montage-ui/core`)와 **동일한 버전**으로 설치해야 합니다. 버전이 일치하지 않으면 theme context가 중복 생성되어 예기치 않은 스타일 문제가 발생할 수 있습니다.
-
-## 사용법
+저장소 안에서만 쓰는 내부 패키지이며 따로 배포하지 않습니다. 빌드 결과는 [`buccl-ui`](../buccl-ui/README.ko.md)의 `buccl-ui/icon` 진입점으로 함께 배포됩니다.
 
 ```tsx
-import { IconCheck, IconClose } from '@montage-ui/icon';
-
-const Example = () => (
-  <>
-    <IconCheck sx={{ fontSize: 24 }} />
-    <IconClose
-      sx={(theme) => ({
-        fontSize: 24,
-        color: theme.semantic.foreground.primary,
-      })}
-    />
-  </>
-);
+import { … } from 'buccl-ui/icon';
 ```
+
+설치와 설정은 [`buccl-ui` README](../buccl-ui/README.ko.md)를 참고해주세요.

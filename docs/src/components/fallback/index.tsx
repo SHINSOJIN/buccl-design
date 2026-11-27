@@ -1,6 +1,6 @@
 'use client';
 
-import { Box, Button, FlexBox, Typography } from '@montage-ui/core';
+import { Box, Button, FlexBox, Typography } from '@buccl-ui/core';
 import Link from 'next/link';
 
 import { fallbackTitleStyle } from './style';

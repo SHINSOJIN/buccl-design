@@ -1,6 +1,6 @@
-import { css, typographyStyle } from '@montage-ui/core';
+import { css, typographyStyle } from '@buccl-ui/core';
 
-import type { Theme } from '@montage-ui/core';
+import type { Theme } from '@buccl-ui/core';
 
 export const preWrapperStyle = (theme: Theme) => css`
   background-color: ${theme.semantic.surface.neutral.tertiary};

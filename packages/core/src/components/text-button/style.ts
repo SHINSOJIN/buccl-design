@@ -1,10 +1,10 @@
-import { css, getColorByToken } from '@montage-ui/engine';
+import { css, getColorByToken } from '@buccl-ui/engine';
 
 import { createResponsiveStyle } from '../../utils/internal/responsive-props';
 import { typographyStyle } from '../../utils/typography';
 
 import type { TextButtonProps } from './types';
-import type { Theme, ThemeColorsToken } from '@montage-ui/engine';
+import type { Theme, ThemeColorsToken } from '@buccl-ui/engine';
 
 type TextButtonStyleProps = TextButtonProps & {
   overrideColor?: ThemeColorsToken;

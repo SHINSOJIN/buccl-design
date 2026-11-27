@@ -12,7 +12,7 @@ import type {
   CardTitleSkeletonProps,
 } from '../card/types';
 import type { FlexBoxProps } from '../flex-box/types';
-import type { Merge, WithSxProps } from '@montage-ui/engine';
+import type { Merge, WithSxProps } from '@buccl-ui/engine';
 import type { ReactNode } from 'react';
 
 type ListCardDefaultProps = WithSxProps<{

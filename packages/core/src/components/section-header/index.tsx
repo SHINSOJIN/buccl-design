@@ -1,4 +1,4 @@
-import { Box, type DefaultComponentPropsInternal } from '@montage-ui/engine';
+import { Box, type DefaultComponentPropsInternal } from '@buccl-ui/engine';
 import { forwardRef } from 'react';
 
 import { SlotDefaultsProvider } from '../../hooks/internal/use-slot-defaults';
@@ -20,7 +20,7 @@ import type {
 import type {
   PolymorphicComponentInternal,
   PolymorphicPropsInternal,
-} from '@montage-ui/engine';
+} from '@buccl-ui/engine';
 import type { ElementType, ForwardedRef } from 'react';
 
 const SectionHeader = forwardRef<
