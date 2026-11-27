@@ -53,7 +53,8 @@ const DocsSummary = () => {
 
       <DocsThumbnail />
 
-      {tabs.length > 0 ? (
+      {/* 탭이 하나뿐이면(예: design 없이 web만 있는 컴포넌트) 탭 바 대신 구분선 */}
+      {tabs.length > 1 ? (
         <RouteTab tabs={tabs} />
       ) : (
         <Divider

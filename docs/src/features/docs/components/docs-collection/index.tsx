@@ -16,6 +16,8 @@ import { useMDXContext } from '@/features/docs/contexts';
 import { getImageUrl } from '@/helpers/image';
 
 import { PLATFORM_PATTERN } from '../../constants';
+import { getFrontmatterDefaultImage } from '../../helpers/mdx.client';
+import { hasMatchingDevelopPlatformPage } from '../../helpers/pages';
 import useRouteScroll from '../../hooks/use-route-scroll';
 import { Heading2 } from '../mdx/section/layout';
 
@@ -44,8 +46,14 @@ const DocsCollection = ({ category }: Props) => {
         .filter(
           (frontmatter) =>
             frontmatter.slug.at(0) === category &&
+            // 플랫폼 페이지는 컴포넌트마다 카드 하나: design이 있으면 design,
+            // 없으면 web 페이지를 쓴다(LNB와 같은 기준).
             (frontmatter.slug.at(-1)?.match(PLATFORM_PATTERN)
-              ? frontmatter.slug.at(frontmatter.slug.length - 1) === 'design'
+              ? frontmatter.slug.at(-1) === 'design' ||
+                !hasMatchingDevelopPlatformPage(
+                  frontmatter.originSlug,
+                  allFrontmatter,
+                )
               : true),
         )
         .reduce((acc, cur) => {
@@ -99,7 +107,10 @@ const DocsCollection = ({ category }: Props) => {
                   >
                     <CardThumbnail
                       src={getImageUrl(
-                        data.ogImage ?? data.image ?? '/images/placeholder.png',
+                        data.ogImage ??
+                          data.image ??
+                          getFrontmatterDefaultImage(data) ??
+                          '/home/Thumbnails.png',
                       )}
                       alt={data.title}
                       aria-hidden
