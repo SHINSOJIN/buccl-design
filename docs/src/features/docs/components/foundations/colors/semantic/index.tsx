@@ -62,6 +62,22 @@ const FoundationsColorsSemantic = () => {
 
       {renderPalette(theme.semantic.foreground.brand, 'foreground-brand')}
 
+      <Heading2
+        content="Foreground - Brand Secondary"
+        sx={{ marginTop: '120px' }}
+      />
+
+      <p>
+        세컨더리 브랜드 컬러를 텍스트, 아이콘 등 전경 요소에 사용할 때
+        활용합니다. Inverse는 반전된 배경 위에서, On은 Surface - Brand Secondary
+        위의 텍스트와 아이콘에 사용합니다.
+      </p>
+
+      {renderPalette(
+        theme.semantic.foreground.brandSecondary,
+        'foreground-brandSecondary',
+      )}
+
       <Heading2 content="Foreground - Positive" sx={{ marginTop: '120px' }} />
 
       <p>긍정적인 상태를 전경 요소로 표현할 때 사용합니다.</p>
@@ -147,6 +163,23 @@ const FoundationsColorsSemantic = () => {
 
       {renderPalette(theme.semantic.surface.brand, 'surface-brand')}
 
+      <Heading2
+        content="Surface - Brand Secondary"
+        sx={{ marginTop: '120px' }}
+      />
+
+      <p>
+        세컨더리 브랜드 컬러로 강조가 필요한 표면에 사용합니다. Primary, Strong,
+        Heavy를 상황에 맞게 선택하며, 밝은 색상이므로 위에 올리는 텍스트와
+        아이콘에는 흰색 대신 Foreground - Brand Secondary의 On을 사용합니다.
+        Subtle은 옅은 배경이 필요할 때 사용합니다.
+      </p>
+
+      {renderPalette(
+        theme.semantic.surface.brandSecondary,
+        'surface-brandSecondary',
+      )}
+
       <Heading2 content="Surface - Positive" sx={{ marginTop: '120px' }} />
 
       <p>긍정적인 상태를 배경으로 표현할 때 사용합니다.</p>
@@ -202,6 +235,15 @@ const FoundationsColorsSemantic = () => {
       </p>
 
       {renderPalette(theme.semantic.line.brand, 'line-brand')}
+
+      <Heading2 content="Line - Brand Secondary" sx={{ marginTop: '120px' }} />
+
+      <p>
+        세컨더리 브랜드 컬러가 필요한 Border에 사용합니다. Focus는 상호작용
+        요소의 포커스 상태를 표현할 때 사용합니다.
+      </p>
+
+      {renderPalette(theme.semantic.line.brandSecondary, 'line-brandSecondary')}
 
       <Heading2 content="Line - Positive" sx={{ marginTop: '120px' }} />
 

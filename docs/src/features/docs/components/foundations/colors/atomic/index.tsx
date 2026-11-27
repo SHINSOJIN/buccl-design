@@ -61,6 +61,10 @@ const FoundationsColorsAtomic = () => {
 
       {renderPalette('coolNeutral')}
 
+      {renderPalette('indigo')}
+
+      {renderPalette('coral')}
+
       {renderPalette('blue')}
 
       {renderPalette('red')}

@@ -17,8 +17,13 @@ export const light = {
       inverse: atomic.coolNeutral[99],
     },
     brand: {
-      primary: atomic.blue[50],
-      inverse: atomic.blue[60],
+      primary: atomic.indigo[50],
+      inverse: atomic.indigo[70],
+    },
+    brandSecondary: {
+      primary: atomic.coral[40],
+      inverse: atomic.coral[70],
+      on: atomic.coral[10],
     },
     positive: {
       primary: atomic.green[50],
@@ -64,10 +69,16 @@ export const light = {
       secondary: atomic.coolNeutral[99],
     },
     brand: {
-      primary: atomic.blue[50],
-      strong: atomic.blue[45],
-      heavy: atomic.blue[40],
-      subtle: addHexOpacity(atomic.blue[50], opacity[5]),
+      primary: atomic.indigo[50],
+      strong: atomic.indigo[45],
+      heavy: atomic.indigo[40],
+      subtle: addHexOpacity(atomic.indigo[50], opacity[5]),
+    },
+    brandSecondary: {
+      primary: atomic.coral[70],
+      strong: atomic.coral[65],
+      heavy: atomic.coral[60],
+      subtle: addHexOpacity(atomic.coral[40], opacity[5]),
     },
     positive: {
       primary: addHexOpacity(atomic.green[50], opacity[8]),
@@ -107,9 +118,14 @@ export const light = {
       tertiaryOpaque: atomic.coolNeutral[98],
     },
     brand: {
-      primary: addHexOpacity(atomic.blue[50], opacity[28]),
-      strong: addHexOpacity(atomic.blue[50], opacity[43]),
-      focus: addHexOpacity(atomic.blue[50], opacity[12]),
+      primary: addHexOpacity(atomic.indigo[50], opacity[28]),
+      strong: addHexOpacity(atomic.indigo[50], opacity[43]),
+      focus: addHexOpacity(atomic.indigo[50], opacity[12]),
+    },
+    brandSecondary: {
+      primary: addHexOpacity(atomic.coral[40], opacity[28]),
+      strong: addHexOpacity(atomic.coral[40], opacity[43]),
+      focus: addHexOpacity(atomic.coral[40], opacity[12]),
     },
     cautionary: {
       primary: addHexOpacity(atomic.orange[50], opacity[43]),
@@ -179,8 +195,13 @@ export const dark = {
       inverse: atomic.coolNeutral[10],
     },
     brand: {
-      primary: atomic.blue[60],
-      inverse: atomic.blue[50],
+      primary: atomic.indigo[70],
+      inverse: atomic.indigo[50],
+    },
+    brandSecondary: {
+      primary: atomic.coral[70],
+      inverse: atomic.coral[40],
+      on: atomic.coral[10],
     },
     positive: {
       primary: atomic.green[60],
@@ -226,10 +247,16 @@ export const dark = {
       secondary: atomic.coolNeutral[7],
     },
     brand: {
-      primary: atomic.blue[60],
-      strong: atomic.blue[55],
-      heavy: atomic.blue[50],
-      subtle: addHexOpacity(atomic.blue[60], opacity[5]),
+      primary: atomic.indigo[60],
+      strong: atomic.indigo[55],
+      heavy: atomic.indigo[50],
+      subtle: addHexOpacity(atomic.indigo[70], opacity[5]),
+    },
+    brandSecondary: {
+      primary: atomic.coral[70],
+      strong: atomic.coral[65],
+      heavy: atomic.coral[60],
+      subtle: addHexOpacity(atomic.coral[70], opacity[5]),
     },
     positive: {
       primary: addHexOpacity(atomic.green[60], opacity[8]),
@@ -269,9 +296,14 @@ export const dark = {
       tertiaryOpaque: atomic.coolNeutral[22],
     },
     brand: {
-      primary: addHexOpacity(atomic.blue[60], opacity[28]),
-      strong: addHexOpacity(atomic.blue[60], opacity[43]),
-      focus: addHexOpacity(atomic.blue[60], opacity[12]),
+      primary: addHexOpacity(atomic.indigo[70], opacity[28]),
+      strong: addHexOpacity(atomic.indigo[70], opacity[43]),
+      focus: addHexOpacity(atomic.indigo[70], opacity[12]),
+    },
+    brandSecondary: {
+      primary: addHexOpacity(atomic.coral[70], opacity[28]),
+      strong: addHexOpacity(atomic.coral[70], opacity[43]),
+      focus: addHexOpacity(atomic.coral[70], opacity[12]),
     },
     positive: {
       primary: addHexOpacity(atomic.green[60], opacity[43]),

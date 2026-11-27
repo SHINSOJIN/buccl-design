@@ -1,8 +1,10 @@
 import { default as blue } from './blue';
 import { default as common } from './common';
 import { default as coolNeutral } from './coolNeutral';
+import { default as coral } from './coral';
 import { default as cyan } from './cyan';
 import { default as green } from './green';
+import { default as indigo } from './indigo';
 import { default as lightBlue } from './lightBlue';
 import { default as lime } from './lime';
 import { default as neutral } from './neutral';
@@ -17,8 +19,10 @@ export default {
   blue,
   common,
   coolNeutral,
+  coral,
   cyan,
   green,
+  indigo,
   lightBlue,
   lime,
   neutral,
