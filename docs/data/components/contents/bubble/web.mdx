@@ -1,0 +1,115 @@
+---
+title: Bubble
+description: 채팅에서 주고받은 메시지를 보여주는 말풍선 컴포넌트입니다. 보낸 사람에 따라 정렬과 색이 정해지고, 보낸 시각을 함께 표시할 수 있습니다.
+createdAt: 2026-11-27
+---
+
+## Basic bubble
+
+`sender`로 누가 보낸 메시지인지 정합니다.
+- me: 행의 끝(오른쪽)에 brand 색으로 표시합니다.
+- other: 행의 시작(왼쪽)에 중립 색으로 표시합니다.
+
+Bubble의 루트는 가로 전체를 차지하는 행이고, 정렬은 컴포넌트가 맡습니다. 감싸는 요소에서 따로 정렬하지 않아도 됩니다.
+
+<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+
+const Demo = () => {
+  return (
+    <FlexBox flexDirection="column" gap="8px" sx={{ width: '100%', maxWidth: '400px' }}>
+      <Bubble sender="other">오늘 회의 몇 시에 시작해요?</Bubble>
+      <Bubble sender="me">3시에 시작해요. 회의실은 4층이에요.</Bubble>
+    </FlexBox>
+  )
+}
+
+export default Demo;`}
+/>
+
+## Without tail
+
+꼬리는 보낸 사람 쪽 아래 모서리에 붙습니다. 같은 사람이 연속으로 보낸 메시지는 마지막 말풍선에만 꼬리를 두고, 나머지는 `withTail={false}`로 네 모서리를 모두 둥글게 합니다.
+
+<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+
+const Demo = () => {
+  return (
+    <FlexBox flexDirection="column" gap="4px" sx={{ width: '100%', maxWidth: '400px' }}>
+      <Bubble sender="other" withTail={false}>안녕하세요</Bubble>
+      <Bubble sender="other">자료 보내드렸어요</Bubble>
+      <Bubble sender="me" withTail={false}>감사합니다</Bubble>
+      <Bubble sender="me">확인하고 연락드릴게요</Bubble>
+    </FlexBox>
+  )
+}
+
+export default Demo;`}
+/>
+
+## With time
+
+`time`을 주면 말풍선 바깥 옆, 아래쪽에 보낸 시각을 표시합니다. me는 말풍선 왼쪽, other는 오른쪽에 붙습니다.
+
+시각은 `<time>` 요소로 렌더됩니다. 표시 형식은 사용하는 쪽에서 정하고, 기계가 읽을 수 있는 값은 `dateTime`으로 함께 넘겨 주세요.
+
+<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+
+const Demo = () => {
+  return (
+    <FlexBox flexDirection="column" gap="8px" sx={{ width: '100%', maxWidth: '400px' }}>
+      <Bubble sender="other" time="오후 3:23" dateTime="2026-11-27T15:23">
+        자료 확인하셨어요?
+      </Bubble>
+      <Bubble sender="me" time="오후 3:24" dateTime="2026-11-27T15:24">
+        네, 방금 확인했어요
+      </Bubble>
+    </FlexBox>
+  )
+}
+
+export default Demo;`}
+/>
+
+## Long text
+
+말풍선은 기본적으로 행 너비의 75%까지 넓어지고, 그보다 긴 내용은 여러 줄로 줄바꿈합니다.
+- 문자열 안의 줄바꿈 문자(`\n`)는 그대로 유지합니다.
+- 한글 단어는 중간에서 끊지 않고, 긴 URL이나 단어는 말풍선을 넘지 않도록 어디서든 줄바꿈합니다.
+
+`maxWidth`로 최대 너비를 바꿀 수 있습니다. 퍼센트는 행 너비 기준이고, 숫자는 px로 처리합니다.
+
+<Demo code={`import { Bubble, FlexBox } from '@montage-ui/core';
+
+const Demo = () => {
+  return (
+    <FlexBox flexDirection="column" gap="8px" sx={{ width: '100%', maxWidth: '400px' }}>
+      <Bubble sender="other" time="오후 3:25">
+        {'회의록 공유드려요.\\n수정할 부분이 있으면 댓글로 남겨 주세요.'}
+      </Bubble>
+      <Bubble sender="me" time="오후 3:26">
+        https://example.com/meeting-notes/2026/11/27/weekly-sync-with-design-and-engineering
+      </Bubble>
+      <Bubble sender="me" maxWidth="50%">
+        maxWidth를 50%로 줄인 말풍선은 더 일찍 줄바꿈합니다.
+      </Bubble>
+    </FlexBox>
+  )
+}
+
+export default Demo;`}
+/>
+
+## Accessibility
+
+- 보낸 사람은 위치와 색으로만 구분됩니다. 스크린 리더 사용자에게도 보낸 사람이 필요하면 `aria-label` 또는 시각적으로 숨긴 텍스트로 알려 주세요.
+- 대화 목록을 감싸는 요소에는 `role="log"`를 주면 새 메시지가 추가될 때 보조 기술이 알릴 수 있습니다.
+- 말풍선 글자와 시간 글자는 light · dark 모두 4.5:1 이상의 명암비를 지킵니다.
+
+## API
+
+`ref`와 나머지 속성(`id`, `className`, `aria-*` 등)은 루트인 행(`div`)에 전달됩니다.
+
+정해진 breakpoint에 따라 아래 옵션을 override 할 수 있습니다.
+- maxWidth
+
+<PropsTable component="Bubble" />

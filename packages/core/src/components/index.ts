@@ -6,6 +6,7 @@ export * from './avatar';
 export * from './avatar-button';
 export * from './avatar-group';
 export * from './bottom-navigation';
+export * from './bubble';
 export * from './button';
 export * from './card';
 export * from './list-card';
