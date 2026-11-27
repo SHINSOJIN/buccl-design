@@ -38,4 +38,4 @@ pnpm -F docs dev
 
 - [Architecture](.claude/references/architecture.md) — Project overview, package dependency graph, where to make changes (and where not to), component type system, theme system, responsive props, build system
 - [Coding Style](.claude/references/coding-style.md) — Code conventions, component folder structure, types/index/style patterns, contexts, unit testing
-- [Workflow](.claude/references/workflow.md) — Branch naming, base branch rules, commit conventions, PR rules, visual regression workflow, CI checks
+- [Workflow](.claude/references/workflow.md) — Branch naming, base branch rules, commit conventions, PR rules, visual regression workflow, checks before a PR

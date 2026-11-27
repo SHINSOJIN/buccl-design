@@ -1,7 +1,11 @@
+/**
+ * Path for an image in `docs/public`. Images are served from the docs site
+ * itself (there is no separate asset host); absolute URLs pass through.
+ */
 export const getImageUrl = (src: string) => {
-  if (process.env.NODE_ENV === 'development') {
+  if (/^https?:\/\//.test(src) || src.startsWith('/')) {
     return src;
   }
 
-  return `${process.env.NEXT_PUBLIC_ASSET_PREFIX ?? ''}${src.startsWith('/') ? src : `/${src}`}`;
+  return `/${src}`;
 };

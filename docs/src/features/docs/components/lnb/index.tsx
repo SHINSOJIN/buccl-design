@@ -55,7 +55,6 @@ const Lnb = () => {
         id={SKIP_TARGET_ID.leftNavigation}
         tabIndex={-1}
         aria-label={`Pages of ${groupKey}`}
-        data-algolia-lnb-group
         sx={{ width: '100%' }}
         flexDirection="column"
       >

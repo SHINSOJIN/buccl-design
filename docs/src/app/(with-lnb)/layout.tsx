@@ -35,7 +35,6 @@ const WithLnbLayout = ({ children }: PropsWithChildren) => {
         }}
       >
         <FlexBox
-          data-algolia-page-scope
           flexDirection="column"
           sx={{
             padding: '56px var(--layout-padding-inline) 0px',

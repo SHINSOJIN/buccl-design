@@ -4,8 +4,6 @@ import { Box, Divider } from '@buccl-ui/core';
 
 import { Heading2 } from '../mdx/section/layout';
 
-import GithubRelease from './github-release';
-
 const ReleaseNote = () => {
   return (
     <>
@@ -45,12 +43,6 @@ const ReleaseNote = () => {
         디자인 시스템의 구조적 변경, 컴포넌트 구조 개선 및 재설계, Breaking
         Change 포함 된 업데이트 내용이 포함됩니다.
       </p>
-
-      <Divider color="semantic.line.neutral.secondary" />
-
-      <Heading2 content="Latest update" />
-
-      <GithubRelease />
     </>
   );
 };

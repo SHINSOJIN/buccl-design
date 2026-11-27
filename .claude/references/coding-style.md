@@ -1,6 +1,6 @@
 # Coding Style
 
-> Branch naming, commit conventions, PR rules, visual regression workflow, and CI checks live in [workflow.md](./workflow.md). This document covers code itself.
+> Branch naming, commit conventions, PR rules, visual regression workflow, and checks before a PR live in [workflow.md](./workflow.md). This document covers code itself.
 
 ## Code Conventions
 
@@ -325,4 +325,4 @@ The argument to `useAccordionContext` is the _consumer_ name (used in error mess
 - Test file lives next to the component as `index.test.tsx` — no separate `__tests__/` directory
 - Always include at least one `vitest-axe` accessibility assertion for interactive components
 
-For visual regression tests, snapshot updates, and CI specifics, see [workflow.md](./workflow.md).
+For visual regression tests, snapshot updates, and local checks, see [workflow.md](./workflow.md).

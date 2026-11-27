@@ -38,37 +38,6 @@ const Resources = () => {
             />
           </FlexBox>
         </WithInteraction>
-
-        <WithInteraction>
-          <FlexBox
-            as={Link}
-            href="https://github.com/wanteddev/montage-web"
-            target="_blank"
-            rel="noopener noreferrer"
-            justifyContent="space-between"
-            alignItems="center"
-            flex="1 0 0"
-            sx={resourceItemStyle}
-          >
-            <Typography
-              variant="body2"
-              weight="bold"
-              as="p"
-              color="semantic.foreground.neutral.primary"
-            >
-              GitHub Repository
-            </Typography>
-
-            <IconArrowUpRight
-              data-role="interaction-arrow"
-              aria-hidden
-              sx={(theme) => ({
-                color: theme.semantic.foreground.neutral.primary,
-                fontSize: '20px',
-              })}
-            />
-          </FlexBox>
-        </WithInteraction>
       </FlexBox>
     </>
   );

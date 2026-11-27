@@ -62,13 +62,7 @@ const DocsTitle = ({
 
   return (
     <>
-      <Typography
-        variant="display3"
-        weight="bold"
-        as="h1"
-        data-algolia-page-title
-        sx={breakWordStyle}
-      >
+      <Typography variant="display3" weight="bold" as="h1" sx={breakWordStyle}>
         {title}
       </Typography>
 

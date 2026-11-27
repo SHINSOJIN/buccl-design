@@ -60,12 +60,12 @@ export const BasicButton = () => {
 };
 ```
 
-Visual test results may differ between the CI environment and the local environment.
+There is no CI, so the baseline screenshots in `tests/visual/__screenshots__` are updated locally with
+`pnpm run test:visual --update` (run `pnpm exec playwright install chromium` once first).
 
-Therefore, on local, just verify that the tests run successfully with `pnpm run test:visual --update`
-and do not commit the changed `tests/visual/__screenshots__`.
-
-You can update screenshots by running the `visual-test-update` Github Action.
+Rendering differs between operating systems, and the current baselines were generated on Linux (the former CI),
+so a first run on macOS or Windows will show diffs. Generate and compare baselines on one agreed environment,
+and commit updated screenshots only after checking that the diff is intentional.
 
 ## E2E (interaction) test
 

@@ -1,8 +1,13 @@
+import type { Frontmatter } from '../types';
+
 export const PLATFORM_PATTERN = /(web|design)$/i;
 export const PLATFORM_TYPES = ['web', 'design'] as const;
 export const PLATFORM_PATTERN_WITHOUT_DESIGN = /(web)$/i;
 
-export const DOCS_PAGES = [
+/** Pages outside `docs/data`; `url` + `isExternal` render as an external link. */
+export const DOCS_PAGES: Array<
+  Pick<Frontmatter, 'title' | 'slug' | 'url' | 'isExternal'>
+> = [
   {
     title: 'Designer',
     slug: ['getting-started'],
@@ -10,12 +15,6 @@ export const DOCS_PAGES = [
   {
     title: 'Terms of use',
     slug: ['getting-started', 'terms-of-use'],
-  },
-  {
-    title: 'Web',
-    slug: ['getting-started', 'platform', 'web'],
-    url: 'https://github.com/wanteddev/montage-web/blob/main/packages/core/README.md',
-    isExternal: true,
   },
   {
     title: 'Overview',

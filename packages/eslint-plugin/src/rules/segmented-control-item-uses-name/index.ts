@@ -13,7 +13,6 @@ const ITEM_COMPONENT = 'SegmentedControlItem';
 export default {
   meta: {
     docs: {
-      url: 'https://github.com/wanteddev/montage-web/tree/main/packages/eslint-plugin/README.md#segmented-control-item-uses-name',
       description:
         'Required aria-label prop for SegmentedControlItem inside an iconOnly SegmentedControl',
     },

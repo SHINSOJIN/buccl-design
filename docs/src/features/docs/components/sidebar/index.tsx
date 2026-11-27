@@ -104,7 +104,7 @@ const Sidebar = () => {
   }, [isSectionVisible, headings]);
 
   return (
-    <FlexBox data-algolia-exclude sx={sidebarStyle} flexShrink={0}>
+    <FlexBox sx={sidebarStyle} flexShrink={0}>
       <aside
         id={SKIP_TARGET_ID.onThisPage}
         tabIndex={-1}

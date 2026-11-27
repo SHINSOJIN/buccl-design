@@ -60,12 +60,11 @@ export const BasicButton = () => {
 };
 ```
 
-visual test의 경우 CI 단계에서 실행되는 결과와 로컬 환경에서 실행되는 결과가 다릅니다.
+CI가 없으므로 `tests/visual/__screenshots__`의 기준 이미지는 로컬에서 `pnpm run test:visual --update`로
+갱신합니다(처음 한 번 `pnpm exec playwright install chromium` 필요).
 
-때문에 로컬에서는 `pnpm run test:visual --update` 로 테스트가 정상적으로 실행되는지만 확인하고
-변경된 `tests/visual/__screenshots__` 는 커밋하지 않습니다.
-
-`visual-test-update` Github Action을 실행하여 업데이트가 가능합니다.
+렌더링은 운영체제마다 다르고, 지금 기준 이미지는 예전 CI(Linux)에서 만들어졌습니다. 그래서 macOS · Windows에서
+처음 돌리면 차이가 납니다. 기준 이미지는 정한 환경 하나에서 만들고 비교하며, 차이가 의도한 것인지 확인한 뒤에만 커밋합니다.
 
 ## E2E (interaction) test
 

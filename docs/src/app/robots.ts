@@ -7,16 +7,10 @@ const robots = (): MetadataRoute.Robots => {
 
   if (isDev) {
     return {
-      rules: [
-        {
-          userAgent: '*',
-          disallow: '/',
-        },
-        {
-          userAgent: 'Algolia Crawler',
-          allow: '/',
-        },
-      ],
+      rules: {
+        userAgent: '*',
+        disallow: '/',
+      },
       sitemap: sitemapUrl,
     };
   }

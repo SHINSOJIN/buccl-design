@@ -40,7 +40,6 @@ const TARGET_COMPONENTS = [
 export default {
   meta: {
     docs: {
-      url: 'https://github.com/wanteddev/montage-web/tree/main/packages/eslint-plugin/README.md#icon-button-uses-name',
       description:
         'Required aria-label prop for montage icon button components',
     },
