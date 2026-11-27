@@ -15,35 +15,27 @@ const DocsSummary = () => {
   const params = useParams<SlugParams>();
 
   const tabs = useMemo(() => {
-    if (!/(web|ios|android|design)$/.test(params.slug?.toString() ?? '')) {
+    if (!/(web|design)$/.test(params.slug?.toString() ?? '')) {
       return [];
     }
 
     const pages = allFrontmatter.filter((v) =>
       v.slug
         .toString()
-        .includes(
-          params.slug?.toString().replace(/(web|ios|android|design)$/, '') ??
-            '',
-        ),
+        .includes(params.slug?.toString().replace(/(web|design)$/, '') ?? ''),
     );
 
     return pages
       .map((page) => {
         return {
-          title: sentenceCase(page.slug.at(page.slug.length - 1)!).replace(
-            /ios/i,
-            'iOS',
-          ),
+          title: sentenceCase(page.slug.at(page.slug.length - 1)!),
           value: `/docs/${page.slug.join('/')}`,
         };
       })
       .sort((a, b) => {
         const sortedObj: { [key: string]: number } = {
-          design: 3,
-          web: 2,
-          ios: 1,
-          android: 0,
+          design: 1,
+          web: 0,
         };
 
         return (

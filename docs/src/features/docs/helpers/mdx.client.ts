@@ -27,22 +27,11 @@ export const getFrontmatterTitle = (
   if (!isUtilitiesPage || depth < item.slug.length - 1) {
     title = sentenceCase(title);
   }
-  if (item.title.match(/ios/gi)) {
-    title = title.replace(/ios/gi, 'iOS');
-  }
 
   return title;
 };
 
-export const getFrontmatterGroupKey = (key: string) => {
-  let title = sentenceCase(key);
-
-  if (key.match(/ios/gi)) {
-    title = title.replace(/ios/gi, 'iOS');
-  }
-
-  return title;
-};
+export const getFrontmatterGroupKey = (key: string) => sentenceCase(key);
 
 export const getFrontmatterTitleWithDesignPage = (
   item: Frontmatter,

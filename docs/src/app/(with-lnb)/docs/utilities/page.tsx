@@ -4,7 +4,7 @@ import UtilitiesOverview from '@/features/docs/components/utilities/overview';
 const UtilitiesOverviewPage = () => {
   return (
     <CustomRenderProvider>
-      <UtilitiesOverview platform="web" />
+      <UtilitiesOverview />
     </CustomRenderProvider>
   );
 };

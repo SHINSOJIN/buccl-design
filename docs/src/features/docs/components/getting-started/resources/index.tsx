@@ -1,14 +1,10 @@
 import { FlexBox, Typography, WithInteraction } from '@montage-ui/core';
 import { IconArrowUpRight } from '@montage-ui/icon';
 import Link from 'next/link';
-import { useState } from 'react';
 
-import GithubModal from './github-modal';
 import { resourceItemStyle } from './style';
 
 const Resources = () => {
-  const [isGithubModalOpen, setIsGithubModalOpen] = useState(false);
-
   return (
     <>
       <FlexBox gap="12px" flexDirection="column" sm={{ flexDirection: 'row' }}>
@@ -45,8 +41,10 @@ const Resources = () => {
 
         <WithInteraction>
           <FlexBox
-            as="button"
-            onClick={() => setIsGithubModalOpen(true)}
+            as={Link}
+            href="https://github.com/wanteddev/montage-web"
+            target="_blank"
+            rel="noopener noreferrer"
             justifyContent="space-between"
             alignItems="center"
             flex="1 0 0"
@@ -60,14 +58,18 @@ const Resources = () => {
             >
               GitHub Repository
             </Typography>
+
+            <IconArrowUpRight
+              data-role="interaction-arrow"
+              aria-hidden
+              sx={(theme) => ({
+                color: theme.semantic.foreground.neutral.primary,
+                fontSize: '20px',
+              })}
+            />
           </FlexBox>
         </WithInteraction>
       </FlexBox>
-
-      <GithubModal
-        open={isGithubModalOpen}
-        onOpenChange={setIsGithubModalOpen}
-      />
     </>
   );
 };

@@ -8,6 +8,17 @@ import type {
 } from './types';
 import type { Frontmatter } from '@/features/docs/types';
 
+/**
+ * iOS · Android 문서는 삭제됐지만 외부 검색 색인(Algolia)과 브라우저에 저장된 최근 검색에는
+ * 그 주소가 남아 있을 수 있다. 이런 결과는 404로 가므로 보여 주지 않는다.
+ * 예: /docs/components/actions/button/ios, /docs/utilities/android-utilities/theme
+ */
+const REMOVED_PLATFORM_URL_PATTERN =
+  /\/docs\/(?:[^#?]*\/)?(?:ios|android)(?:-[^/#?]*)?(?:[/#?]|$)/i;
+
+export const isRemovedPlatformUrl = (url: string) =>
+  REMOVED_PLATFORM_URL_PATTERN.test(url);
+
 const createStorage = <Item>(key: string) => {
   if (typeof window === 'undefined') {
     return {
@@ -38,7 +49,10 @@ export const createRecentSearchStorage = <Item extends DocSearchHit>({
   limit: number;
 }) => {
   const storage = createStorage<Item>(key);
-  let items = storage.getItem().slice(0, limit);
+  let items = storage
+    .getItem()
+    .filter((item) => !isRemovedPlatformUrl(item.url))
+    .slice(0, limit);
 
   return {
     add(item: Item): void {
@@ -171,7 +185,7 @@ export const parseFrontmatterToDocSearchHit = (
 ): DocSearchHit => {
   const url = `${process.env.NEXT_PUBLIC_BASE_PATH}/docs/${frontmatter.slug.join('/')}`;
 
-  const urlMatch = url.match(/(ios|android|design|web)/i);
+  const urlMatch = url.match(/(design|web)/i);
   let category = urlMatch
     ? (urlMatch.at(0) as DocSearchHit['category'])
     : 'Design';
@@ -182,12 +196,6 @@ export const parseFrontmatterToDocSearchHit = (
       break;
     case 'design':
       category = 'Design';
-      break;
-    case 'android':
-      category = 'Android';
-      break;
-    case 'ios':
-      category = 'iOS';
       break;
     default:
       category = null;

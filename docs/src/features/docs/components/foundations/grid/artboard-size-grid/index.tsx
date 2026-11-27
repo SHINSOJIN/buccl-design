@@ -38,20 +38,6 @@ const ArtboardSizeGrid = () => {
           <TokenGridCell>635px</TokenGridCell>
           <TokenGridCell>-</TokenGridCell>
         </TokenGridRow>
-
-        <TokenGridRow>
-          <TokenGridCell>iOS</TokenGridCell>
-          <TokenGridCell>375pt</TokenGridCell>
-          <TokenGridCell>812pt</TokenGridCell>
-          <TokenGridCell>-</TokenGridCell>
-        </TokenGridRow>
-
-        <TokenGridRow>
-          <TokenGridCell>Android</TokenGridCell>
-          <TokenGridCell>360pp</TokenGridCell>
-          <TokenGridCell>800dp</TokenGridCell>
-          <TokenGridCell>-</TokenGridCell>
-        </TokenGridRow>
       </TokenGridBody>
     </TokenGrid>
   );

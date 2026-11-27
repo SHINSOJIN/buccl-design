@@ -38,42 +38,6 @@ const FoundationsElevationNormal = () => {
               >
                 {token.values.default}
               </Typography>
-              <Typography
-                variant="label1"
-                weight="medium"
-                color="semantic.foreground.neutral.secondary"
-              >
-                iOS
-              </Typography>
-
-              <Typography
-                variant="label1"
-                weight="medium"
-                color="semantic.foreground.neutral.primary"
-                sx={{
-                  whiteSpace: 'pre-line',
-                }}
-              >
-                {token.values.ios}
-              </Typography>
-              <Typography
-                variant="label1"
-                weight="medium"
-                color="semantic.foreground.neutral.secondary"
-              >
-                Android
-              </Typography>
-
-              <Typography
-                variant="label1"
-                weight="medium"
-                color="semantic.foreground.neutral.primary"
-                sx={{
-                  whiteSpace: 'pre-line',
-                }}
-              >
-                {token.values.android}
-              </Typography>
             </Box>
           ),
         }))}

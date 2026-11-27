@@ -285,10 +285,7 @@ const FoundationsColorsSemantic = () => {
 
       <Heading2 content="Effect - Transparent" sx={{ marginTop: '120px' }} />
 
-      <p>
-        Chrome 효과를 적용할 때 사용하는 투명도가 포함 된 배경 색상입니다.
-        Android에서만 Secondary를 사용합니다.
-      </p>
+      <p>Chrome 효과를 적용할 때 사용하는 투명도가 포함 된 배경 색상입니다.</p>
 
       {renderPalette(theme.semantic.effect.transparent, 'effect-transparent')}
 

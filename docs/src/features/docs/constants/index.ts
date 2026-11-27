@@ -1,6 +1,6 @@
-export const PLATFORM_PATTERN = /(web|ios|android|design)$/i;
-export const PLATFORM_TYPES = ['web', 'ios', 'android', 'design'] as const;
-export const PLATFORM_PATTERN_WITHOUT_DESIGN = /(web|ios|android)$/i;
+export const PLATFORM_PATTERN = /(web|design)$/i;
+export const PLATFORM_TYPES = ['web', 'design'] as const;
+export const PLATFORM_PATTERN_WITHOUT_DESIGN = /(web)$/i;
 
 export const DOCS_PAGES = [
   {
@@ -15,18 +15,6 @@ export const DOCS_PAGES = [
     title: 'Web',
     slug: ['getting-started', 'platform', 'web'],
     url: 'https://github.com/wanteddev/montage-web/blob/main/packages/core/README.md',
-    isExternal: true,
-  },
-  {
-    title: 'iOS',
-    slug: ['getting-started', 'platform', 'ios'],
-    url: 'https://github.com/wanteddev/montage-ios/blob/main/GETTINGSTARTED.md',
-    isExternal: true,
-  },
-  {
-    title: 'Android',
-    slug: ['getting-started', 'platform', 'android'],
-    url: 'https://github.com/wanteddev/montage-android/blob/main/GETTING_STARTED.en.md',
     isExternal: true,
   },
   {

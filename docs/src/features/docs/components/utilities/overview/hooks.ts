@@ -4,13 +4,10 @@ import { useMDXContext } from '@/features/docs/contexts';
 
 import type { UtilitiesFrontmatter } from './types';
 
-type UseUtilitiesFrontmatterParams = {
-  platform: 'web' | 'android' | 'ios';
-};
+/** 웹 문서만 제공한다: utilities 아래 web-* 그룹만 모은다. */
+const platform = 'web';
 
-export const useUtilitiesFrontmatter = ({
-  platform,
-}: UseUtilitiesFrontmatterParams) => {
+export const useUtilitiesFrontmatter = () => {
   const { allFrontmatter } = useMDXContext();
 
   const frontmatters = useMemo(() => {
@@ -44,7 +41,7 @@ export const useUtilitiesFrontmatter = ({
     );
 
     return result.sort((a, b) => a.title.localeCompare(b.title));
-  }, [allFrontmatter, platform]);
+  }, [allFrontmatter]);
 
   return frontmatters;
 };

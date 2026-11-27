@@ -9,6 +9,7 @@ import useRouteScroll from '@/features/docs/hooks/use-route-scroll';
 import {
   createRecentSearchStorage,
   isPageLevel,
+  isRemovedPlatformUrl,
   isTextLevel,
   parseFrontmatterToDocSearchHit,
   sortByText,
@@ -173,8 +174,6 @@ export const useDocSearch = ({
                   const platformOrder: Record<string, number> = {
                     design: 0,
                     web: 1,
-                    ios: 2,
-                    android: 3,
                   };
 
                   return [
@@ -241,7 +240,10 @@ export const useDocSearch = ({
             })
             .then(({ results }) => {
               const firstResult = results[0] as SearchResponse<DocSearchHit>;
-              const { hits, nbHits } = firstResult;
+              const { nbHits } = firstResult;
+              const hits = firstResult.hits.filter(
+                (hit) => !isRemovedPlatformUrl(hit.url),
+              );
 
               setContext({ nbHits });
 

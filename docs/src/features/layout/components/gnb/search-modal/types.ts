@@ -50,7 +50,7 @@ export declare type DocSearchHit = {
   url_without_anchor: string;
   type: ContentType;
   anchor: string | null;
-  category: 'Design' | 'Web' | 'iOS' | 'Android' | null;
+  category: 'Design' | 'Web' | null;
   hierarchy: {
     lvl0: string;
     lvl1: string;

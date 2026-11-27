@@ -12,12 +12,8 @@ import { Heading2 } from '../../mdx/section/layout';
 import { useUtilitiesFrontmatter } from './hooks';
 import { headingStyle, interactionArrowStyle, linkStyle } from './style';
 
-type Props = {
-  platform: 'web' | 'android' | 'ios';
-};
-
-export const UtilitiesOverview = ({ platform }: Props) => {
-  const frontmatters = useUtilitiesFrontmatter({ platform });
+export const UtilitiesOverview = () => {
+  const frontmatters = useUtilitiesFrontmatter();
 
   const { handleRouteChange } = useRouteScroll(
     useCallback(() => {
@@ -44,10 +40,7 @@ export const UtilitiesOverview = ({ platform }: Props) => {
 
         return (
           <Fragment key={v.title}>
-            <Heading2
-              content={sentenceCase(v.title).replace(/ios/i, 'iOS')}
-              sx={headingStyle}
-            />
+            <Heading2 content={sentenceCase(v.title)} sx={headingStyle} />
 
             <FlexBox
               flexDirection="column"

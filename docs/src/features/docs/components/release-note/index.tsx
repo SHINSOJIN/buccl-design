@@ -17,10 +17,8 @@ const ReleaseNote = () => {
       <Heading2 content="Semantic versioning" />
 
       <p>
-        몽타주의 Major 업데이트는 모든 플랫폼(Web, iOS, Android)이 동일한
-        버전으로 6월, 12월에 정기 릴리즈될 수 있으며 Minor 및 Patch 업데이트는
-        각 플랫폼의 특성과 요구사항에 맞춰 독립적으로 관리되어 필요에 따라
-        유연하게 배포됩니다.
+        몽타주의 Major 업데이트는 6월, 12월에 정기 릴리즈될 수 있으며 Minor 및
+        Patch 업데이트는 요구사항에 맞춰 필요에 따라 유연하게 배포됩니다.
       </p>
 
       <Box as="ul" sx={{ '&&': { gap: '24px', marginBlock: '32px 40px' } }}>
@@ -39,8 +37,7 @@ const ReleaseNote = () => {
         <li>
           <strong>Patch update(x.y.Z)</strong>
           <br />
-          버그 수정, 성능 개선, 문서 오류 수정, 플랫폼 별 독립적 업데이트가
-          포함됩니다.
+          버그 수정, 성능 개선, 문서 오류 수정이 포함됩니다.
         </li>
       </Box>
 
