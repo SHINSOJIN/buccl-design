@@ -3,6 +3,8 @@ import { IconArrowUpRight } from '@buccl-ui/icon';
 import Link from 'next/link';
 import { useCallback, useEffect, useRef } from 'react';
 
+import { withBasePath } from '@/helpers/base-path';
+
 import {
   hiddenTextStyle,
   itemDividerStyle,
@@ -44,7 +46,7 @@ const ResourcesItem = ({ title, href, updatedAt, lottie, ...props }: Props) => {
       renderer: 'svg',
       loop: true,
       autoplay: false,
-      path: lottie,
+      path: withBasePath(lottie),
     });
   }, [lottie]);
 

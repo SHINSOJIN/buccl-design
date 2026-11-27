@@ -9,13 +9,13 @@ import {
 } from '@buccl-ui/core';
 import { IconMenu, IconMoon, IconSun } from '@buccl-ui/icon';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
 import { useCallback } from 'react';
 
 import Logo from '@/assets/logo';
 import { useLnbContext } from '@/features/docs/components/lnb/contexts';
 import useRouteScroll from '@/features/docs/hooks/use-route-scroll';
 import { SKIP_TARGET_ID } from '@/features/layout/constants';
+import useDocsPathname from '@/hooks/use-docs-pathname';
 
 import { GNB_NAVIGATION_LINKS } from './constants';
 import {
@@ -29,7 +29,7 @@ import {
 
 const Gnb = () => {
   const { setTheme, theme: currentTheme } = useThemeControl();
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
   const [, ...currentSlug] = pathname.split('/').filter(Boolean);
 
   const lnbContext = useLnbContext();

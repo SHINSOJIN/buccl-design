@@ -63,9 +63,33 @@ There is no CI. Run these locally:
 
 commitlint runs on every commit through the husky `commit-msg` hook.
 
+## Docs deployment (GitHub Pages)
+
+The docs site is published to https://shinsojin.github.io/buccl-design/ by `.github/workflows/docs-pages.yml`
+on every push to `main` (or by hand: Actions → Deploy docs to GitHub Pages → Run workflow). The repository's
+Pages source must be **GitHub Actions**. The job installs with `pnpm install --frozen-lockfile`, runs
+`pnpm build` (the docs import the built workspace packages), then `pnpm -F docs build` and uploads `docs/out`.
+
+The site is a Next.js static export served under a base path:
+
+- `DOCS_BASE_PATH` (`/buccl-design` on Pages, empty locally) sets Next's `basePath`. `next/link` and router
+  navigation add it automatically; files in `docs/public` (images, lottie JSON) must go through
+  `withBasePath` / `getImageUrl` in `docs/src/helpers`.
+- `DOCS_SITE_URL` is the absolute site URL including the base path, used for metadata, the sitemap and robots.
+- `trailingSlash: true` exports every page as `<route>/index.html`; compare pathnames with `useDocsPathname`
+  (`docs/src/hooks`), which drops the trailing slash.
+
+Reproduce the Pages build locally:
+
+```bash
+pnpm build
+DOCS_BASE_PATH=/buccl-design DOCS_SITE_URL=https://shinsojin.github.io/buccl-design pnpm -F docs build
+# serve docs/out under /buccl-design: copy it to <tmp>/buccl-design and serve <tmp>
+```
+
 ## Release publishing
 
-Publishing is not set up yet. `buccl-ui` is the only package meant to be published (every other workspace
-package is `private`), and no npm registry, trusted-publisher config or GitHub remote exists for it.
+npm publishing is not set up yet. `buccl-ui` is the only package meant to be published (every other workspace
+package is `private`), and no npm registry or trusted-publisher config exists for it.
 The upstream Montage release pipeline (`version.yml`, `scripts/deploy.mjs`) was removed; a `buccl-ui`
 release pipeline has to be set up before the first release. Check the package locally with `cd packages/buccl-ui && npm pack --dry-run`.

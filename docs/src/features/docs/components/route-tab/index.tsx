@@ -1,10 +1,10 @@
 'use client';
 import { Box, Tab, TabList, TabListItem } from '@buccl-ui/core';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { GNB_HEIGHT } from '@/features/layout/constants';
+import useDocsPathname from '@/hooks/use-docs-pathname';
 import useThrottle from '@/hooks/use-throttle';
 
 import useRouteScroll from '../../hooks/use-route-scroll';
@@ -22,7 +22,7 @@ type Props = {
 };
 
 const RouteTab = ({ tabs, sx }: Props) => {
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
   const tabRef = useRef<HTMLDivElement>(null);
 
   const [isSticky, setIsSticky] = useState(false);

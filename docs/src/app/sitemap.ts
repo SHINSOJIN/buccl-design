@@ -14,7 +14,7 @@ const sitemap = async (): Promise<MetadataRoute.Sitemap> => {
     const lastModified = value.updatedAt ?? value.createdAt ?? Date.now();
 
     return {
-      url: `${BASE_PATH}/docs/${value.slug.join('/')}`,
+      url: `${BASE_PATH}/docs/${value.slug.join('/')}/`,
       lastModified: new Date(lastModified).toISOString(),
       priority: 0.7,
       changeFrequency: 'weekly',
@@ -29,7 +29,7 @@ const sitemap = async (): Promise<MetadataRoute.Sitemap> => {
     },
   ].map((page) => {
     return {
-      url: `${BASE_PATH}/docs/${page.slug.join('/')}`,
+      url: `${BASE_PATH}/docs/${page.slug.join('/')}/`,
       lastModified: new Date().toISOString(),
       priority: 0.8,
       changeFrequency: 'weekly',
@@ -38,7 +38,7 @@ const sitemap = async (): Promise<MetadataRoute.Sitemap> => {
 
   return [
     {
-      url: BASE_PATH,
+      url: `${BASE_PATH}/`,
       lastModified: new Date().toISOString(),
       priority: 1,
       changeFrequency: 'yearly',

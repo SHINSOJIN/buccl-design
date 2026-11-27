@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Montage is the BUCCL design system for web, based on Wanted Lab's Montage (MIT). It's a Lerna + Nx monorepo. The only publishable package is `buccl-ui` (`packages/buccl-ui`), assembled at build time from the private `@buccl-ui/*` workspace packages (`buccl-ui` = core, `buccl-ui/theme`, `buccl-ui/engine`, `buccl-ui/icon`, `buccl-ui/nextjs`, `buccl-ui/brand`). Nothing is published yet, and no npm registry or GitHub remote is configured.
+Montage is the BUCCL design system for web, based on Wanted Lab's Montage (MIT). It's a Lerna + Nx monorepo. The only publishable package is `buccl-ui` (`packages/buccl-ui`), assembled at build time from the private `@buccl-ui/*` workspace packages (`buccl-ui` = core, `buccl-ui/theme`, `buccl-ui/engine`, `buccl-ui/icon`, `buccl-ui/nextjs`, `buccl-ui/brand`). The repository lives at github.com/SHINSOJIN/buccl-design; the docs site is deployed to GitHub Pages (https://shinsojin.github.io/buccl-design/) by `.github/workflows/docs-pages.yml`. `buccl-ui` is not published to npm yet.
 
 ## Package Dependency Graph
 

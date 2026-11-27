@@ -12,10 +12,10 @@ import {
 } from '@buccl-ui/core';
 import { IconArrowLeft, IconClose } from '@buccl-ui/icon';
 import { sentenceCase } from 'change-case';
-import { usePathname } from 'next/navigation';
 import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react';
 
 import { useMDXContext } from '@/features/docs/contexts';
+import useDocsPathname from '@/hooks/use-docs-pathname';
 
 import { useLnbContext } from '../contexts';
 import LnbGroup from '../group';
@@ -33,7 +33,7 @@ import {
 } from './style';
 
 const LnbMobile = () => {
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
 
   const lnbMobile = useLnbContext();
 

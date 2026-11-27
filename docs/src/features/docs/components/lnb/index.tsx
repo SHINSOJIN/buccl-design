@@ -1,9 +1,9 @@
 'use client';
 import { FlexBox, ScrollArea } from '@buccl-ui/core';
-import { usePathname } from 'next/navigation';
 import { useEffect, useRef } from 'react';
 
 import { SKIP_TARGET_ID } from '@/features/layout/constants';
+import useDocsPathname from '@/hooks/use-docs-pathname';
 
 import { useMDXContext } from '../../contexts';
 
@@ -11,7 +11,7 @@ import LnbGroup from './group';
 import { lnbWrapperStyle } from './style';
 
 const Lnb = () => {
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
 
   const currentSlug = pathname.split('/').filter(Boolean);
 

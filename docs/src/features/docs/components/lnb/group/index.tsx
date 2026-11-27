@@ -1,11 +1,11 @@
 import { FlexBox, List, Typography } from '@buccl-ui/core';
-import { usePathname } from 'next/navigation';
 
 import {
   getFrontmatterGroupKey,
   getFrontmatterTitle,
 } from '@/features/docs/helpers/mdx.client';
 import { isFrontmatter } from '@/features/docs/helpers/pages';
+import useDocsPathname from '@/hooks/use-docs-pathname';
 
 import { getIsActive, getIsActiveGroup } from './helpers';
 import LnbGroupItem from './item';
@@ -18,7 +18,7 @@ type Props = {
 };
 
 const LnbGroup = ({ frontmatters }: Props) => {
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
 
   const getFrontmatterLink = (item: Frontmatter) => {
     return `/docs/${item.slug.join('/')}`;

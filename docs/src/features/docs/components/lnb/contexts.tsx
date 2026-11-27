@@ -1,7 +1,8 @@
 'use client';
-import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { createContext, useContext } from 'react';
+
+import useDocsPathname from '@/hooks/use-docs-pathname';
 
 import type { Dispatch, PropsWithChildren, SetStateAction } from 'react';
 
@@ -15,7 +16,7 @@ export const useLnbContext = () => useContext(LnbContext);
 export const LnbProvider = ({ children }: PropsWithChildren) => {
   const [open, setOpen] = useState(false);
 
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
 
   useEffect(() => {
     if (document.activeElement instanceof HTMLInputElement) {

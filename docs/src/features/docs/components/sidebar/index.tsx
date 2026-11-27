@@ -1,6 +1,5 @@
 'use client';
 import { FlexBox, ScrollArea, Typography } from '@buccl-ui/core';
-import { usePathname } from 'next/navigation';
 import {
   startTransition,
   useCallback,
@@ -11,6 +10,7 @@ import {
 } from 'react';
 
 import { SKIP_TARGET_ID } from '@/features/layout/constants';
+import useDocsPathname from '@/hooks/use-docs-pathname';
 import useThrottle from '@/hooks/use-throttle';
 
 import { getHeadingLevel } from './helpers';
@@ -19,7 +19,7 @@ import { sidebarContentStyle, sidebarStyle } from './style';
 const Sidebar = () => {
   const descriptionId = useId();
 
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
   const [headings, setHeadings] = useState<
     Array<{ nodeName: string; id: string; text: string }>
   >([]);

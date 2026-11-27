@@ -1,6 +1,8 @@
 import React, { createElement, isValidElement } from 'react';
 import { transform as _transform } from 'sucrase';
 
+import { runnerReact } from './runner-react';
+
 import type { RunnerOptions, Scope } from './types';
 import type { ReactElement } from 'react';
 
@@ -8,7 +10,7 @@ const evalCode = (code: string, scope: Scope) => {
   // oxlint-disable-next-line @typescript-eslint/no-unused-vars
   const { default: _, import: imports, ...rest } = scope;
   const finalScope: Scope = {
-    React,
+    React: runnerReact ?? React,
     require: createRequire(imports),
     ...rest,
   };
@@ -62,6 +64,9 @@ export const createRequire =
   (module: string): Scope => {
     if (!imports.hasOwnProperty(module)) {
       throw new Error(`Module not found: '${module}'`);
+    }
+    if (module === 'react' && runnerReact) {
+      return runnerReact;
     }
     return imports[module];
   };

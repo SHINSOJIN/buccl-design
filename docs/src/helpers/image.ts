@@ -1,11 +1,7 @@
-/**
- * Path for an image in `docs/public`. Images are served from the docs site
- * itself (there is no separate asset host); absolute URLs pass through.
- */
-export const getImageUrl = (src: string) => {
-  if (/^https?:\/\//.test(src) || src.startsWith('/')) {
-    return src;
-  }
+import { withBasePath } from './base-path';
 
-  return `/${src}`;
-};
+/**
+ * URL for an image in `docs/public`, served from the docs site itself under
+ * its base path. Absolute URLs pass through unchanged.
+ */
+export const getImageUrl = (src: string) => withBasePath(src);

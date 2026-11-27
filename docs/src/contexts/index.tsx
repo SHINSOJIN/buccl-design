@@ -1,5 +1,4 @@
 'use client';
-import { usePathname } from 'next/navigation';
 import {
   createContext,
   useCallback,
@@ -7,6 +6,8 @@ import {
   useEffect,
   useRef,
 } from 'react';
+
+import useDocsPathname from '@/hooks/use-docs-pathname';
 
 import type { PropsWithChildren } from 'react';
 
@@ -23,7 +24,7 @@ export const RouteContext = createContext<RouteContextType>({
 export const useRouteContext = () => useContext(RouteContext);
 
 export const RouteContextProvider = ({ children }: PropsWithChildren) => {
-  const pathname = usePathname();
+  const pathname = useDocsPathname();
   const listenersRef = useRef<Set<() => void>>(new Set());
 
   useEffect(() => {
