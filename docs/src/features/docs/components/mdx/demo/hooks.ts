@@ -8,17 +8,11 @@ import * as autosuggestMatch from 'autosuggest-highlight/match';
 // @ts-expect-error
 import * as autosuggestParse from 'autosuggest-highlight/parse';
 import copy from 'copy-to-clipboard';
-import dynamic from 'next/dynamic';
 import { useCallback, useDeferredValue, useMemo, useState } from 'react';
 import * as React from 'react';
 import * as HookForm from 'react-hook-form';
 
 import { useRunner } from './react-runner';
-
-const MontageLottieLoading = dynamic(
-  () => import('@buccl-ui/lottie').then(({ Loading }) => Loading),
-  { ssr: false },
-);
 
 type UseReactDemoRunnerParams = {
   code: string;
@@ -33,7 +27,6 @@ export const useReactDemoRunner = ({ code }: UseReactDemoRunnerParams) => {
         react: React,
         'buccl-ui': Montage,
         'buccl-ui/icon': MontageIcon,
-        'buccl-ui/lottie': { Loading: MontageLottieLoading },
         '@tanstack/react-virtual': reactVirtual,
         'react-hook-form': HookForm,
         'copy-to-clipboard': copy,

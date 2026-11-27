@@ -30,15 +30,7 @@ const REPO_ROOT = path.resolve(PACKAGE_DIR, '../..');
 const DIST_DIR = path.join(PACKAGE_DIR, 'dist');
 
 /** Internal package folder → subpath folder inside `dist/`. */
-const SUBPACKAGES = [
-  'core',
-  'theme',
-  'engine',
-  'icon',
-  'lottie',
-  'nextjs',
-  'brand',
-];
+const SUBPACKAGES = ['core', 'theme', 'engine', 'icon', 'nextjs', 'brand'];
 
 const INTERNAL_SPECIFIER = new RegExp(
   `(["'])@buccl-ui/(${SUBPACKAGES.join('|')})\\1`,

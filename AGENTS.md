@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents when working with code in this r
 
 ## Project Overview
 
-Montage is the BUCCL design system for web, based on Wanted Lab's Montage (MIT). It's a Lerna + Nx monorepo. The only publishable package is `buccl-ui` (`packages/buccl-ui`), assembled at build time from the private `@buccl-ui/*` workspace packages (`buccl-ui` = core, `buccl-ui/theme`, `buccl-ui/engine`, `buccl-ui/icon`, `buccl-ui/lottie`, `buccl-ui/nextjs`, `buccl-ui/brand`). Nothing is published yet, and no npm registry or GitHub remote is configured.
+Montage is the BUCCL design system for web, based on Wanted Lab's Montage (MIT). It's a Lerna + Nx monorepo. The only publishable package is `buccl-ui` (`packages/buccl-ui`), assembled at build time from the private `@buccl-ui/*` workspace packages (`buccl-ui` = core, `buccl-ui/theme`, `buccl-ui/engine`, `buccl-ui/icon`, `buccl-ui/nextjs`, `buccl-ui/brand`). Nothing is published yet, and no npm registry or GitHub remote is configured.
 
 ## Common Commands
 

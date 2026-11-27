@@ -19,7 +19,6 @@
     "@lezer/highlight": "^1.2.5",
     "@buccl-ui/core": "workspace:*",
     "@buccl-ui/icon": "workspace:*",
-    "@buccl-ui/lottie": "workspace:*",
     "@buccl-ui/nextjs": "workspace:*",
     "@react-spring/web": "^10.1.2",
     "@tanstack/react-virtual": "^3.14.23",

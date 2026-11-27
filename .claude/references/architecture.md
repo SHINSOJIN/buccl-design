@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Montage is the BUCCL design system for web, based on Wanted Lab's Montage (MIT). It's a Lerna + Nx monorepo. The only publishable package is `buccl-ui` (`packages/buccl-ui`), assembled at build time from the private `@buccl-ui/*` workspace packages (`buccl-ui` = core, `buccl-ui/theme`, `buccl-ui/engine`, `buccl-ui/icon`, `buccl-ui/lottie`, `buccl-ui/nextjs`, `buccl-ui/brand`). Nothing is published yet, and no npm registry or GitHub remote is configured.
+Montage is the BUCCL design system for web, based on Wanted Lab's Montage (MIT). It's a Lerna + Nx monorepo. The only publishable package is `buccl-ui` (`packages/buccl-ui`), assembled at build time from the private `@buccl-ui/*` workspace packages (`buccl-ui` = core, `buccl-ui/theme`, `buccl-ui/engine`, `buccl-ui/icon`, `buccl-ui/nextjs`, `buccl-ui/brand`). Nothing is published yet, and no npm registry or GitHub remote is configured.
 
 ## Package Dependency Graph
 
@@ -11,11 +11,11 @@ theme (design tokens, no React dependency)
     ↓
 engine (Box, ThemeProvider, polymorphic types — depends on theme + Emotion)
     ↓
-core, icon, lottie (UI components — depend on engine)
+core, icon (UI components — depend on engine)
     ↓
 nextjs (Next.js integration — depends on engine)
     ↓
-buccl-ui (published package — copies the dist of core, theme, engine, icon, lottie, nextjs, brand
+buccl-ui (published package — copies the dist of core, theme, engine, icon, nextjs, brand
           and rewrites their cross-package imports to relative paths, so one engine instance ships)
 ```
 
@@ -25,13 +25,12 @@ The tooling package `eslint-plugin` is standalone and not part of `buccl-ui`.
 
 ## Where to make changes (and where not to)
 
-Day-to-day work — adding components, updating styles, reflecting design changes from Figma — happens in **`core`** (and occasionally `icon` / `lottie`). The foundation packages should be treated as nearly read-only:
+Day-to-day work — adding components, updating styles, reflecting design changes from Figma — happens in **`core`** (and occasionally `icon`). The foundation packages should be treated as nearly read-only:
 
 | Package  | Modify?                                        | Why                                                                                                                                                                                                     |
 | -------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `core`   | **Yes** — primary work surface                 | Component implementations, styles, types live here.                                                                                                                                                     |
 | `icon`   | Rarely, by hand                                | The icon set was generated from the upstream Montage Figma file. The Figma sync tooling was removed, so icon changes are now made directly in `packages/icon/src`.                                      |
-| `lottie` | Yes (rare)                                     | Only when adding/updating Lottie assets.                                                                                                                                                                |
 | `theme`  | **Almost never** — token additions only        | Adding a new semantic token is OK when one is genuinely missing. Renaming/removing tokens, or changing the token shape, is a breaking change for every consumer of `core`. Coordinate before touching.  |
 | `engine` | **Almost never** — `Box`/types/`sx` are stable | Box, ThemeProvider, polymorphic types, the `sx` prop runtime, `useSxProps`. These are the primitives every component depends on; bugs here ripple through the entire library. Defer to the maintainers. |
 | `nextjs` | **Almost never** — Next.js integration only    | RSC boundaries, `'use client'` injection. Touch only when a Next.js compatibility issue is the actual root cause.                                                                                       |

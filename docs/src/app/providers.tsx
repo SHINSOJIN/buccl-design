@@ -22,8 +22,8 @@ const Providers = ({ children }: PropsWithChildren) => {
                   '--gnb-height': `${GNB_HEIGHT}px`,
                   '--layout-padding-inline': '20px',
                   '--layout-max-width': '100%',
-                  '--font-family-wanted-sans':
-                    '"Wanted Sans Variable", "Wanted Sans", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif',
+                  '--font-family-display':
+                    '"Pretendard Variable", "Pretendard JP Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif',
 
                   [respondMore(theme.breakpoint.sm)]: {
                     '--layout-padding-inline': '40px',

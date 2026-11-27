@@ -12,12 +12,6 @@ export default [
     gzip: true,
   },
   {
-    name: '@buccl-ui/lottie',
-    path: 'packages/lottie/dist/index.mjs',
-    limit: '100 KB',
-    gzip: true,
-  },
-  {
     name: '@buccl-ui/theme',
     path: 'packages/theme/dist/index.mjs',
     limit: '1 KB',

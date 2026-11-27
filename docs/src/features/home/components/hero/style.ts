@@ -26,7 +26,7 @@ export const contentWrapperStyle = (theme: Theme) => css`
 `;
 
 export const titleStyle = (theme: Theme) => css`
-  font-family: var(--font-family-wanted-sans);
+  font-family: var(--font-family-display);
   font-size: 72px;
   font-style: normal;
   font-weight: 500;

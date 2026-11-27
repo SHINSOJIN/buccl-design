@@ -38,7 +38,6 @@ The documentation site lives in [`docs`](./docs). Run it locally with `pnpm -F d
 | [`@buccl-ui/engine`](./packages/engine)               | Styling engine                                 | `buccl-ui/engine` |
 | [`@buccl-ui/theme`](./packages/theme)                 | Design tokens and theme definitions            | `buccl-ui/theme`  |
 | [`@buccl-ui/icon`](./packages/icon)                   | Icon components                                | `buccl-ui/icon`   |
-| [`@buccl-ui/lottie`](./packages/lottie)               | Lottie animation components                    | `buccl-ui/lottie` |
 | [`@buccl-ui/nextjs`](./packages/nextjs)               | Next.js integration (App Router & Page Router) | `buccl-ui/nextjs` |
 | [`@buccl-ui/brand`](./packages/brand)                 | Brand asset components                         | `buccl-ui/brand`  |
 | [`@buccl-ui/eslint-plugin`](./packages/eslint-plugin) | ESLint plugin for Montage best practices       | —                 |

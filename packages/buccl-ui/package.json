@@ -1,6 +1,6 @@
 {
   "name": "buccl-ui",
-  "description": "BUCCL design system for the web — components, theme, icons and integrations in one package (based on Montage by Wanted Lab)",
+  "description": "BUCCL design system for the web \u2014 components, theme, icons and integrations in one package (based on Montage by Wanted Lab)",
   "version": "0.1.0",
   "license": "MIT",
   "files": [
@@ -54,16 +54,6 @@
       "module": "./dist/icon/index.mjs",
       "require": "./dist/icon/index.js",
       "default": "./dist/icon/index.js"
-    },
-    "./lottie": {
-      "import": {
-        "types": "./dist/lottie/index.d.mts",
-        "default": "./dist/lottie/index.mjs"
-      },
-      "types": "./dist/lottie/index.d.ts",
-      "module": "./dist/lottie/index.mjs",
-      "require": "./dist/lottie/index.js",
-      "default": "./dist/lottie/index.js"
     },
     "./nextjs": {
       "import": {
@@ -133,7 +123,6 @@
     "@emotion/utils": "^1.2.0",
     "@types/react": "^18.0.0 || ^19.0.0",
     "@types/react-dom": "^18.0.0 || ^19.0.0",
-    "lottie-web": "^5.0.0",
     "next": "^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0"
@@ -160,9 +149,6 @@
     "@types/react-dom": {
       "optional": true
     },
-    "lottie-web": {
-      "optional": true
-    },
     "next": {
       "optional": true
     }
@@ -172,7 +158,6 @@
     "@buccl-ui/core": "workspace:*",
     "@buccl-ui/engine": "workspace:*",
     "@buccl-ui/icon": "workspace:*",
-    "@buccl-ui/lottie": "workspace:*",
     "@buccl-ui/nextjs": "workspace:*",
     "@buccl-ui/theme": "workspace:*"
   }

@@ -22,7 +22,6 @@ pnpm i buccl-ui
 | `buccl-ui/theme`                           | 디자인 토큰과 테마 객체                                                                         |
 | `buccl-ui/engine`                          | 스타일 엔진(`Box`, 테마 context, Emotion 헬퍼)                                                  |
 | `buccl-ui/icon`                            | 아이콘 컴포넌트                                                                                 |
-| `buccl-ui/lottie`                          | Lottie 애니메이션 컴포넌트 — `lottie-web` 설치 필요                                             |
 | `buccl-ui/nextjs`                          | Next.js App Router · Pages Router 연동 — `@emotion/server`(와 `next`) 설치 필요                 |
 | `buccl-ui/brand`                           | 브랜드 에셋 컴포넌트                                                                            |
 | `buccl-ui/global.css`                      | CSS 변수와 reset(`theme.css` + `reset.css`)                                                     |

@@ -55,7 +55,6 @@ Only [`buccl-ui`](./packages/buccl-ui) is published. It is assembled at build ti
 | [`@buccl-ui/engine`](./packages/engine)               | Styling engine                                 |
 | [`@buccl-ui/theme`](./packages/theme)                 | Design tokens and theme definitions            |
 | [`@buccl-ui/icon`](./packages/icon)                   | Icon components                                |
-| [`@buccl-ui/lottie`](./packages/lottie)               | Lottie animation components                    |
 | [`@buccl-ui/nextjs`](./packages/nextjs)               | Next.js integration (App Router & Page Router) |
 | [`@buccl-ui/brand`](./packages/brand)                 | Brand asset components                         |
 | [`@buccl-ui/eslint-plugin`](./packages/eslint-plugin) | ESLint plugin for Montage best practices       |

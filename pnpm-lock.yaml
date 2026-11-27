@@ -278,9 +278,6 @@ importers:
       '@buccl-ui/icon':
         specifier: workspace:*
         version: link:../packages/icon
-      '@buccl-ui/lottie':
-        specifier: workspace:*
-        version: link:../packages/lottie
       '@buccl-ui/nextjs':
         specifier: workspace:*
         version: link:../packages/nextjs
@@ -493,9 +490,6 @@ importers:
       dayjs:
         specifier: ^1.11.23
         version: 1.11.23
-      lottie-web:
-        specifier: ^5.0.0
-        version: 5.13.0
       next:
         specifier: ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
         version: 16.4.3(@babel/core@7.29.7(supports-color@7.2.0))(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@24.13.6)(babel-plugin-macros@3.1.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -527,9 +521,6 @@ importers:
       '@buccl-ui/icon':
         specifier: workspace:*
         version: link:../icon
-      '@buccl-ui/lottie':
-        specifier: workspace:*
-        version: link:../lottie
       '@buccl-ui/nextjs':
         specifier: workspace:*
         version: link:../nextjs
@@ -686,28 +677,6 @@ importers:
       '@buccl-ui/engine':
         specifier: workspace:*
         version: link:../engine
-    devDependencies:
-      '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
-      react:
-        specifier: ^19.3.1
-        version: 19.3.1
-      typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
-
-  packages/lottie:
-    dependencies:
-      '@buccl-ui/engine':
-        specifier: workspace:*
-        version: link:../engine
-      '@radix-ui/react-compose-refs':
-        specifier: ^1.1.5
-        version: 1.1.5(@types/react@19.3.0)(react@19.3.1)
-      lottie-web:
-        specifier: ^5.13.0
-        version: 5.13.0
     devDependencies:
       '@types/react':
         specifier: ^19.3.0

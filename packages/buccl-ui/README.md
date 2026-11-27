@@ -22,7 +22,6 @@ pnpm i buccl-ui
 | `buccl-ui/theme`                           | Design tokens and theme objects                                                                            |
 | `buccl-ui/engine`                          | Styling engine (`Box`, theme context, Emotion helpers)                                                     |
 | `buccl-ui/icon`                            | Icon components                                                                                            |
-| `buccl-ui/lottie`                          | Lottie animation components — install `lottie-web`                                                         |
 | `buccl-ui/nextjs`                          | Next.js App Router and Pages Router integration — install `@emotion/server` (and `next`)                   |
 | `buccl-ui/brand`                           | Brand asset components                                                                                     |
 | `buccl-ui/global.css`                      | CSS variables and reset (`theme.css` + `reset.css`)                                                        |

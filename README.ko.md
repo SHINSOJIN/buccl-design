@@ -38,7 +38,6 @@ import { theme } from 'buccl-ui/theme';
 | [`@buccl-ui/engine`](./packages/engine)               | 스타일링 엔진                            | `buccl-ui/engine`  |
 | [`@buccl-ui/theme`](./packages/theme)                 | 디자인 토큰 및 테마 정의                 | `buccl-ui/theme`   |
 | [`@buccl-ui/icon`](./packages/icon)                   | 아이콘 컴포넌트                          | `buccl-ui/icon`    |
-| [`@buccl-ui/lottie`](./packages/lottie)               | Lottie 애니메이션 컴포넌트               | `buccl-ui/lottie`  |
 | [`@buccl-ui/nextjs`](./packages/nextjs)               | Next.js 통합 (App Router & Page Router)  | `buccl-ui/nextjs`  |
 | [`@buccl-ui/brand`](./packages/brand)                 | 브랜드 에셋 컴포넌트                     | `buccl-ui/brand`   |
 | [`@buccl-ui/eslint-plugin`](./packages/eslint-plugin) | Montage 모범 사례를 위한 ESLint 플러그인 | —                  |

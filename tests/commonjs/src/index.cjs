@@ -9,7 +9,6 @@ const SUBPATHS = [
   'buccl-ui/theme',
   'buccl-ui/engine',
   'buccl-ui/icon',
-  'buccl-ui/lottie',
   'buccl-ui/nextjs',
   'buccl-ui/brand',
   'buccl-ui/global.css',
@@ -21,8 +20,8 @@ for (const subpath of SUBPATHS) {
   assert.ok(require.resolve(subpath), `${subpath} resolves`);
 }
 
-// `buccl-ui/lottie` needs `lottie-web` and `buccl-ui/nextjs` needs `next`
-// (optional peers), so only the subpaths without optional peers are loaded.
+// `buccl-ui/nextjs` needs `next` and `@emotion/server` (optional peers), so
+// only the subpaths without optional peers are loaded.
 const core = require('buccl-ui');
 const theme = require('buccl-ui/theme');
 const engine = require('buccl-ui/engine');
