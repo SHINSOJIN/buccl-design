@@ -41,9 +41,7 @@ const LnbMobile = () => {
 
   const currentSlug = pathname.split('/').filter(Boolean);
 
-  const lastSlug = currentSlug.at(-1);
-
-  const groupKey = lastSlug === 'release-note' ? null : currentSlug.at(1);
+  const groupKey = currentSlug.at(1);
 
   const containerRef = useRef<HTMLDivElement>(null);
 

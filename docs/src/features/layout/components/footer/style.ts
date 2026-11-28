@@ -1,4 +1,4 @@
-import { css, typographyStyle } from '@buccl-ui/core';
+import { css } from '@buccl-ui/core';
 
 import type { Theme } from '@buccl-ui/core';
 
@@ -25,16 +25,4 @@ export const footerLinkStyle = (theme: Theme) => css`
   line-height: 142.9%;
   letter-spacing: 0.203px;
   color: ${theme.semantic.foreground.neutral.secondary};
-`;
-
-export const footerTextButtonStyle = (theme: Theme) => css`
-  color: ${theme.semantic.foreground.neutral.secondary};
-  gap: 2px;
-
-  & > span {
-    ${typographyStyle('label2', 'bold')}
-  }
-  svg {
-    font-size: 16px;
-  }
 `;

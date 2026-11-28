@@ -13,10 +13,6 @@ export const DOCS_PAGES: Array<
     slug: ['getting-started'],
   },
   {
-    title: 'Terms of use',
-    slug: ['getting-started', 'terms-of-use'],
-  },
-  {
     title: 'Overview',
     slug: ['foundations'],
   },
@@ -47,9 +43,5 @@ export const DOCS_PAGES: Array<
   {
     title: 'Overview',
     slug: ['utilities'],
-  },
-  {
-    title: 'Overview',
-    slug: ['release-note'],
   },
 ];
